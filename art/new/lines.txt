@@ -1,0 +1,597 @@
+#war Πολεμιστής
+@in
+Ποιος είπε τέρας; Εγώ βλέπω γυμναστήριο!|Who said monster? I see a workout!
+Κρατήστε μου το κράνος!|Hold my helmet!
+Σήμερα δουλεύουμε πλάτη!|Today is back day!
+Η μάνα μου είπε να γυρίσω ως τις οκτώ.|Mum said to be home by eight.
+Πιο μεγάλο το περίμενα.|I thought it'd be bigger.
+Πρώτος μπαίνω, πρώτος τρώω!|First one in, first one to eat!
+Το σπαθί το πλήρωσα με δόσεις!|I'm still paying for this sword!
+Πίσω μου όλοι! Εκτός αν φοβάστε, τότε μπροστά.|Everyone behind me! Unless I'm scared, then in front.
+@atk
+Φάε ατσάλι!|Eat steel!
+Για το χωριό!|For the village!
+Μία και καλή!|One clean chop!
+Αυτή είναι για τον ξάδερφό μου!|That's for my cousin!
+Και άλλη μία, κερασμένη!|And one more, on the house!
+Κάτσε ακίνητο, βρε!|Hold still, will you!
+Στο γόνατο! Στο γόνατο!|Go for the knee! The knee!
+Έτσι κόβουμε ξύλα στο χωριό!|That's how we chop wood back home!
+Δεν έχω ιδέα τι κάνω!|I have no idea what I'm doing!
+@hit
+Αυτό γαργάλησε!|That tickled!
+Ωχ, το καλό μου πλευρό!|Ow, my good rib!
+Δεν πόνεσε. Πόνεσε λίγο.|Didn't hurt. Hurt a bit.
+Μου χάλασες το μαλλί!|You messed up my hair!
+Αυτό θα μελανιάσει!|That's going to bruise!
+Στο πρόσωπο όχι, παντρεύομαι!|Not the face, I'm getting married!
+Μου ’φυγε ένα δόντι!|There goes a tooth!
+Ποιος σβήνει τα φώτα;|Who turned the lights off?
+@ctr
+Χα! Βαρύ, αλλά αξίζει!|Ha! Heavy, but worth it!
+Γι’ αυτό το κουβαλάω από το χωριό!|That's why I hauled this from the village!
+Ούτε γρατζουνιά! Σχεδόν.|Not a scratch! Almost.
+Άλλο κόλπο ξέρεις;|Got any other tricks?
+Το είχαμε κάνει πρόβα!|We rehearsed this!
+Στο κατάστημα είπαν ότι αντέχει!|The shop said it would hold!
+@weak
+Αυτό δεν το γράφει η εγγύηση!|That's not in the warranty!
+Λάθος πανοπλία! Λάθος πανοπλία!|Wrong armor! Wrong armor!
+Ποιος διάλεξε εξοπλισμό;|Who picked the gear?
+Θέλω τα λεφτά μου πίσω!|I want a refund!
+Το σχέδιο Α απέτυχε. Σχέδιο Β δεν έχουμε.|Plan A failed. There is no plan B.
+Και τώρα τι κάνω εγώ;|And now what do I do?
+@flee
+Δεν φεύγω! Κάνω διάδρομο!|I'm not fleeing! It's cardio!
+Ξέχασα το φαΐ στη φωτιά!|I left the stove on!
+Πάω να φέρω τον αδερφό μου!|I'm getting my brother!
+Μαμά, έρχομαι!|Mummy, I'm coming!
+Τα πόδια μου αποφάσισαν!|My legs decided for me!
+Πείτε ότι πέθανα ηρωικά!|Tell them I died a hero!
+Αύριο πάλι! Μπορεί και ποτέ!|Same time tomorrow! Or never!
+Φυλάξτε μου τη θέση!|Save my spot!
+Στρατηγική υποχώρηση! Πολύ γρήγορη!|Tactical retreat! Very fast one!
+@fear
+Δεν κλαίω, ίδρωσαν τα μάτια μου!|I'm not crying, my eyes are sweating!
+Τα γόνατά μου παίζουν ταμπούρλο!|My knees are playing drums!
+Θέλω τη μαμά μου!|I want my mum!
+Ποιος ούρλιαξε; Εγώ ούρλιαξα;|Who screamed? Was that me?
+Να γίνω φούρναρης έπρεπε!|I should've been a baker!
+Μη με κοιτάς! Κοίτα αυτόν!|Don't look at me! Look at him!
+Το κράνος βρωμάει φόβο!|This helmet smells of fear!
+@grab
+Κάτω! Βάλε με κάτω!|Down! Put me down!
+Είμαι όλο κόκαλα! Αλήθεια!|I'm all bones! Honest!
+Έχω σιδερικά, θα σπάσεις δόντι!|I'm full of iron, you'll break a tooth!
+Δεν έχω γράψει διαθήκη!|I haven't written a will!
+Περίμενε, να το συζητήσουμε!|Wait, let's talk about this!
+Η μάνα μου θα σε βρει!|My mother will find you!
+Όχι εμένα, τον τοξότη!|Not me, take the archer!
+@ally
+Μου χρωστούσε δέκα ευρώ!|He owed me ten coins!
+Θα τον εκδικηθώ! Σε λίγο!|I'll avenge him! In a minute!
+Ποιος θα κουβαλάει τώρα τα πράγματα;|Who's carrying the bags now?
+Κρατάω εγώ το σπαθί του!|Dibs on his sword!
+Πάει ο καλύτερος. Μετά από μένα.|There goes the best of us. After me.
+Αυτόν δεν τον ήξερα καν!|I didn't even know that one!
+@gen
+Εγώ είμαι το μυαλό της ομάδας. Αλίμονό μας.|I am the brains of this team. We are doomed.
+Κύκλωσέ το! Εσύ, από εκεί!|Surround it! You, over there!
+Μη σπρώχνετε, όλοι θα πεθάνουμε!|No pushing, we'll all get to die!
+Κάποιος να του μιλήσει ευγενικά!|Somebody try asking nicely!
+Τι τρώει και έγινε έτσι;|What does it eat to get like that?
+Κάνε πως ξέρεις τι κάνεις!|Just look like you know what you're doing!
+Ποιος είχε το σχέδιο;|Who had the plan?
+Ιδρώνω κάτω από το σίδερο!|I'm boiling in this tin!
+Αν γυρίσω, θα πω ότι ήταν δέκα!|If I make it, I'll say there were ten!
+@stuck
+Τράβα! Όχι, σπρώξε!|Pull! No, push!
+Ανοίξτε! Είμαι ήρωας!|Open up! I'm a hero!
+Ποιος κλείδωσε;|Who locked this?
+@win
+Κεράστε με! Εγώ το έριξα!|Drinks on you lot! I killed it!
+Το κεφάλι του πάει πάνω από το τζάκι!|That head goes over my fireplace!
+Μάνα, νίκησα!|Mum, I won!
+Και τώρα, φαΐ!|And now, food!
+#arc Τοξότης
+@in
+Από εδώ το πετυχαίνω με κλειστά μάτια.|I can hit it from here, eyes closed.
+Εγώ θα στέκομαι εκεί πίσω. Μακριά.|I'll be back there. Way back.
+Ωραία ακουστική για κραυγές.|Lovely acoustics for screaming.
+Μην πατήσετε τα βέλη μου.|Mind my arrows.
+Μέτρησα τον άνεμο. Δεν έχει. Είμαστε μέσα.|I checked the wind. There's none. We're indoors.
+Μυρίζει κλεισούρα και θάνατο.|Smells of damp and death.
+Τέτοιο στόχο δεν τον χάνει ούτε ο πεθερός μου.|Even my father-in-law couldn't miss that.
+Ησυχία. Συγκεντρώνομαι.|Quiet. I'm concentrating.
+@atk
+Στο μάτι! Περίπου!|Right in the eye! Roughly!
+Αυτό το λέω Μαριγούλα!|I call this one Mary!
+Ακίνητο για τη φωτογραφία!|Hold still for the portrait!
+Πάει κι αυτό. Τρία ευρώ το ένα.|There goes another. Three coins each.
+Το έβλεπες να έρχεται;|Did you see that coming?
+Τέχνη! Σκέτη τέχνη!|Art! Pure art!
+Έστριψε λίγο. Φταίει ο αέρας.|It curved a bit. Blame the wind.
+Ένα στον ώμο, για αρχή!|One in the shoulder, for starters!
+Φτερό χήνας! Το καλύτερο!|Goose feather! Only the best!
+@hit
+Πρόσεχε το τόξο! Είναι αντίκα!|Watch the bow! It's an antique!
+Αυτό δεν ήταν αθλητικό!|That was not sporting!
+Το χέρι μου! Το καλό!|My arm! The good one!
+Με ακούμπησε! Αηδία!|It touched me! Disgusting!
+Ήμουν μακριά! Πώς με έφτασες;|I was miles away! How did you reach me?
+Μου τσαλάκωσες την κουκούλα!|You creased my hood!
+Στοχεύω, αν δεν σε πειράζει!|I'm aiming, if you don't mind!
+Διάλειμμα! Ζητάω διάλειμμα!|Time out! I call time out!
+@ctr
+Το είχα υπολογίσει.|I had calculated that.
+Προβλέψιμο.|Predictable.
+Χασμουριέμαι.|I'm yawning over here.
+Το διάβασα στην εφημερίδα!|I read about that in the paper!
+Διαβασμένος εγώ, αδιάβαστο εσύ.|I did my homework. You didn't.
+Κομψή λύση, έτσι;|Elegant solution, no?
+@weak
+Αυτό δεν ήταν στις σημειώσεις!|That wasn't in the notes!
+Ποιος έκανε την έρευνα;|Who did the research?
+Μας πούλησαν παλιά νέα!|They sold us old news!
+Να μιλήσω με τον γραφιά!|I need a word with the scribe!
+Ας πούμε ότι ήταν άσκηση.|Let's call this a drill.
+Θέλω άλλη στολή!|I want a different outfit!
+@flee
+Θα το χτυπήσω από το σπίτι μου!|I'll shoot it from my house!
+Αλλάζω γωνία! Πολύ!|Changing angle! By a lot!
+Τελείωσαν τα βέλη! Σχεδόν όλα!|Out of arrows! Nearly out!
+Έχω ραντεβού για μανικιούρ!|I have a nail appointment!
+Η τέχνη θέλει απόσταση!|Art needs distance!
+Στείλτε τον λογαριασμό στον δήμο!|Send the bill to the council!
+Αυτή η δουλειά δεν με αξίζει!|This job doesn't deserve me!
+Θα γράψω κακή κριτική!|I'm leaving a bad review!
+@fear
+Τα χέρια μου τρέμουν! Τα χρυσά μου χέρια!|My hands are shaking! My golden hands!
+Δεν βλέπω, δεν ακούω, δεν είμαι εδώ!|I see nothing, I hear nothing, I'm not here!
+Είναι αίμα αυτό; Στο γιλέκο μου;|Is that blood? On my waistcoat?
+Μαζεύω τα βέλη μου και φεύγω!|I'm packing my arrows and leaving!
+Λιποθυμάω! Με στιλ!|I'm fainting! With style!
+Ποτέ ξανά σε κλειστό χώρο!|Never again indoors!
+Αυτό το όνειρο το έχω ξαναδεί!|I've had this nightmare before!
+@grab
+Μη με ζουλάς, τσαλακώνομαι!|Don't squeeze, I crease!
+Τα χέρια σου είναι βρώμικα!|Your hands are filthy!
+Είμαι λεπτός, δεν χορταίνεις!|I'm skinny, I won't fill you up!
+Το τόξο πάρ’ το! Εμένα άσε με!|Take the bow! Leave me!
+Από κοντά είσαι χειρότερο!|You're even worse up close!
+Τουλάχιστον πλύσου πρώτα!|At least wash first!
+Βοήθεια! Κάποιος λιγότερο σημαντικός!|Help! Someone less important!
+@ally
+Του το είπα να μείνει πίσω.|I told him to stay back.
+Χάλασε η σύνθεση.|There goes the composition.
+Ελπίζω να μη λερώθηκε κανένα βέλος.|I do hope that missed my arrows.
+Ήταν πολύ κοντά. Εγώ δεν είμαι.|He stood too close. I don't.
+Ένας λιγότερος στη φωτογραφία.|One less for the group picture.
+Θα του αφιερώσω το επόμενο βέλος.|The next arrow is for him.
+@gen
+Σας αφήνω το εύκολο κομμάτι: να πεθάνετε.|I leave you the easy part: dying.
+Κάντε στην άκρη, δεν βλέπω!|Move over, I can't see!
+Μην κουνιέται κανείς. Κυρίως το τέρας.|Nobody move. Especially the monster.
+Χρειάζομαι καλύτερο φως.|I need better light.
+Πιο αριστερά το τέρας, παρακαλώ!|Monster, a little to the left, please!
+Αυτή είναι η καλή μου πλευρά.|This is my good side.
+Κερδίζουμε ή να ανησυχώ;|Are we winning, or should I worry?
+Μην τρέχεις τόσο, με ζαλίζεις!|Stop running about, you're making me dizzy!
+Μου χρωστάτε εφτά βέλη ως τώρα.|You all owe me seven arrows so far.
+@stuck
+Σέρνεται η πόρτα! Τι ντροπή!|The door sticks! How embarrassing!
+Δεν ανοίγω πόρτες, έχω ανθρώπους γι’ αυτό!|I don't do doors, I have people for that!
+Παρακαλώ; Κάποιος;|Excuse me? Anyone?
+@win
+Φυσικά και το πέτυχα.|Of course I hit it.
+Κρατήστε το βέλος για το μουσείο.|Save that arrow for the museum.
+Καμία τσάκιση στη στολή. Τέλεια.|Not a crease on me. Perfect.
+#mag Μάγος
+@in
+Έχω τρία πτυχία. Το ένα είναι αληθινό.|I have three degrees. One of them is real.
+Προσοχή στον πίνακα, αρχίζει το μάθημα.|Pay attention, class is starting.
+Το ραβδί φορτίστηκε. Νομίζω.|The staff is charged. I think.
+Αγγίξτε τη ρόμπα και γίνατε βάτραχος.|Touch the robe and you're a frog.
+Σύμφωνα με το βιβλίο, πεθαίνουμε στη σελίδα δύο.|According to the book, we die on page two.
+Ο δάσκαλός μου το νίκησε. Ο συγχωρεμένος.|My master defeated it. Rest his soul.
+Κάτι ξέχασα. Σίγουρα το ξόρκι.|I forgot something. Probably the spell.
+Ω, τι ενδιαφέρον δείγμα!|Oh, what a fascinating specimen!
+@atk
+Άμπρα κατάμπρα! Όχι, το άλλο!|Abracadabra! No, the other one!
+Κάντε πίσω, δεν το έχω ξανακάνει!|Stand back, I've never tried this!
+Κύκλος! Τέλειος κύκλος!|A circle! A perfect circle!
+Αυτό σίγουρα θα κάνει μπαμ!|This will definitely go bang!
+Λατινικά, λατινικά, κεραυνός!|Latin, latin, lightning!
+Σελίδα σαράντα δύο!|Page forty-two!
+Μην κουνηθείς, είναι ακριβές το ξόρκι!|Don't move, it's a precise spell!
+Επιστήμη, κυρίες και κύριοι!|Science, ladies and gentlemen!
+Αν γίνει κουνέλι, δεν φταίω εγώ!|If it turns into a rabbit, not my fault!
+@hit
+Το καπέλο μου! Όχι το καπέλο!|My hat! Not the hat!
+Διέκοψες το ξόρκι! Αγένεια!|You interrupted a spell! How rude!
+Αυτό αντιβαίνει στη φυσική!|That goes against physics!
+Τα γυαλιά μου! Δεν φοράω, αλλά τα γυαλιά μου!|My glasses! I don't wear any, but my glasses!
+Έσπασε το ραβδί! Ή εγώ!|The staff is cracked! Or I am!
+Πονάει και σε τρεις διαστάσεις!|It hurts in all three dimensions!
+Είμαι θεωρητικός!|I'm a theorist!
+Σημείωση: πονάει πολύ!|Note to self: hurts a lot!
+@ctr
+Όπως το προέβλεψε η διατριβή μου!|Just as my thesis predicted!
+Το απέδειξα στον πίνακα!|I proved it on the blackboard!
+Η γνώση είναι δύναμη. Και καλή ασπίδα.|Knowledge is power. And a fine shield.
+Αποτέλεσμα: μηδέν. Βαθμός: μηδέν.|Effect: zero. Your grade: zero.
+Κλασικό λάθος αρχάριου τέρατος.|Classic beginner monster mistake.
+Ευχαριστώ τη βιβλιογραφία.|I'd like to thank my sources.
+@weak
+Δεν το είχα στη βιβλιογραφία!|That wasn't in the literature!
+Ξαναγράφω το κεφάλαιο!|I'll have to rewrite the chapter!
+Το πείραμα απέτυχε! Φεύγω από το πείραμα!|The experiment failed! I'm leaving the experiment!
+Στη θεωρία αυτό δεν γίνεται!|In theory, that can't happen!
+Λάθος υπόθεση! Λάθος υπόθεση!|Wrong hypothesis! Wrong hypothesis!
+Ζητάω παράταση!|I request an extension!
+@flee
+Εξαφανίζομαι! Με τα πόδια!|I vanish! On foot!
+Ξέχασα το ξόρκι της τηλεμεταφοράς!|I forgot the teleport spell!
+Έχω μάθημα σε πέντε λεπτά!|I have a lecture in five minutes!
+Πρέπει να δημοσιεύσω τα ευρήματα!|I must publish my findings!
+Πουφ! Δεν έγινε. Τρέχω!|Poof! Didn't work. Running!
+Η επιστήμη με χρειάζεται ζωντανό!|Science needs me alive!
+Κρατάω τη ρόμπα και τρέχω!|Lifting the robe and running!
+Συνεχίστε χωρίς εμένα, πάρτε σημειώσεις!|Carry on without me, take notes!
+@fear
+Οι σφυγμοί μου ξέφυγαν από τον πίνακα!|My pulse is off the chart!
+Ποιο ξόρκι κάνει να μην είμαι εδώ;|Which spell makes me not be here?
+Αυτό δεν το διδάσκουν πουθενά!|Nobody teaches this anywhere!
+Το ραβδί τρέμει! Εγώ το τρέμω!|The staff is shaking! I'm shaking it!
+Τα γένια μου άσπρισαν!|My beard just went white!
+Θυμήθηκα γιατί έγινα θεωρητικός!|I remember why I went into theory!
+Να σβήσει κάποιος αυτή την εικόνα από το μυαλό μου!|Someone wipe that from my memory!
+@grab
+Είμαι τοξικός! Χημικά μιλώντας!|I'm toxic! Chemically speaking!
+Ασ’ με, θα σου μάθω ανάγνωση!|Let go, I'll teach you to read!
+Θα με μελετήσεις ή θα με φας;|Are you going to study me or eat me?
+Η ρόμπα πλένεται μόνο στο χέρι!|The robe is hand wash only!
+Βάτραχος! Γίνε βάτραχος! Τίποτα;|Frog! Become a frog! Nothing?
+Προτείνω διάλογο!|I propose a dialogue!
+Το μυαλό μου ανήκει στο πανεπιστήμιο!|My brain belongs to the university!
+@ally
+Ενδιαφέρον. Σπλαχνικά ενδιαφέρον.|Interesting. Viscerally interesting.
+Στατιστικά, ήταν η σειρά του.|Statistically, it was his turn.
+Αυτό δεν το διορθώνει κανένα ξόρκι.|No spell fixes that.
+Σημειώνω: μη στέκεσαι εκεί.|Noted: don't stand there.
+Χάσαμε το δείγμα ελέγχου!|We lost the control group!
+Θα του αφιερώσω μια υποσημείωση.|I'll give him a footnote.
+@gen
+Κάντε ησυχία, διαβάζω!|Quiet, I'm reading!
+Ποιος μου πήρε τον σελιδοδείκτη;|Who took my bookmark?
+Μη με σπρώχνετε, κρατάω κεραυνό!|Don't push me, I'm holding lightning!
+Συναρπαστικό! Θέλει να μας σκοτώσει!|Fascinating! It wants to kill us!
+Αν γυρίσω, ζητάω αύξηση.|If I get back, I'm asking for tenure.
+Στέκεστε μέσα στον κύκλο. Βγείτε.|You're standing in the circle. Get out.
+Πώς γράφεται το «αργά και επώδυνα»;|How do you spell "slow and painful"?
+Θα χρειαστώ εθελοντή. Όχι εγώ.|I'll need a volunteer. Not me.
+@stuck
+Άνοιξε, σουσάμι! Άνοιξε, πόρτα!|Open sesame! Open, door!
+Λέει «έλξατε». Τι σημαίνει έλξατε;|It says "pull". Define pull!
+Θα τη λιώσω! Με ποιο ξόρκι;|I'll melt it! With which spell?
+@win
+Και μετά λένε ότι δεν χρειάζονται θεωρητικούς!|And they say theory is useless!
+Θα το βαλσαμώσω για την τάξη.|I'll stuff it for my classroom.
+Ο κύκλος έκλεισε. Κυριολεκτικά.|Full circle. Literally.
+Βάζω άριστα στον εαυτό μου.|I'm giving myself top marks.
+#heal Θεραπεύτρια
+@in
+Διπλή βάρδια έχω, κάντε γρήγορα.|I'm on a double shift, make it quick.
+Ποιος δεν έφερε το βιβλιάριό του;|Who forgot their health card?
+Έχω τρεις επιδέσμους για όλους. Μοιραστείτε.|I have three bandages. Share.
+Μη χτυπήσει κανείς πριν πιω καφέ.|Nobody get hurt before my coffee.
+Πάρτε χαρτάκι με αριθμό.|Take a number.
+Ελπίζω να φορέσατε καθαρές κάλτσες.|I hope you all wore clean socks.
+Εγώ δεν έπρεπε να είμαι εδώ σήμερα.|I wasn't even supposed to be here today.
+@heal
+Ένα φιλάκι και πέρασε!|A little kiss and it's all better!
+Σήκω, δεν έχεις τίποτα!|Get up, you're fine!
+Βάλε λίγο σάλιο και προχώρα!|Spit on it and carry on!
+Έτοιμος! Ο επόμενος!|Done! Next!
+Μην το ξύνεις!|Don't scratch it!
+Πάρε ένα χάπι και πάψε!|Take a pill and hush!
+Ράμματα στο πόδι, στα όρθια!|Stitches, standing up, no waiting!
+Πού πονάει; Παντού; Τέλεια.|Where does it hurt? Everywhere? Great.
+Το έκοψε; Το κολλάμε!|It came off? We'll glue it on!
+Θεραπεία χωρίς ραντεβού!|No appointment needed!
+@hit
+Χτυπάς νοσοκόμα; Ντροπή σου!|You'd hit a nurse? Shame on you!
+Ποιος γιατρεύει τη γιατρό;|Who heals the healer?
+Αυτό μπαίνει στο ποινολόγιο!|That's going in your file!
+Η πλάτη μου! Ήταν ήδη χάλια!|My back! It was already ruined!
+Για αυτό δεν παίρνω επίδομα!|I don't get hazard pay for this!
+Η ποδιά ήταν καθαρή!|This apron was clean!
+Άουτς! Μέτριος πόνος, έξι στα δέκα!|Ouch! Moderate pain, six out of ten!
+@ctr
+Πρόληψη, παιδιά! Τα λέω εγώ!|Prevention, people! I keep saying it!
+Ήρθα προετοιμασμένη.|I came prepared.
+Το εμβόλιο έπιασε!|The vaccine works!
+Μέσα στα φυσιολογικά όρια.|Well within normal limits.
+Ούτε τσιρότο δεν χρειάζομαι!|I don't even need a plaster!
+@weak
+Αυτό δεν το καλύπτει το ταμείο!|Insurance does not cover this!
+Παρενέργεια! Παρενέργεια!|Side effect! Side effect!
+Λάθος διάγνωση!|Misdiagnosis!
+Χρειάζομαι δεύτερη γνώμη!|I need a second opinion!
+Αλλάξτε αγωγή, γρήγορα!|Change the treatment, quickly!
+@flee
+Τελείωσε η βάρδια μου!|My shift is over!
+Παίρνω αναρρωτική!|I'm taking sick leave!
+Ζητάω μετάθεση!|I want a transfer!
+Κλείσαμε! Περάστε Δευτέρα!|We're closed! Come back Monday!
+Δεν με πληρώνουν αρκετά!|They don't pay me enough!
+Πάω για επιδέσμους! Στο άλλο χωριό!|Going for bandages! In the next village!
+Απεργία! Από τώρα!|I'm on strike! Starting now!
+Γιάτρεψε τον εαυτό σου!|Heal yourself!
+@fear
+Τόσα χρόνια στα επείγοντα, τέτοιο δεν έχω δει!|Years in the emergency room, never seen that!
+Θέλω κι εγώ ένα ηρεμιστικό!|I need a sedative too!
+Πού είναι το υπόλοιπο;|Where's the rest of him?
+Εντάξει, αυτό δεν ράβεται!|Okay, that one can't be stitched!
+Αναπνέω. Εισπνοή. Ουρλιαχτό!|Breathing. In. And scream!
+Καθαρίστρια! Χρειαζόμαστε καθαρίστρια!|Cleaner! We need a cleaner!
+@grab
+Χέρια πλυμένα έχεις;|Did you wash those hands?
+Είμαι γεμάτη φάρμακα!|I'm full of medicine!
+Θα σε πιάσει το στομάχι σου!|You'll get a stomach ache!
+Ασ’ με κάτω, έχω ασθενείς!|Put me down, I have patients!
+Επείγον! Εγώ είμαι το επείγον!|Emergency! I'm the emergency!
+Θα σου γράψω δίαιτα! Χορτάρια!|I'll put you on a diet! Greens!
+@ally
+Ώρα θανάτου: τώρα.|Time of death: now.
+Αυτός δεν είχε ραντεβού.|That one had no appointment.
+Τον είχα μόλις μπαλώσει!|I'd only just patched him up!
+Άδειασε ένα κρεβάτι.|Well, that frees up a bed.
+Κάποιος να το πει στη γυναίκα του. Όχι εγώ.|Someone tell his wife. Not me.
+Ούτε με κόλλα δεν σώζεται.|Not even glue will save that.
+@gen
+Ποιος σας έμαθε να κρατάτε σπαθί; Ο χασάπης;|Who taught you to hold a sword? The butcher?
+Μη στέκεστε στα αίματα, γλιστράνε!|Don't stand in the blood, it's slippery!
+Ένας ένας! Δεν έχω δέκα χέρια!|One at a time! I haven't got ten hands!
+Ποιος αιμορραγεί στα παπούτσια μου;|Who's bleeding on my shoes?
+Πιείτε νερό!|Drink some water!
+Πόσα δάχτυλα βλέπεις; Πόσα έχεις;|How many fingers do you see? How many do you have?
+Ησυχία, εδώ είναι ιατρείο!|Quiet, this is a clinic!
+Μην πεθάνει κανείς, έχω χαρτούρα!|Nobody die, I've got paperwork!
+Θα σας βάλω όλους οροθεραπεία!|I'm putting you all on a drip!
+@stuck
+Ανοίξτε! Επείγον περιστατικό!|Open up! Medical emergency!
+Έξοδος κινδύνου είναι αυτή;|Is this the fire exit?
+@win
+Και τώρα, σφουγγάρισμα.|And now, mopping up.
+Το τέρας δήλωσε θάνατο. Επιτέλους.|The monster is discharged. Permanently.
+Σήμερα κοιμάμαι δώδεκα ώρες.|Tonight I sleep twelve hours.
+#scr Γραφιάς
+@in
+Όνομα, επίθετο και πόσα κεφάλια έχετε;|Name, surname, and number of heads?
+Κεφάλαιο πρώτο: μπαίνουμε σαν ηλίθιοι.|Chapter one: we walk in like fools.
+Είμαι ο Τύπος. Μη με χτυπάτε.|I'm the press. Don't hit me.
+Μια δήλωση για τους αναγνώστες μας;|A word for our readers?
+Μελάνι έχω. Θάρρος δεν έχω.|I have ink. I have no courage.
+Εγώ απλώς κρατάω πρακτικά.|I'm only here to take the minutes.
+Κάντε κάτι θεαματικό, έχω προθεσμία.|Do something dramatic, I'm on a deadline.
+@note
+Ο μάρτυρας έχασε το κεφάλι του. Επί λέξει.|The witness lost his head. I quote.
+Γράφω, γράφω!|Writing, writing!
+Πώς γράφεται το «ουρλιαχτό»;|How do you spell "shriek"?
+Πιο αργά, δεν προλαβαίνω!|Slower, I can't keep up!
+Ωραίο! Μπορείτε να το ξανακάνετε;|Lovely! Could you do that again?
+Τρία θαυμαστικά. Όχι, τέσσερα!|Three exclamation marks. No, four!
+Αυτό πάει πρωτοσέλιδο!|That's front page!
+Στο χρονικό γράφω ότι ήμουν μπροστά.|In my version I'm at the front.
+Ύψος: τεράστιο. Διάθεση: κακή.|Height: huge. Mood: bad.
+Το σκίτσο βγήκε τρεμάμενο.|The sketch came out shaky.
+Παράγραφος. Αίμα. Τελεία.|New paragraph. Blood. Full stop.
+Σημείωση: έχει και πίσω δόντια.|Note: it has back teeth too.
+Μπορεί κάποιος να ζήσει για συνέντευξη;|Could someone survive for an interview?
+Η αλήθεια πονάει. Κυρίως αυτούς.|The truth hurts. Mostly them.
+Να βάλω «σφαγή» ή «σφαγούλα»;|Shall I put "massacre" or "small massacre"?
+@hit
+Χτυπάς δημοσιογράφο;|You're hitting a journalist?
+Χύθηκε το μελάνι! Ή είναι αίμα;|I spilled the ink! Or is that blood?
+Θα το γράψω κι αυτό!|I'm writing that down too!
+Λογοκρισία! Αυτό είναι λογοκρισία!|Censorship! This is censorship!
+Η πένα μου! Ήταν δώρο!|My quill! It was a gift!
+Είμαι ουδέτερος!|I'm neutral!
+@flee
+Γέμισε το τετράδιο!|The notebook is full!
+Τα έγραψα όλα! Όλα!|I got everything! Everything!
+Σταματήστε τα πιεστήρια!|Stop the presses!
+Θα το μάθει όλο το χωριό!|The whole village will hear about this!
+Αποκλειστικό! Αποκλειστικό!|Exclusive! Exclusive!
+Η πένα τρέχει πιο γρήγορα από το σπαθί!|The pen runs faster than the sword!
+Φεύγω, κλείνει το τυπογραφείο!|Must dash, the printer closes!
+Αύριο διαβάστε με!|Read me tomorrow!
+Έχω πηγές! Και πόδια!|I have sources! And legs!
+Συνέχεια στο επόμενο φύλλο!|To be continued in the next issue!
+@fear
+Χωρίς σχόλια! Χωρίς σχόλια!|No comment! No comment!
+Σβήνω, σβήνω, δεν το είδα!|Erasing, erasing, never saw it!
+Αυτό δεν περνάει από τον αρχισυντάκτη!|The editor will never print that!
+Στα αθλητικά ήθελα να πάω!|I wanted the sports page!
+Τρέμει ο γραφικός μου χαρακτήρας!|My handwriting is shaking!
+@grab
+Μη! Δεν έκανα αντίγραφο!|No! I didn't make a copy!
+Θα γράψω ότι ήσουν ευγενικό!|I'll write that you were polite!
+Διορθώνω! Ό,τι θες διορθώνω!|I'll correct it! Anything you like!
+Άσε με τουλάχιστον να βάλω τίτλο!|At least let me finish the headline!
+Το χαρτί δεν τρώγεται!|Paper isn't food!
+@ally
+Ήταν καλή πηγή. Τώρα είναι λίμνη.|He was a good source. Now he is a puddle.
+Με δύο λάμδα το όνομά του;|Was his name spelled with two L's?
+Μια γραμμή στις κηδείες.|One line in the obituaries.
+Πρόλαβε να πει κάτι; Τελευταία λόγια;|Any last words? Did anyone catch them?
+Αλλάζω τον τίτλο.|I'm changing the headline.
+Διαγράφω από τη λίστα. Τακ.|Crossing him off. Tick.
+@alone
+Μόνο εγώ έμεινα; Κακό ρεπορτάζ.|Just me left? This is a bad assignment.
+Ας μιλήσουμε σαν πολιτισμένοι.|Let's talk like civilized people.
+Εγώ δεν είμαι καν μαζί τους!|I'm not even with them!
+@stuck
+Η πόρτα κόλλησε, γράφω δίπλα στον θάνατο!|Door's stuck, reporting live from my death!
+Χτυπάω και δεν ανοίγει κανείς!|I'm knocking and nobody answers!
+@win
+Τίτλος: «Εγώ το νίκησα».|Headline: "I Beat It."
+Το τέρας δεν ήταν διαθέσιμο για σχόλιο.|The monster was unavailable for comment.
+Τέλος. Υπογραφή. Παρακαλώ πληρώστε με.|The end. Signed. Please pay me.
+#kni Σερ Καλπάκης
+@in
+Κάνε πέρα, θηρίο! Το άλογο δεν έχει φρένα!|Out of the way, beast! The horse has no brakes!
+Σερ Καλπάκης! Οι κυρίες με ξέρουν!|Sir Gallopalot! The ladies know me!
+Ήρθα με άλογο. Εσύ με τι ήρθες;|I came on a horse. What did you come on?
+Ποιος θα κρατήσει το άλογο; Κανείς; Ντροπή.|Who will hold the horse? Nobody? Shameful.
+Έχω σπίτι με πύργο. Μικρό πύργο.|I own a house with a tower. A small tower.
+Υποκλίσου, είμαι ευγενής!|Bow, I'm nobility!
+@dash
+Έφοδος!|Charge!
+Τρέχα, Ψαρή, τρέχα!|Run, Dapple, run!
+Στρίψε! Στρίψε! Δεν στρίβει!|Turn! Turn! He won't turn!
+Για την τιμή και τον πύργο!|For honour and my tower!
+Κοντάρι ευθεία, μάτια κλειστά!|Lance straight, eyes shut!
+Κάντε χώρο για τους ευγενείς!|Make way for the nobility!
+Με τέσσερα πόδια νικάω!|I win by four legs!
+Πάμε, Ψαρή, για ένα καρότο!|Come on, Dapple, there's a carrot in it!
+@tired
+Ουφ… ένα λεπτό.|Phew... one minute.
+Το άλογο λαχάνιασε!|The horse is out of breath!
+Θέλει νερό ο Ψαρής!|Dapple needs water!
+Διάλειμμα για βρώμη!|Oat break!
+Μην κοιτάς, ξεκουραζόμαστε!|Don't look, we're resting!
+Έφαγε πολύ το πρωί!|He had a big breakfast!
+Παρκάρουμε για λίγο.|We're just parking.
+@hit
+Την πανοπλία! Είναι οικογενειακή!|The armor! It's an heirloom!
+Χτύπα εμένα, όχι το άλογο!|Hit me, not the horse!
+Πρόσεχε το λοφίο!|Mind the plume!
+Αυτό δεν το κάνει ένας κύριος!|A gentleman would never!
+Θα το μάθει ο πατέρας μου!|My father will hear of this!
+Ζητώ μονομαχία! Άλλη μέρα!|I demand a duel! Another day!
+@low
+Το άλογο θέλει να φύγει. Εγώ όχι. Ψέματα.|The horse wants to leave. I don't. That's a lie.
+Στάζω γαλάζιο αίμα! Κόκκινο βγαίνει!|I'm bleeding blue blood! It looks red!
+Σου δίνω τον πύργο! Τον μισό!|I'll give you the tower! Half of it!
+@ally
+Ήταν απλός κόσμος.|They were common folk anyway.
+Θα τους κάνω άγαλμα. Μικρό.|I'll put up a statue. A small one.
+Εγώ φταίω, δεν είχαν άλογα.|My fault, they had no horses.
+@die
+Πείτε στον Ψαρή… ότι φταίει αυτός.|Tell Dapple... it was his fault.
+Ποιος θα πληρώσει τον στάβλο;|Who will pay the stable?
+@win
+Μπράβο, Ψαρή! Και εμένα, λίγο.|Well done, Dapple! And me, slightly.
+Το τέρας έπεσε! Φέρτε ζωγράφο!|The beast has fallen! Fetch a painter!
+Καρότα για όλους!|Carrots for everyone!
+@gen
+Ο Ψαρής ψηφίζει να γυρίσουμε σπίτι.|Dapple votes we go home.
+Έλα πιο μπροστά, μη με κουράζεις!|Come closer, don't tire me out!
+Κρατάω τα ηνία. Αυτός κρατάει εμένα.|I hold the reins. He holds me.
+#doc Γιατρίνα
+@in
+Ποιος πονάει; Όλοι; Ωραία.|Who's in pain? Everyone? Lovely.
+Έφερα το μεγάλο πριόνι!|I brought the big saw!
+Βγάλε γλώσσα! Παναγία μου!|Stick out your tongue! Good heavens!
+Ανοίξαμε! Χωρίς αναισθητικό!|We're open! No anaesthetic!
+Μμμ, τέτοια δόντια πρώτη φορά βγάζω!|Mmm, I've never pulled teeth like those!
+@atk
+Ώρα για το σιρόπι σου!|Time for your syrup!
+Πρόσεχε, τσούζει λιγάκι!|Careful, this stings a little!
+Μία δόση στο κεφάλι!|One dose, to the head!
+Ανακινήστε πριν από τη χρήση!|Shake well before use!
+Τρεις φορές τη μέρα, στο πρόσωπο!|Three times a day, to the face!
+Μη φοβάσαι, είναι πειραματικό!|Don't worry, it's experimental!
+Ληγμένο ήταν; Δεν πειράζει!|Was that expired? Never mind!
+@raise
+Σήκω, έχεις ακόμα τρία άκρα!|Get up, you still have three limbs!
+Δεν πεθαίνεις αν δεν υπογράψω!|You're not dead until I sign!
+Ζντουπ! Πάλι ζωντανός!|Zap! Alive again!
+Το έραψα ανάποδα, αλλά δουλεύει!|I sewed it on backwards, but it works!
+Κανείς δεν φεύγει χωρίς εξιτήριο!|Nobody leaves without a discharge!
+Ανάσταση με έκπτωση!|Resurrection, half price!
+@raised
+Πάλι εγώ;|Me again?
+Πέντε λεπτά ακόμα…|Five more minutes...
+Είδα φως! Ήταν το πριόνι της.|I saw a light! It was her saw.
+Αυτό το χέρι δεν είναι δικό μου!|This isn't my arm!
+Ήμουν καλύτερα πεθαμένος!|I was better off dead!
+@hit
+Μμμ! Ενδιαφέρον κάταγμα!|Mmm! Interesting fracture!
+Αυτό το ράβω μόνη μου!|I'll stitch that myself!
+Χτυπάς σαν φοιτητής!|You hit like a student!
+Σπάσε κάτι άλλο, αυτό το έχω!|Break something else, I've got that one!
+Δεν πόνεσε, έχω πάρει δείγματα!|Didn't hurt, I've had the samples!
+@low
+Κάποιος να με γιατρέψει. Α, εγώ είμαι.|Somebody get a doctor. Oh, that's me.
+Χάνω αίμα! Μαζέψτε το, είναι καλό!|I'm losing blood! Save it, it's good stuff!
+Πρόγνωση: κακή.|Prognosis: poor.
+@ally
+Μην τον πετάξετε, θα μου χρειαστεί!|Don't throw him away, I'll need him!
+Ανταλλακτικά! Τέλεια!|Spare parts! Wonderful!
+Αυτός θέλει δύο ασπιρίνες.|He'll need two aspirins.
+@die
+Κρατήστε μου ένα κρεβάτι…|Save me a bed...
+Ο γιατρός… δεν είναι μέσα.|The doctor... is out.
+@win
+Τώρα η νεκροψία! Το αγαπημένο μου!|Now the autopsy! My favourite!
+Θα το κάνω δωρεά στην επιστήμη. Σε κομμάτια.|I'll donate it to science. In pieces.
+@gen
+Μη φωνάζεις, τρομάζεις τα πριόνια μου!|No shouting, you will scare my saws!
+Ο επόμενος ασθενής είναι μεγάλος!|The next patient is a big one!
+Κάθισε, να σου πάρω την πίεση!|Sit down, let me take your pressure!
+#boss Εκλεκτός
+@in
+Διάβασα τα πάντα για σένα.|I've read everything about you.
+Η προφητεία λέει ότι χάνεις.|The prophecy says you lose.
+Με διάλεξαν. Από έναν υποψήφιο.|I was chosen. Out of one candidate.
+Γεννήθηκα γι’ αυτό. Και για τα μαλλιά μου.|I was born for this. And for my hair.
+Επιτέλους, κάποιος στο ύψος μου. Σχεδόν.|Finally, someone at my level. Almost.
+@atk
+Το πεπρωμένο χτυπάει!|Destiny strikes!
+Αυτό το έγραψαν τα άστρα!|The stars wrote that one!
+Μπροστά μου, γονατιστό!|On your knees before me!
+Κεφάλαιο τελευταίο!|Final chapter!
+Για τους θαυμαστές μου!|This one's for my fans!
+Έτσι τελειώνουν οι θρύλοι!|This is how legends end!
+@swclaw
+Από κοντά; Φοράω σίδερα.|Close up? I'm wearing iron.
+Αυτό το γράφει στη σελίδα ένα.|That's on page one.
+@swfire
+Πάλι αυτό; Έχω καθρέφτη.|That again? I brought a mirror.
+Κοίτα τον εαυτό σου πρώτα!|Take a look at yourself first!
+@swstomp
+Στο πάτωμα; Έχω ελατήρια!|The floor? I've got springs!
+Πηδάω και γελάω!|I hop and I laugh!
+@swcharge
+Τρέχεις; Έχω κοντάρι.|Running at me? I have a pike.
+Έλα, έλα, πέσε πάνω του!|Come on, run right into it!
+@hit
+Αυτό δεν το έλεγε η προφητεία!|The prophecy didn't mention that!
+Τα μαλλιά μου!|My hair!
+Χτύπησες πεπρωμένο!|You just hit destiny!
+Τυχερό ήταν!|Lucky shot!
+Ξέρεις ποιος είμαι εγώ;|Do you know who I am?
+@low
+Ο Εκλεκτός δεν ιδρώνει. Στάζει.|The Chosen One doesn't sweat. He glistens.
+Μήπως διάλεξαν λάθος;|Did they choose the wrong guy?
+Ξαναδιαβάζω την προφητεία, ένα λεπτό!|Let me reread the prophecy, one second!
+@ally
+Κομπάρσοι.|Extras.
+Θα τους αναφέρω στον λόγο μου.|I'll mention them in my speech.
+Χωρίς θυσίες δεν έχει τραγούδι.|No sacrifice, no ballad.
+@die
+Μα… ήμουν… ο Εκλεκτός…|But... I was... the Chosen One...
+Διαλέξτε… άλλον…|Choose... someone else...
+@win
+Φυσικά και νίκησα. Το έγραφε.|Of course I won. It was written.
+Η ουρά για αυτόγραφα είναι αριστερά.|The autograph line is on the left.
+Τα αγάλματά μου να είναι ψηλά.|Make my statues tall.
+@gen
+Σταθείτε πίσω μου. Πιο πίσω. Μου κρύβετε το φως.|Stand behind me. Further. You are in my light.
+Όλοι αυτό το πρόσωπο κοιτάνε.|Everybody's here for this face.
+Πρόσεχε, με γράφουν τα βιβλία!|Careful, books are written about me!
+Κάνε κάτι καινούργιο, βαρέθηκα.|Do something new, I'm bored.
+Θα σε κάνω υποσημείωση.|I'll make you a footnote.
