@@ -620,6 +620,12 @@ for(const a of AK){const b=$('b_'+a);b.onpointerdown=e=>{e.preventDefault();inp.
 const KM={KeyJ:'claw',KeyK:'fire',KeyL:'stomp',KeyI:'charge',Space:'claw'};
 addEventListener('keydown',e=>{keys[e.code]=1;if(e.code=='Escape')pause(!paused);if(KM[e.code]&&G.on){e.preventDefault();inp.b=inp.q=KM[e.code];inp.qt=.35}if(/^Arrow/.test(e.code)&&G.on)e.preventDefault()});addEventListener('keyup',e=>{keys[e.code]=0;if(KM[e.code]==inp.b)inp.b=null});
 addEventListener('blur',()=>{for(const k in keys)keys[k]=0;inp.b=null});addEventListener('contextmenu',e=>e.preventDefault());
+// --- τα κουμπιά των οθονών πιάνουν και με δεύτερο δάχτυλο: με το πρώτο κάτω, το κινητό δεν στέλνει click
+let tp=null,gh=-9e9;
+addEventListener('pointerdown',e=>{if(e.pointerType=='mouse')return;const b=e.target.closest&&e.target.closest('.scr button');tp=b&&!b.disabled?{id:e.pointerId,b,x:e.clientX,y:e.clientY}:tp},true);
+addEventListener('pointercancel',e=>{if(tp&&tp.id==e.pointerId)tp=null},true);
+addEventListener('pointerup',e=>{if(!tp||tp.id!=e.pointerId)return;const q=tp;tp=null;if(hyp(e.clientX-q.x,e.clientY-q.y)>26||!q.b.isConnected)return;gh=performance.now();q.b.click()},true);
+addEventListener('click',e=>{if(e.isTrusted&&performance.now()-gh<700&&e.target.closest&&e.target.closest('.scr')){e.stopPropagation();e.preventDefault()}},true);
 // --- κάμερα: χωράει όλη η αίθουσα, κάτω μένει χώρος για τα χέρια
 let VW=0,VH=0;const camP=new THREE.Vector3;
 function fit(){VW=innerWidth;VH=innerHeight;ren.setSize(VW,VH,false);const por=VH>VW,hh=por?Math.min(VH*.86,VW*1.75):VH;cam.aspect=VW/hh;cam.setViewOffset(VW,hh,0,por?-34:0,VW,VH);

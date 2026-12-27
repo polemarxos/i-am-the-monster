@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.2",
+    "date": "2026-12-27",
+    "changes": [
+      "Buttons on the newspaper, lair and pause screens now react even while another finger is still on the screen."
+    ],
+    "changes_el": [
+      "Τα κουμπιά στην εφημερίδα, στη φωλιά και στην παύση πιάνουν και όταν έχεις ακόμα άλλο δάχτυλο στην οθόνη."
+    ]
+  },
+  {
     "version": "0.1.1",
     "date": "2026-12-27",
     "changes": [
