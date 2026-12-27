@@ -616,7 +616,9 @@ const inp={x:0,z:0,b:null},keys={};let sid=null,sx,sy;
 $('c').addEventListener('pointerdown',e=>{if(sid!==null)return;sid=e.pointerId;sx=e.clientX;sy=e.clientY;try{$('c').setPointerCapture(sid)}catch(_){}const s=$('stick');s.style.cssText=`display:block;left:${sx}px;top:${sy}px`;s.firstChild.style.transform=''});
 addEventListener('pointermove',e=>{if(e.pointerId!==sid)return;let dx=e.clientX-sx,dy=e.clientY-sy,l=hyp(dx,dy);if(l>50){sx+=dx*(1-50/l);sy+=dy*(1-50/l);dx*=50/l;dy*=50/l;$('stick').style.left=sx+'px';$('stick').style.top=sy+'px'}inp.x=dx/42;inp.z=dy/42;$('stick').firstChild.style.transform=`translate(${dx}px,${dy}px)`});
 for(const k of['pointerup','pointercancel'])addEventListener(k,e=>{if(e.pointerId===sid){sid=null;inp.x=inp.z=0;$('stick').style.display='none'}});
-for(const a of AK){const b=$('b_'+a);b.onpointerdown=e=>{e.preventDefault();inp.b=a;inp.q=a;inp.qt=.35;b.classList.add('on');b.pid=e.pointerId;try{b.setPointerCapture(e.pointerId)}catch(_){}};b.onpointerup=b.onpointercancel=()=>{b.classList.remove('on');if(inp.b==a)inp.b=null}}
+// οι επιθέσεις ακούνε στο πλαίσιο, γιατί τα κουμπιά ξαναφτιάχνονται σε κάθε παιχνίδι
+const held={};$('btns').addEventListener('pointerdown',e=>{const b=e.target.closest('.a');if(!b)return;e.preventDefault();const a=b.id.slice(2);held[e.pointerId]=a;inp.b=inp.q=a;inp.qt=.35;b.classList.add('on')});
+for(const k of['pointerup','pointercancel'])addEventListener(k,e=>{const a=held[e.pointerId];if(!a)return;delete held[e.pointerId];const b=$('b_'+a);if(b)b.classList.remove('on');if(inp.b==a)inp.b=Object.values(held)[0]||null});
 const KM={KeyJ:'claw',KeyK:'fire',KeyL:'stomp',KeyI:'charge',Space:'claw'};
 addEventListener('keydown',e=>{keys[e.code]=1;if(e.code=='Escape')pause(!paused);if(KM[e.code]&&G.on){e.preventDefault();inp.b=inp.q=KM[e.code];inp.qt=.35}if(/^Arrow/.test(e.code)&&G.on)e.preventDefault()});addEventListener('keyup',e=>{keys[e.code]=0;if(KM[e.code]==inp.b)inp.b=null});
 addEventListener('blur',()=>{for(const k in keys)keys[k]=0;inp.b=null});addEventListener('contextmenu',e=>e.preventDefault());

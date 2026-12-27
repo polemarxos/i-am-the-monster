@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.3",
+    "date": "2026-12-27",
+    "changes": [
+      "The attack buttons work on phones again."
+    ],
+    "changes_el": [
+      "Τα κουμπιά επίθεσης δουλεύουν ξανά στο κινητό."
+    ]
+  },
+  {
     "version": "0.1.2",
     "date": "2026-12-27",
     "changes": [
