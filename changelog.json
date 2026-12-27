@@ -1,3 +1,22 @@
 [
-  {"version": "0.1.0", "date": "2026-12-27", "changes": ["First test version."], "changes_el": ["Πρώτη δοκιμαστική έκδοση."]}
+  {
+    "version": "0.1.1",
+    "date": "2026-12-27",
+    "changes": [
+      "The first monster is now stone with lava cracks, like the icon."
+    ],
+    "changes_el": [
+      "Το πρώτο τέρας είναι τώρα από πέτρα με ρωγμές λάβας, όπως στο εικονίδιο."
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "date": "2026-12-27",
+    "changes": [
+      "First test version."
+    ],
+    "changes_el": [
+      "Πρώτη δοκιμαστική έκδοση."
+    ]
+  }
 ]
