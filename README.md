@@ -1,6 +1,6 @@
 # Εγώ είμαι το τέρας / I Am the Monster
 
-<img src="art/app-icon.png" width="150" alt="A horned stone monster with lava cracks charging in a dungeon">
+<img src="art/app-icon.png" width="150" alt="A dark monster with red eyes reaching out under a red moon">
 
 <p><img src="hub/screens/2.jpg" width="24%" alt="The lava monster executes a hero"> <img src="hub/screens/3.jpg" width="24%" alt="The Minotaur in the lava room"> <img src="hub/screens/4.jpg" width="24%" alt="Medusa in the spider crypt"> <img src="hub/screens/5.jpg" width="24%" alt="The Cyclops against the Chosen One"></p>
 
