@@ -41,7 +41,8 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           if [ -z "$MONSTER_KEYSTORE" ] || gh release view "v$V" > /dev/null 2>&1; then exit 0; fi
-          gh release create "v$V" dist/IAmTheMonster.apk --target "$GITHUB_SHA" --title "I Am the Monster $V" --notes-file notes.md
+          case "$V" in *beta*) pre=--prerelease;; *) pre=;; esac
+          gh release create "v$V" dist/IAmTheMonster.apk $pre --target "$GITHUB_SHA" --title "I Am the Monster $V" --notes-file notes.md
           # the game and Agora read this file to see that there is a new version
           printf '{"versionCode": %s, "versionName": "%s", "apk": "https://github.com/%s/releases/download/v%s/IAmTheMonster.apk"}\n' "$(sed -n 2p version.txt | tr -d '\r ')" "$V" "$GITHUB_REPOSITORY" "$V" > hub/feed.json
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

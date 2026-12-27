@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.2.0-beta",
+    "date": "2026-12-27",
+    "changes": [
+      "First public beta. The game updates itself: it looks for a new version in the main menu and installs it with one tap."
+    ],
+    "changes_el": [
+      "Πρώτη δημόσια beta. Το παιχνίδι ενημερώνεται μόνο του: ψάχνει για νέα έκδοση στο κεντρικό μενού και την εγκαθιστά με ένα πάτημα."
+    ]
+  },
+  {
     "version": "0.1.3",
     "date": "2026-12-27",
     "changes": [

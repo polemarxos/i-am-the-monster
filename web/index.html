@@ -57,7 +57,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 #menu h1{font-size:clamp(40px,11vw,60px)}#menu p{margin:0;font-weight:400;font-size:16px;line-height:1.35}#menu>div{gap:10px}#menu #how{font-size:14px;color:#cfc4dc}
 #mons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}#mons button{background:#120c18cc;border-radius:7px;min-height:52px;padding:6px 3px;font-size:14px;line-height:1.15}#mons button span{display:block;font-weight:400;font-size:13px;color:#cfc4dc}#mons .on{background:#fff;color:#221a26}#mons .on span{color:#5b4a66}
 #rankb{display:grid;grid-template-columns:48px 1fr 48px;gap:8px;align-items:center;background:#120c18cc;border-radius:7px;font-size:15px;line-height:1.25}#rankb button{height:48px;background:#ffffff1f;border-radius:7px;font-size:24px}#rankb button:disabled{opacity:.3}
-#upd{background:#e9c13b;color:#241c1a;border-radius:7px;min-height:46px;font-weight:800}
+#upd{background:none;color:#cfc4dc;min-height:44px;font-size:14px}#upd.new{background:#e9c13b;color:#241c1a;border-radius:7px;font-weight:800;font-size:16px}#menu #updw{font-size:14px;color:#e9c13b}
 .two{display:grid;grid-template-columns:1.2fr 1fr;gap:8px}.go.alt{background:#efe3c4;color:#241c1a;font-size:23px;padding:0 10px}
 .lair{max-width:560px}.lh{display:flex;justify-content:space-between;align-items:baseline}.lh b{font-size:18px}
 .lair h3{font:900 23px/1 "Sofia Sans Extra Condensed",sans-serif;margin:14px 0 6px;border-top:3px double var(--pink);padding-top:10px}
@@ -84,6 +84,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
  <div id="rankb"><button id="rm" aria-label="Χαμηλότερος βαθμός">−</button><span id="rt"></span><button id="rp" aria-label="Ψηλότερος βαθμός">+</button></div>
  <p id="memo"></p>
  <div class="two"><button class="go" id="start">Παίξε</button><button class="go alt" id="nestb"></button></div>
+ <p id="updw" hidden></p>
  <button id="upd" hidden></button>
  <p id="how"></p>
 </div></div>
@@ -698,7 +699,14 @@ function tick(dt){if(stop>0){stop-=dt;dt*=.12}T+=dt;
 function loop(t){if(!paused&&G.on&&!window.__stop)slow(t-last);const dt=Math.min(.04,(t-last)/1000||0);last=t;if(!window.__stop){if(paused)draw(0,T);else tick(dt)};requestAnimationFrame(loop)}
 requestAnimationFrame(loop);window.__tick=tick;// --- μέσα στην εφαρμογή: κουμπί πίσω και νέα έκδοση από το GitHub
  window.BACKKEY=()=>{if(paused){pause(false);return true}if($('nest').classList.contains('on')){menu();return true}if(G.on){pause(true);return true}return false};
- if(window.Droid){let u=null;const b=$('upd');fetch('https://raw.githubusercontent.com/polemarxos/i-am-the-monster/main/hub/feed.json?'+Date.now()).then(r=>r.json()).then(f=>{if(f.versionCode>Droid.code()&&f.apk){u=f;b.hidden=false;b.textContent='Νέα έκδοση '+f.versionName+': κατέβασέ την'}}).catch(()=>{});
-  b.onclick=()=>u&&Droid.update(u.apk);window.UPDATED=(st,n)=>{b.textContent={get:'Κατεβαίνει: '+n+'%',allow:'Δώσε άδεια στις ρυθμίσεις και πάτα ξανά',install:'Εγκατάσταση…',no:'Ακυρώθηκε. Πάτα για νέα προσπάθεια',err:'Δεν έγινε. Πάτα για νέα προσπάθεια'}[st]||''}}
+ if(window.Droid){const FD='https://raw.githubusercontent.com/polemarxos/i-am-the-monster/main/',b=$('upd'),wn=$('updw');let u=null,busy=false;const V=Droid.version().replace('-beta',' beta');b.hidden=false;
+  const idle=t=>{b.className='';b.textContent='Έκδοση '+V+'. '+(t||'Έλεγχος για νέα')};
+  const look4=async tell=>{if(busy)return;try{const f=await(await fetch(FD+'hub/feed.json?'+Date.now(),{cache:'no-store'})).json();
+    if(f.versionCode>Droid.code()&&f.apk){u=f;b.className='new';b.textContent='Νέα έκδοση '+f.versionName.replace('-beta',' beta')+': ενημέρωση τώρα';
+     try{const c=await(await fetch(FD+'changelog.json?'+Date.now(),{cache:'no-store'})).json(),k=c.findIndex(x=>x.version==Droid.version()),l=(k<0?c.slice(0,1):c.slice(0,k)).flatMap(x=>x.changes_el).slice(0,3);wn.textContent=l.join(' ');wn.hidden=!l.length}catch(e){}}
+    else{u=null;wn.hidden=true;idle(tell&&'Έχεις την πιο νέα')}}catch(e){idle(tell&&'Δεν βρέθηκε ίντερνετ')}};
+  idle();look4();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!busy&&!u)look4()});
+  b.onclick=()=>{if(busy)return;if(!u){b.textContent='Ψάχνω…';look4(true);return}busy=true;Droid.update(u.apk)};
+  window.UPDATED=(st,n)=>{busy=st=='get';b.textContent={get:'Κατεβαίνει: '+n+'%',allow:'Δώσε άδεια στις ρυθμίσεις και πάτα ξανά',install:'Εγκατάσταση…',no:'Ακυρώθηκε. Πάτα για νέα προσπάθεια',err:'Δεν έγινε. Πάτα για νέα προσπάθεια'}[st]||''}}
  menu();window.__inp=inp;Object.assign(window,{__menu:menu,__setMon:setMon})}
 </script></body></html>
