@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.3.0-beta",
+    "date": "2026-12-27",
+    "changes": [
+      "New graphics everywhere: realistic monsters, heroes, bosses and halls.",
+      "The Monster looks like the one on the icon. It grabs a hero and beats the others with him, instead of breathing fire.",
+      "The Cyclops eats heroes to heal, instead of shooting a beam.",
+      "Closer camera that follows you, with arrows that point to fleeing heroes."
+    ],
+    "changes_el": [
+      "Νέα γραφικά παντού: ρεαλιστικά τέρατα, ήρωες, boss και αίθουσες.",
+      "Το Τέρας είναι όπως στο εικονίδιο. Αντί για φωτιά, αρπάζει έναν ήρωα και χτυπάει τους άλλους με αυτόν.",
+      "Ο Κύκλωπας τρώει ήρωες για να γιατρευτεί, αντί να βγάζει ακτίνα.",
+      "Πιο κοντινή κάμερα που σε ακολουθεί, με βελάκια προς όποιον το σκάει."
+    ]
+  },
+  {
     "version": "0.2.1-beta",
     "date": "2026-12-27",
     "changes": [

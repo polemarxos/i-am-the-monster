@@ -7,6 +7,8 @@ from chars import P,rgb,put,ell,BVHTree
 from mon import At,ct,curve,proj,bv,BASE
 pi,sin,cos=math.pi,math.sin,math.cos
 S1=(-1,1)
+MO='mreal'if os.environ.get('LITE','1')=='1'else'mlite'
+LITE=float(os.environ.get('LITE','1'))
 # ---------- SDF
 def _d(X,e):
     if e[0]in('c','-c'):
@@ -39,7 +41,7 @@ def sdf(part,k,c,E,vox=.028,sm=.045,rough=.0,dec=.55,seed=0):
             D=D+v*rough*a*.3
     V,F,_,_=marching_cubes(D,0,spacing=(vox,)*3);V=V+lo
     me=bpy.data.meshes.new('s');me.from_pydata(V.tolist(),[],F[:,::-1].tolist());o=bpy.data.objects.new('s',me);bpy.context.scene.collection.objects.link(o)
-    m=o.modifiers.new('s','SMOOTH');m.factor=.5;m.iterations=1;m=o.modifiers.new('d','DECIMATE');m.ratio=dec;bpy.context.view_layer.update();chars.fromO(o,part,k,c)
+    m=o.modifiers.new('s','SMOOTH');m.factor=.5;m.iterations=1;m=o.modifiers.new('d','DECIMATE');m.ratio=max(.12,dec*LITE);bpy.context.view_layer.update();chars.fromO(o,part,k,c)
 def blob(part,k,c,E,vox=.035,dec=.3,sm=6,nz=0):sdf(part,k,c,E,max(.018,vox*.8),.018+.008*sm,nz*1.2,.5)
 # ---------- γούνα
 def card(part,c,Q,w,n0,uv=0,dark=.45,tip=1.25):
@@ -54,7 +56,7 @@ def fur(part,k,c,src,n,L,flow,w=.05,seed=1,keep=lambda v,nn:True):
     rnd=random.Random(seed);V=src['V'];F=src['F'];A=[]
     from mathutils.geometry import normal
     for f in F:a,b,d=V[f[0]],V[f[1]],V[f[2]];A.append((b-a).cross(d-a).length)
-    B=BVHTree.FromPolygons(V,F);n=int(n*2.1);cc=rgb(c);ctr=sum(V,Vector())/len(V)
+    B=BVHTree.FromPolygons(V,F);n=int(n*2.1*(LITE**.7));w=w*LITE**-.3;cc=rgb(c);ctr=sum(V,Vector())/len(V)
     for f in rnd.choices(F,weights=A,k=n):
         a,b,d=V[f[0]],V[f[1]],V[f[2]];u,v=rnd.random(),rnd.random()
         if u+v>1:u,v=1-u,1-v
@@ -85,7 +87,7 @@ def spike(part,k,c,p,d,l,r,bend=(0,0,0),n=8):
         return
     if k!='metal'and l<.6 and n<8:n=7
     p=Vector(p);d=Vector(d).normalized();b=Vector(bend)
-    chars.tube(part,k,c,[(*(p+d*l*t+b*t*t),max(.0015,r*(1-t**1.7)*(1+.06*(i%2))))for i,t in enumerate((0,.15,.3,.45,.6,.75,.9,1))],max(n,7))
+    chars.tube(part,k,c,[(*(p+d*l*t+b*t*t),max(.0015,r*(1-t**1.7)*(1+.06*(i%2))))for i,t in enumerate((0,.15,.3,.45,.6,.75,.9,1)if LITE>.9 else(0,.3,.62,1))],max(n,7)if LITE>.9 else 5)
 def eyes(p,y,z,x,r=.05,c='#ff2a10',tilt=.35,pupil=None,lid='#1a1210'):
     B=bv();r*=.74
     for s in S1:
@@ -310,9 +312,9 @@ def icon():
         sdf(q2,'claw','#14141a',E,.018,.022,.01,.6)
     return pv
 def horn(p,c,s,B,ri=True,n=16):
-    Q=curve([(s*x,y,z,r)for x,y,z,r in B],n*3);chars.tube(p,'horn',c,[(x,y,z,r*(1+(.05*(1-abs((i%3)-1)*2)if ri and i<n*2.4 else 0)))for i,(x,y,z,r)in enumerate(Q)],14)
+    Q=curve([(s*x,y,z,r)for x,y,z,r in B],n*(3 if LITE>.9 else 2));chars.tube(p,'horn',c,[(x,y,z,r*(1+(.05*(1-abs((i%3)-1)*2)if ri and i<n*2.4 else 0)))for i,(x,y,z,r)in enumerate(Q)],14 if LITE>.9 else 8)
 def ct2(p,k,c,B,n=14,s=10):
-    big=max(b[3]for b in B)>.09;chars.tube(p,k,c,curve(B,n*(2 if big else 1)),max(s,20 if big else s))
+    big=max(b[3]for b in B)>.09;chars.tube(p,k,c,curve(B,int(n*(2 if big else 1)*(1 if LITE>.9 else .7))+1),max(5,int((max(s,20)if big else s)*(1 if LITE>.9 else .7))))
 for n,f in dict(blob=blob,hair=hair,fur=fur,spike=spike,eyes=eyes,teeth=teeth,man=man,quad=quad,wolfh=wolfh,lionh=lionh,fem=fem,girlh=girlh,snakeh=snakeh,horn=horn,ct=ct2).items():setattr(mon,n,f)
 def legfur(c,c2,n=70,l=.16):
     for i in[i for i,q in enumerate(P)if q['p']in('l','r','fl','fr')and q['k']=='fur'and len(q['V'])>120]:hair(P[i]['p'],c,n*2,l*.8,lambda p:Vector((0,-1,-.3)),.045,i,i,lambda v,n:v.y>.22,c2=c2)
@@ -389,13 +391,13 @@ def finish(name,piv,out,blood=1):
 DK=dict(cerb=1.15,kali=1.0,kram=1.0,joro=.9,yeti=.75,skyl=.8,talos=.95,hydra=.85,fenr=.85,baba=.85,golem=.7)
 SKIN={'golem':'stone','baba':'wood'}
 if __name__=='__main__':
-    os.makedirs('mreal',exist_ok=True)
+    os.makedirs(MO,exist_ok=True)
     for n in sys.argv[1:]or mon.ALL+['drak']:
         bpy.ops.wm.read_factory_settings(use_empty=True);random.seed(3);P.clear();BASE[0]=0;O={}
         try:
             if n=='drak':
                 pv=icon()
-                finish(n,pv,O,0);json.dump(O[n],open(f'mreal/{n}.json','w'),separators=(',',':'));continue
+                finish(n,pv,O,0);json.dump(O[n],open(MO+'/%s.json'%n,'w'),separators=(',',':'));continue
             pv=getattr(mon,n)()
             for q in P:
                 if q['k']=='glow':continue
@@ -405,6 +407,6 @@ if __name__=='__main__':
                 if'C'in q:q['C']=[f(c)*2.3+.004 for c in q['C']]
                 if sc:q['k']='scale'
                 elif q['k']=='matte':q['k']=SKIN.get(n,'skin')if len(q['V'])>100 or n in SKIN else'matte'
-            finish(n,pv,O,0 if n in('baba',)else 1);json.dump(O[n],open(f'mreal/{n}.json','w'),separators=(',',':'))
+            finish(n,pv,O,0 if n in('baba',)else 1);json.dump(O[n],open(MO+'/%s.json'%n,'w'),separators=(',',':'))
         except Exception:
             import traceback;print('FAIL',n,traceback.format_exc()[-700:],flush=True)
