@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.4.0-beta",
+    "date": "2026-12-27",
+    "changes": [
+      "20 new monsters: Hydra, Cerberus, Harpy, Talos, Nemean Lion, Scylla, Kallikantzaros, Fenrir, Oni, Yeti, Kraken, Baba Yaga, Golem, Jorogumo, Ammit, Krampus, Nian, Manticore, Grootslang and Chupacabra. Each has its own attacks and trait.",
+      "The true myth of every monster, in the main menu.",
+      "4 new heroes: a thief who steals your bones, a bard, a hunter with a net and a bomber with a barrel.",
+      "Every hero now has his own lines, about 650 in all."
+    ],
+    "changes_el": [
+      "20 νέα τέρατα: Ύδρα, Κέρβερος, Άρπυια, Τάλως, Σκύλλα, Κράκεν, Φενρίρ, Μπάμπα Γιάγκα και άλλα. Το καθένα με δικές του επιθέσεις.",
+      "Ο αληθινός μύθος κάθε τέρατος, στο κεντρικό μενού.",
+      "4 νέοι ήρωες: κλέφτης, βάρδος, κυνηγός με δίχτυ και μπουρλοτιέρης με βαρέλι.",
+      "Κάθε ήρωας έχει τις δικές του ατάκες, περίπου 650 συνολικά."
+    ]
+  },
+  {
     "version": "0.3.0-beta",
     "date": "2026-12-27",
     "changes": [

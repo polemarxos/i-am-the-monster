@@ -49,3 +49,5 @@ r("for(let i=0;i<24;i++)mk(TR.spike,'Cone',[.1,.6,6],0xb9c2cf","for(let i=0;i<24
 r("[3.5,.24,.16],0x7a4a24","[3.5,.24,.16],0x3a2416");s=s.replace("0x4a2c5e","0x15101a").replace("0x6b3f86","0x2a1c28")
 exec(open('conv2.py').read())
 open('index.html','w').write(s)
+
+exec(open('conv3.py').read())

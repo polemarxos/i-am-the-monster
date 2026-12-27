@@ -1,0 +1,3502 @@
+[
+{
+"id": "war01",
+"c": "war",
+"k": "in",
+"el": "Ποιος είπε τέρας; Εγώ βλέπω γυμναστήριο!",
+"en": "Who said monster? I see a workout!"
+},
+{
+"id": "war02",
+"c": "war",
+"k": "in",
+"el": "Κρατήστε μου το κράνος!",
+"en": "Hold my helmet!"
+},
+{
+"id": "war03",
+"c": "war",
+"k": "in",
+"el": "Σήμερα δουλεύουμε πλάτη!",
+"en": "Today is back day!"
+},
+{
+"id": "war04",
+"c": "war",
+"k": "in",
+"el": "Η μάνα μου είπε να γυρίσω ως τις οκτώ.",
+"en": "Mum said to be home by eight."
+},
+{
+"id": "war05",
+"c": "war",
+"k": "in",
+"el": "Πιο μεγάλο το περίμενα.",
+"en": "I thought it'd be bigger."
+},
+{
+"id": "war06",
+"c": "war",
+"k": "in",
+"el": "Πρώτος μπαίνω, πρώτος τρώω!",
+"en": "First one in, first one to eat!"
+},
+{
+"id": "war07",
+"c": "war",
+"k": "in",
+"el": "Το σπαθί το πλήρωσα με δόσεις!",
+"en": "I'm still paying for this sword!"
+},
+{
+"id": "war08",
+"c": "war",
+"k": "in",
+"el": "Πίσω μου όλοι! Εκτός αν φοβάστε, τότε μπροστά.",
+"en": "Everyone behind me! Unless I'm scared, then in front."
+},
+{
+"id": "war09",
+"c": "war",
+"k": "atk",
+"el": "Φάε ατσάλι!",
+"en": "Eat steel!"
+},
+{
+"id": "war10",
+"c": "war",
+"k": "atk",
+"el": "Για το χωριό!",
+"en": "For the village!"
+},
+{
+"id": "war11",
+"c": "war",
+"k": "atk",
+"el": "Μία και καλή!",
+"en": "One clean chop!"
+},
+{
+"id": "war12",
+"c": "war",
+"k": "atk",
+"el": "Αυτή είναι για τον ξάδερφό μου!",
+"en": "That's for my cousin!"
+},
+{
+"id": "war13",
+"c": "war",
+"k": "atk",
+"el": "Και άλλη μία, κερασμένη!",
+"en": "And one more, on the house!"
+},
+{
+"id": "war14",
+"c": "war",
+"k": "atk",
+"el": "Κάτσε ακίνητο, βρε!",
+"en": "Hold still, will you!"
+},
+{
+"id": "war15",
+"c": "war",
+"k": "atk",
+"el": "Στο γόνατο! Στο γόνατο!",
+"en": "Go for the knee! The knee!"
+},
+{
+"id": "war16",
+"c": "war",
+"k": "atk",
+"el": "Έτσι κόβουμε ξύλα στο χωριό!",
+"en": "That's how we chop wood back home!"
+},
+{
+"id": "war17",
+"c": "war",
+"k": "atk",
+"el": "Δεν έχω ιδέα τι κάνω!",
+"en": "I have no idea what I'm doing!"
+},
+{
+"id": "war18",
+"c": "war",
+"k": "hit",
+"el": "Αυτό γαργάλησε!",
+"en": "That tickled!"
+},
+{
+"id": "war19",
+"c": "war",
+"k": "hit",
+"el": "Ωχ, το καλό μου πλευρό!",
+"en": "Ow, my good rib!"
+},
+{
+"id": "war20",
+"c": "war",
+"k": "hit",
+"el": "Δεν πόνεσε. Πόνεσε λίγο.",
+"en": "Didn't hurt. Hurt a bit."
+},
+{
+"id": "war21",
+"c": "war",
+"k": "hit",
+"el": "Μου χάλασες το μαλλί!",
+"en": "You messed up my hair!"
+},
+{
+"id": "war22",
+"c": "war",
+"k": "hit",
+"el": "Αυτό θα μελανιάσει!",
+"en": "That's going to bruise!"
+},
+{
+"id": "war23",
+"c": "war",
+"k": "hit",
+"el": "Στο πρόσωπο όχι, παντρεύομαι!",
+"en": "Not the face, I'm getting married!"
+},
+{
+"id": "war24",
+"c": "war",
+"k": "hit",
+"el": "Μου ’φυγε ένα δόντι!",
+"en": "There goes a tooth!"
+},
+{
+"id": "war25",
+"c": "war",
+"k": "hit",
+"el": "Ποιος σβήνει τα φώτα;",
+"en": "Who turned the lights off?"
+},
+{
+"id": "war26",
+"c": "war",
+"k": "ctr",
+"el": "Χα! Βαρύ, αλλά αξίζει!",
+"en": "Ha! Heavy, but worth it!"
+},
+{
+"id": "war27",
+"c": "war",
+"k": "ctr",
+"el": "Γι’ αυτό το κουβαλάω από το χωριό!",
+"en": "That's why I hauled this from the village!"
+},
+{
+"id": "war28",
+"c": "war",
+"k": "ctr",
+"el": "Ούτε γρατζουνιά! Σχεδόν.",
+"en": "Not a scratch! Almost."
+},
+{
+"id": "war29",
+"c": "war",
+"k": "ctr",
+"el": "Άλλο κόλπο ξέρεις;",
+"en": "Got any other tricks?"
+},
+{
+"id": "war30",
+"c": "war",
+"k": "ctr",
+"el": "Το είχαμε κάνει πρόβα!",
+"en": "We rehearsed this!"
+},
+{
+"id": "war31",
+"c": "war",
+"k": "ctr",
+"el": "Στο κατάστημα είπαν ότι αντέχει!",
+"en": "The shop said it would hold!"
+},
+{
+"id": "war32",
+"c": "war",
+"k": "weak",
+"el": "Αυτό δεν το γράφει η εγγύηση!",
+"en": "That's not in the warranty!"
+},
+{
+"id": "war33",
+"c": "war",
+"k": "weak",
+"el": "Λάθος πανοπλία! Λάθος πανοπλία!",
+"en": "Wrong armor! Wrong armor!"
+},
+{
+"id": "war34",
+"c": "war",
+"k": "weak",
+"el": "Ποιος διάλεξε εξοπλισμό;",
+"en": "Who picked the gear?"
+},
+{
+"id": "war35",
+"c": "war",
+"k": "weak",
+"el": "Θέλω τα λεφτά μου πίσω!",
+"en": "I want a refund!"
+},
+{
+"id": "war36",
+"c": "war",
+"k": "weak",
+"el": "Το σχέδιο Α απέτυχε. Σχέδιο Β δεν έχουμε.",
+"en": "Plan A failed. There is no plan B."
+},
+{
+"id": "war37",
+"c": "war",
+"k": "weak",
+"el": "Και τώρα τι κάνω εγώ;",
+"en": "And now what do I do?"
+},
+{
+"id": "war38",
+"c": "war",
+"k": "flee",
+"el": "Δεν φεύγω! Κάνω διάδρομο!",
+"en": "I'm not fleeing! It's cardio!"
+},
+{
+"id": "war39",
+"c": "war",
+"k": "flee",
+"el": "Ξέχασα το φαΐ στη φωτιά!",
+"en": "I left the stove on!"
+},
+{
+"id": "war40",
+"c": "war",
+"k": "flee",
+"el": "Πάω να φέρω τον αδερφό μου!",
+"en": "I'm getting my brother!"
+},
+{
+"id": "war41",
+"c": "war",
+"k": "flee",
+"el": "Μαμά, έρχομαι!",
+"en": "Mummy, I'm coming!"
+},
+{
+"id": "war42",
+"c": "war",
+"k": "flee",
+"el": "Τα πόδια μου αποφάσισαν!",
+"en": "My legs decided for me!"
+},
+{
+"id": "war43",
+"c": "war",
+"k": "flee",
+"el": "Πείτε ότι πέθανα ηρωικά!",
+"en": "Tell them I died a hero!"
+},
+{
+"id": "war44",
+"c": "war",
+"k": "flee",
+"el": "Αύριο πάλι! Μπορεί και ποτέ!",
+"en": "Same time tomorrow! Or never!"
+},
+{
+"id": "war45",
+"c": "war",
+"k": "flee",
+"el": "Φυλάξτε μου τη θέση!",
+"en": "Save my spot!"
+},
+{
+"id": "war46",
+"c": "war",
+"k": "flee",
+"el": "Στρατηγική υποχώρηση! Πολύ γρήγορη!",
+"en": "Tactical retreat! Very fast one!"
+},
+{
+"id": "war47",
+"c": "war",
+"k": "fear",
+"el": "Δεν κλαίω, ίδρωσαν τα μάτια μου!",
+"en": "I'm not crying, my eyes are sweating!"
+},
+{
+"id": "war48",
+"c": "war",
+"k": "fear",
+"el": "Τα γόνατά μου παίζουν ταμπούρλο!",
+"en": "My knees are playing drums!"
+},
+{
+"id": "war49",
+"c": "war",
+"k": "fear",
+"el": "Θέλω τη μαμά μου!",
+"en": "I want my mum!"
+},
+{
+"id": "war50",
+"c": "war",
+"k": "fear",
+"el": "Ποιος ούρλιαξε; Εγώ ούρλιαξα;",
+"en": "Who screamed? Was that me?"
+},
+{
+"id": "war51",
+"c": "war",
+"k": "fear",
+"el": "Να γίνω φούρναρης έπρεπε!",
+"en": "I should've been a baker!"
+},
+{
+"id": "war52",
+"c": "war",
+"k": "fear",
+"el": "Μη με κοιτάς! Κοίτα αυτόν!",
+"en": "Don't look at me! Look at him!"
+},
+{
+"id": "war53",
+"c": "war",
+"k": "fear",
+"el": "Το κράνος βρωμάει φόβο!",
+"en": "This helmet smells of fear!"
+},
+{
+"id": "war54",
+"c": "war",
+"k": "grab",
+"el": "Κάτω! Βάλε με κάτω!",
+"en": "Down! Put me down!"
+},
+{
+"id": "war55",
+"c": "war",
+"k": "grab",
+"el": "Είμαι όλο κόκαλα! Αλήθεια!",
+"en": "I'm all bones! Honest!"
+},
+{
+"id": "war56",
+"c": "war",
+"k": "grab",
+"el": "Έχω σιδερικά, θα σπάσεις δόντι!",
+"en": "I'm full of iron, you'll break a tooth!"
+},
+{
+"id": "war57",
+"c": "war",
+"k": "grab",
+"el": "Δεν έχω γράψει διαθήκη!",
+"en": "I haven't written a will!"
+},
+{
+"id": "war58",
+"c": "war",
+"k": "grab",
+"el": "Περίμενε, να το συζητήσουμε!",
+"en": "Wait, let's talk about this!"
+},
+{
+"id": "war59",
+"c": "war",
+"k": "grab",
+"el": "Η μάνα μου θα σε βρει!",
+"en": "My mother will find you!"
+},
+{
+"id": "war60",
+"c": "war",
+"k": "grab",
+"el": "Όχι εμένα, τον τοξότη!",
+"en": "Not me, take the archer!"
+},
+{
+"id": "war61",
+"c": "war",
+"k": "ally",
+"el": "Μου χρωστούσε δέκα ευρώ!",
+"en": "He owed me ten coins!"
+},
+{
+"id": "war62",
+"c": "war",
+"k": "ally",
+"el": "Θα τον εκδικηθώ! Σε λίγο!",
+"en": "I'll avenge him! In a minute!"
+},
+{
+"id": "war63",
+"c": "war",
+"k": "ally",
+"el": "Ποιος θα κουβαλάει τώρα τα πράγματα;",
+"en": "Who's carrying the bags now?"
+},
+{
+"id": "war64",
+"c": "war",
+"k": "ally",
+"el": "Κρατάω εγώ το σπαθί του!",
+"en": "Dibs on his sword!"
+},
+{
+"id": "war65",
+"c": "war",
+"k": "ally",
+"el": "Πάει ο καλύτερος. Μετά από μένα.",
+"en": "There goes the best of us. After me."
+},
+{
+"id": "war66",
+"c": "war",
+"k": "ally",
+"el": "Αυτόν δεν τον ήξερα καν!",
+"en": "I didn't even know that one!"
+},
+{
+"id": "war67",
+"c": "war",
+"k": "gen",
+"el": "Εγώ είμαι το μυαλό της ομάδας. Αλίμονό μας.",
+"en": "I am the brains of this team. We are doomed."
+},
+{
+"id": "war68",
+"c": "war",
+"k": "gen",
+"el": "Κύκλωσέ το! Εσύ, από εκεί!",
+"en": "Surround it! You, over there!"
+},
+{
+"id": "war69",
+"c": "war",
+"k": "gen",
+"el": "Μη σπρώχνετε, όλοι θα πεθάνουμε!",
+"en": "No pushing, we'll all get to die!"
+},
+{
+"id": "war70",
+"c": "war",
+"k": "gen",
+"el": "Κάποιος να του μιλήσει ευγενικά!",
+"en": "Somebody try asking nicely!"
+},
+{
+"id": "war71",
+"c": "war",
+"k": "gen",
+"el": "Τι τρώει και έγινε έτσι;",
+"en": "What does it eat to get like that?"
+},
+{
+"id": "war72",
+"c": "war",
+"k": "gen",
+"el": "Κάνε πως ξέρεις τι κάνεις!",
+"en": "Just look like you know what you're doing!"
+},
+{
+"id": "war73",
+"c": "war",
+"k": "gen",
+"el": "Ποιος είχε το σχέδιο;",
+"en": "Who had the plan?"
+},
+{
+"id": "war74",
+"c": "war",
+"k": "gen",
+"el": "Ιδρώνω κάτω από το σίδερο!",
+"en": "I'm boiling in this tin!"
+},
+{
+"id": "war75",
+"c": "war",
+"k": "gen",
+"el": "Αν γυρίσω, θα πω ότι ήταν δέκα!",
+"en": "If I make it, I'll say there were ten!"
+},
+{
+"id": "war76",
+"c": "war",
+"k": "stuck",
+"el": "Τράβα! Όχι, σπρώξε!",
+"en": "Pull! No, push!"
+},
+{
+"id": "war77",
+"c": "war",
+"k": "stuck",
+"el": "Ανοίξτε! Είμαι ήρωας!",
+"en": "Open up! I'm a hero!"
+},
+{
+"id": "war78",
+"c": "war",
+"k": "stuck",
+"el": "Ποιος κλείδωσε;",
+"en": "Who locked this?"
+},
+{
+"id": "war79",
+"c": "war",
+"k": "win",
+"el": "Κεράστε με! Εγώ το έριξα!",
+"en": "Drinks on you lot! I killed it!"
+},
+{
+"id": "war80",
+"c": "war",
+"k": "win",
+"el": "Το κεφάλι του πάει πάνω από το τζάκι!",
+"en": "That head goes over my fireplace!"
+},
+{
+"id": "war81",
+"c": "war",
+"k": "win",
+"el": "Μάνα, νίκησα!",
+"en": "Mum, I won!"
+},
+{
+"id": "war82",
+"c": "war",
+"k": "win",
+"el": "Και τώρα, φαΐ!",
+"en": "And now, food!"
+},
+{
+"id": "arc01",
+"c": "arc",
+"k": "in",
+"el": "Από εδώ το πετυχαίνω με κλειστά μάτια.",
+"en": "I can hit it from here, eyes closed."
+},
+{
+"id": "arc02",
+"c": "arc",
+"k": "in",
+"el": "Εγώ θα στέκομαι εκεί πίσω. Μακριά.",
+"en": "I'll be back there. Way back."
+},
+{
+"id": "arc03",
+"c": "arc",
+"k": "in",
+"el": "Ωραία ακουστική για κραυγές.",
+"en": "Lovely acoustics for screaming."
+},
+{
+"id": "arc04",
+"c": "arc",
+"k": "in",
+"el": "Μην πατήσετε τα βέλη μου.",
+"en": "Mind my arrows."
+},
+{
+"id": "arc05",
+"c": "arc",
+"k": "in",
+"el": "Μέτρησα τον άνεμο. Δεν έχει. Είμαστε μέσα.",
+"en": "I checked the wind. There's none. We're indoors."
+},
+{
+"id": "arc06",
+"c": "arc",
+"k": "in",
+"el": "Μυρίζει κλεισούρα και θάνατο.",
+"en": "Smells of damp and death."
+},
+{
+"id": "arc07",
+"c": "arc",
+"k": "in",
+"el": "Τέτοιο στόχο δεν τον χάνει ούτε ο πεθερός μου.",
+"en": "Even my father-in-law couldn't miss that."
+},
+{
+"id": "arc08",
+"c": "arc",
+"k": "in",
+"el": "Ησυχία. Συγκεντρώνομαι.",
+"en": "Quiet. I'm concentrating."
+},
+{
+"id": "arc09",
+"c": "arc",
+"k": "atk",
+"el": "Στο μάτι! Περίπου!",
+"en": "Right in the eye! Roughly!"
+},
+{
+"id": "arc10",
+"c": "arc",
+"k": "atk",
+"el": "Αυτό το λέω Μαριγούλα!",
+"en": "I call this one Mary!"
+},
+{
+"id": "arc11",
+"c": "arc",
+"k": "atk",
+"el": "Ακίνητο για τη φωτογραφία!",
+"en": "Hold still for the portrait!"
+},
+{
+"id": "arc12",
+"c": "arc",
+"k": "atk",
+"el": "Πάει κι αυτό. Τρία ευρώ το ένα.",
+"en": "There goes another. Three coins each."
+},
+{
+"id": "arc13",
+"c": "arc",
+"k": "atk",
+"el": "Το έβλεπες να έρχεται;",
+"en": "Did you see that coming?"
+},
+{
+"id": "arc14",
+"c": "arc",
+"k": "atk",
+"el": "Τέχνη! Σκέτη τέχνη!",
+"en": "Art! Pure art!"
+},
+{
+"id": "arc15",
+"c": "arc",
+"k": "atk",
+"el": "Έστριψε λίγο. Φταίει ο αέρας.",
+"en": "It curved a bit. Blame the wind."
+},
+{
+"id": "arc16",
+"c": "arc",
+"k": "atk",
+"el": "Ένα στον ώμο, για αρχή!",
+"en": "One in the shoulder, for starters!"
+},
+{
+"id": "arc17",
+"c": "arc",
+"k": "atk",
+"el": "Φτερό χήνας! Το καλύτερο!",
+"en": "Goose feather! Only the best!"
+},
+{
+"id": "arc18",
+"c": "arc",
+"k": "hit",
+"el": "Πρόσεχε το τόξο! Είναι αντίκα!",
+"en": "Watch the bow! It's an antique!"
+},
+{
+"id": "arc19",
+"c": "arc",
+"k": "hit",
+"el": "Αυτό δεν ήταν αθλητικό!",
+"en": "That was not sporting!"
+},
+{
+"id": "arc20",
+"c": "arc",
+"k": "hit",
+"el": "Το χέρι μου! Το καλό!",
+"en": "My arm! The good one!"
+},
+{
+"id": "arc21",
+"c": "arc",
+"k": "hit",
+"el": "Με ακούμπησε! Αηδία!",
+"en": "It touched me! Disgusting!"
+},
+{
+"id": "arc22",
+"c": "arc",
+"k": "hit",
+"el": "Ήμουν μακριά! Πώς με έφτασες;",
+"en": "I was miles away! How did you reach me?"
+},
+{
+"id": "arc23",
+"c": "arc",
+"k": "hit",
+"el": "Μου τσαλάκωσες την κουκούλα!",
+"en": "You creased my hood!"
+},
+{
+"id": "arc24",
+"c": "arc",
+"k": "hit",
+"el": "Στοχεύω, αν δεν σε πειράζει!",
+"en": "I'm aiming, if you don't mind!"
+},
+{
+"id": "arc25",
+"c": "arc",
+"k": "hit",
+"el": "Διάλειμμα! Ζητάω διάλειμμα!",
+"en": "Time out! I call time out!"
+},
+{
+"id": "arc26",
+"c": "arc",
+"k": "ctr",
+"el": "Το είχα υπολογίσει.",
+"en": "I had calculated that."
+},
+{
+"id": "arc27",
+"c": "arc",
+"k": "ctr",
+"el": "Προβλέψιμο.",
+"en": "Predictable."
+},
+{
+"id": "arc28",
+"c": "arc",
+"k": "ctr",
+"el": "Χασμουριέμαι.",
+"en": "I'm yawning over here."
+},
+{
+"id": "arc29",
+"c": "arc",
+"k": "ctr",
+"el": "Το διάβασα στην εφημερίδα!",
+"en": "I read about that in the paper!"
+},
+{
+"id": "arc30",
+"c": "arc",
+"k": "ctr",
+"el": "Διαβασμένος εγώ, αδιάβαστο εσύ.",
+"en": "I did my homework. You didn't."
+},
+{
+"id": "arc31",
+"c": "arc",
+"k": "ctr",
+"el": "Κομψή λύση, έτσι;",
+"en": "Elegant solution, no?"
+},
+{
+"id": "arc32",
+"c": "arc",
+"k": "weak",
+"el": "Αυτό δεν ήταν στις σημειώσεις!",
+"en": "That wasn't in the notes!"
+},
+{
+"id": "arc33",
+"c": "arc",
+"k": "weak",
+"el": "Ποιος έκανε την έρευνα;",
+"en": "Who did the research?"
+},
+{
+"id": "arc34",
+"c": "arc",
+"k": "weak",
+"el": "Μας πούλησαν παλιά νέα!",
+"en": "They sold us old news!"
+},
+{
+"id": "arc35",
+"c": "arc",
+"k": "weak",
+"el": "Να μιλήσω με τον γραφιά!",
+"en": "I need a word with the scribe!"
+},
+{
+"id": "arc36",
+"c": "arc",
+"k": "weak",
+"el": "Ας πούμε ότι ήταν άσκηση.",
+"en": "Let's call this a drill."
+},
+{
+"id": "arc37",
+"c": "arc",
+"k": "weak",
+"el": "Θέλω άλλη στολή!",
+"en": "I want a different outfit!"
+},
+{
+"id": "arc38",
+"c": "arc",
+"k": "flee",
+"el": "Θα το χτυπήσω από το σπίτι μου!",
+"en": "I'll shoot it from my house!"
+},
+{
+"id": "arc39",
+"c": "arc",
+"k": "flee",
+"el": "Αλλάζω γωνία! Πολύ!",
+"en": "Changing angle! By a lot!"
+},
+{
+"id": "arc40",
+"c": "arc",
+"k": "flee",
+"el": "Τελείωσαν τα βέλη! Σχεδόν όλα!",
+"en": "Out of arrows! Nearly out!"
+},
+{
+"id": "arc41",
+"c": "arc",
+"k": "flee",
+"el": "Έχω ραντεβού για μανικιούρ!",
+"en": "I have a nail appointment!"
+},
+{
+"id": "arc42",
+"c": "arc",
+"k": "flee",
+"el": "Η τέχνη θέλει απόσταση!",
+"en": "Art needs distance!"
+},
+{
+"id": "arc43",
+"c": "arc",
+"k": "flee",
+"el": "Στείλτε τον λογαριασμό στον δήμο!",
+"en": "Send the bill to the council!"
+},
+{
+"id": "arc44",
+"c": "arc",
+"k": "flee",
+"el": "Αυτή η δουλειά δεν με αξίζει!",
+"en": "This job doesn't deserve me!"
+},
+{
+"id": "arc45",
+"c": "arc",
+"k": "flee",
+"el": "Θα γράψω κακή κριτική!",
+"en": "I'm leaving a bad review!"
+},
+{
+"id": "arc46",
+"c": "arc",
+"k": "fear",
+"el": "Τα χέρια μου τρέμουν! Τα χρυσά μου χέρια!",
+"en": "My hands are shaking! My golden hands!"
+},
+{
+"id": "arc47",
+"c": "arc",
+"k": "fear",
+"el": "Δεν βλέπω, δεν ακούω, δεν είμαι εδώ!",
+"en": "I see nothing, I hear nothing, I'm not here!"
+},
+{
+"id": "arc48",
+"c": "arc",
+"k": "fear",
+"el": "Είναι αίμα αυτό; Στο γιλέκο μου;",
+"en": "Is that blood? On my waistcoat?"
+},
+{
+"id": "arc49",
+"c": "arc",
+"k": "fear",
+"el": "Μαζεύω τα βέλη μου και φεύγω!",
+"en": "I'm packing my arrows and leaving!"
+},
+{
+"id": "arc50",
+"c": "arc",
+"k": "fear",
+"el": "Λιποθυμάω! Με στιλ!",
+"en": "I'm fainting! With style!"
+},
+{
+"id": "arc51",
+"c": "arc",
+"k": "fear",
+"el": "Ποτέ ξανά σε κλειστό χώρο!",
+"en": "Never again indoors!"
+},
+{
+"id": "arc52",
+"c": "arc",
+"k": "fear",
+"el": "Αυτό το όνειρο το έχω ξαναδεί!",
+"en": "I've had this nightmare before!"
+},
+{
+"id": "arc53",
+"c": "arc",
+"k": "grab",
+"el": "Μη με ζουλάς, τσαλακώνομαι!",
+"en": "Don't squeeze, I crease!"
+},
+{
+"id": "arc54",
+"c": "arc",
+"k": "grab",
+"el": "Τα χέρια σου είναι βρώμικα!",
+"en": "Your hands are filthy!"
+},
+{
+"id": "arc55",
+"c": "arc",
+"k": "grab",
+"el": "Είμαι λεπτός, δεν χορταίνεις!",
+"en": "I'm skinny, I won't fill you up!"
+},
+{
+"id": "arc56",
+"c": "arc",
+"k": "grab",
+"el": "Το τόξο πάρ’ το! Εμένα άσε με!",
+"en": "Take the bow! Leave me!"
+},
+{
+"id": "arc57",
+"c": "arc",
+"k": "grab",
+"el": "Από κοντά είσαι χειρότερο!",
+"en": "You're even worse up close!"
+},
+{
+"id": "arc58",
+"c": "arc",
+"k": "grab",
+"el": "Τουλάχιστον πλύσου πρώτα!",
+"en": "At least wash first!"
+},
+{
+"id": "arc59",
+"c": "arc",
+"k": "grab",
+"el": "Βοήθεια! Κάποιος λιγότερο σημαντικός!",
+"en": "Help! Someone less important!"
+},
+{
+"id": "arc60",
+"c": "arc",
+"k": "ally",
+"el": "Του το είπα να μείνει πίσω.",
+"en": "I told him to stay back."
+},
+{
+"id": "arc61",
+"c": "arc",
+"k": "ally",
+"el": "Χάλασε η σύνθεση.",
+"en": "There goes the composition."
+},
+{
+"id": "arc62",
+"c": "arc",
+"k": "ally",
+"el": "Ελπίζω να μη λερώθηκε κανένα βέλος.",
+"en": "I do hope that missed my arrows."
+},
+{
+"id": "arc63",
+"c": "arc",
+"k": "ally",
+"el": "Ήταν πολύ κοντά. Εγώ δεν είμαι.",
+"en": "He stood too close. I don't."
+},
+{
+"id": "arc64",
+"c": "arc",
+"k": "ally",
+"el": "Ένας λιγότερος στη φωτογραφία.",
+"en": "One less for the group picture."
+},
+{
+"id": "arc65",
+"c": "arc",
+"k": "ally",
+"el": "Θα του αφιερώσω το επόμενο βέλος.",
+"en": "The next arrow is for him."
+},
+{
+"id": "arc66",
+"c": "arc",
+"k": "gen",
+"el": "Σας αφήνω το εύκολο κομμάτι: να πεθάνετε.",
+"en": "I leave you the easy part: dying."
+},
+{
+"id": "arc67",
+"c": "arc",
+"k": "gen",
+"el": "Κάντε στην άκρη, δεν βλέπω!",
+"en": "Move over, I can't see!"
+},
+{
+"id": "arc68",
+"c": "arc",
+"k": "gen",
+"el": "Μην κουνιέται κανείς. Κυρίως το τέρας.",
+"en": "Nobody move. Especially the monster."
+},
+{
+"id": "arc69",
+"c": "arc",
+"k": "gen",
+"el": "Χρειάζομαι καλύτερο φως.",
+"en": "I need better light."
+},
+{
+"id": "arc70",
+"c": "arc",
+"k": "gen",
+"el": "Πιο αριστερά το τέρας, παρακαλώ!",
+"en": "Monster, a little to the left, please!"
+},
+{
+"id": "arc71",
+"c": "arc",
+"k": "gen",
+"el": "Αυτή είναι η καλή μου πλευρά.",
+"en": "This is my good side."
+},
+{
+"id": "arc72",
+"c": "arc",
+"k": "gen",
+"el": "Κερδίζουμε ή να ανησυχώ;",
+"en": "Are we winning, or should I worry?"
+},
+{
+"id": "arc73",
+"c": "arc",
+"k": "gen",
+"el": "Μην τρέχεις τόσο, με ζαλίζεις!",
+"en": "Stop running about, you're making me dizzy!"
+},
+{
+"id": "arc74",
+"c": "arc",
+"k": "gen",
+"el": "Μου χρωστάτε εφτά βέλη ως τώρα.",
+"en": "You all owe me seven arrows so far."
+},
+{
+"id": "arc75",
+"c": "arc",
+"k": "stuck",
+"el": "Σέρνεται η πόρτα! Τι ντροπή!",
+"en": "The door sticks! How embarrassing!"
+},
+{
+"id": "arc76",
+"c": "arc",
+"k": "stuck",
+"el": "Δεν ανοίγω πόρτες, έχω ανθρώπους γι’ αυτό!",
+"en": "I don't do doors, I have people for that!"
+},
+{
+"id": "arc77",
+"c": "arc",
+"k": "stuck",
+"el": "Παρακαλώ; Κάποιος;",
+"en": "Excuse me? Anyone?"
+},
+{
+"id": "arc78",
+"c": "arc",
+"k": "win",
+"el": "Φυσικά και το πέτυχα.",
+"en": "Of course I hit it."
+},
+{
+"id": "arc79",
+"c": "arc",
+"k": "win",
+"el": "Κρατήστε το βέλος για το μουσείο.",
+"en": "Save that arrow for the museum."
+},
+{
+"id": "arc80",
+"c": "arc",
+"k": "win",
+"el": "Καμία τσάκιση στη στολή. Τέλεια.",
+"en": "Not a crease on me. Perfect."
+},
+{
+"id": "mag01",
+"c": "mag",
+"k": "in",
+"el": "Έχω τρία πτυχία. Το ένα είναι αληθινό.",
+"en": "I have three degrees. One of them is real."
+},
+{
+"id": "mag02",
+"c": "mag",
+"k": "in",
+"el": "Προσοχή στον πίνακα, αρχίζει το μάθημα.",
+"en": "Pay attention, class is starting."
+},
+{
+"id": "mag03",
+"c": "mag",
+"k": "in",
+"el": "Το ραβδί φορτίστηκε. Νομίζω.",
+"en": "The staff is charged. I think."
+},
+{
+"id": "mag04",
+"c": "mag",
+"k": "in",
+"el": "Αγγίξτε τη ρόμπα και γίνατε βάτραχος.",
+"en": "Touch the robe and you're a frog."
+},
+{
+"id": "mag05",
+"c": "mag",
+"k": "in",
+"el": "Σύμφωνα με το βιβλίο, πεθαίνουμε στη σελίδα δύο.",
+"en": "According to the book, we die on page two."
+},
+{
+"id": "mag06",
+"c": "mag",
+"k": "in",
+"el": "Ο δάσκαλός μου το νίκησε. Ο συγχωρεμένος.",
+"en": "My master defeated it. Rest his soul."
+},
+{
+"id": "mag07",
+"c": "mag",
+"k": "in",
+"el": "Κάτι ξέχασα. Σίγουρα το ξόρκι.",
+"en": "I forgot something. Probably the spell."
+},
+{
+"id": "mag08",
+"c": "mag",
+"k": "in",
+"el": "Ω, τι ενδιαφέρον δείγμα!",
+"en": "Oh, what a fascinating specimen!"
+},
+{
+"id": "mag09",
+"c": "mag",
+"k": "atk",
+"el": "Άμπρα κατάμπρα! Όχι, το άλλο!",
+"en": "Abracadabra! No, the other one!"
+},
+{
+"id": "mag10",
+"c": "mag",
+"k": "atk",
+"el": "Κάντε πίσω, δεν το έχω ξανακάνει!",
+"en": "Stand back, I've never tried this!"
+},
+{
+"id": "mag11",
+"c": "mag",
+"k": "atk",
+"el": "Κύκλος! Τέλειος κύκλος!",
+"en": "A circle! A perfect circle!"
+},
+{
+"id": "mag12",
+"c": "mag",
+"k": "atk",
+"el": "Αυτό σίγουρα θα κάνει μπαμ!",
+"en": "This will definitely go bang!"
+},
+{
+"id": "mag13",
+"c": "mag",
+"k": "atk",
+"el": "Λατινικά, λατινικά, κεραυνός!",
+"en": "Latin, latin, lightning!"
+},
+{
+"id": "mag14",
+"c": "mag",
+"k": "atk",
+"el": "Σελίδα σαράντα δύο!",
+"en": "Page forty-two!"
+},
+{
+"id": "mag15",
+"c": "mag",
+"k": "atk",
+"el": "Μην κουνηθείς, είναι ακριβές το ξόρκι!",
+"en": "Don't move, it's a precise spell!"
+},
+{
+"id": "mag16",
+"c": "mag",
+"k": "atk",
+"el": "Επιστήμη, κυρίες και κύριοι!",
+"en": "Science, ladies and gentlemen!"
+},
+{
+"id": "mag17",
+"c": "mag",
+"k": "atk",
+"el": "Αν γίνει κουνέλι, δεν φταίω εγώ!",
+"en": "If it turns into a rabbit, not my fault!"
+},
+{
+"id": "mag18",
+"c": "mag",
+"k": "hit",
+"el": "Το καπέλο μου! Όχι το καπέλο!",
+"en": "My hat! Not the hat!"
+},
+{
+"id": "mag19",
+"c": "mag",
+"k": "hit",
+"el": "Διέκοψες το ξόρκι! Αγένεια!",
+"en": "You interrupted a spell! How rude!"
+},
+{
+"id": "mag20",
+"c": "mag",
+"k": "hit",
+"el": "Αυτό αντιβαίνει στη φυσική!",
+"en": "That goes against physics!"
+},
+{
+"id": "mag21",
+"c": "mag",
+"k": "hit",
+"el": "Τα γυαλιά μου! Δεν φοράω, αλλά τα γυαλιά μου!",
+"en": "My glasses! I don't wear any, but my glasses!"
+},
+{
+"id": "mag22",
+"c": "mag",
+"k": "hit",
+"el": "Έσπασε το ραβδί! Ή εγώ!",
+"en": "The staff is cracked! Or I am!"
+},
+{
+"id": "mag23",
+"c": "mag",
+"k": "hit",
+"el": "Πονάει και σε τρεις διαστάσεις!",
+"en": "It hurts in all three dimensions!"
+},
+{
+"id": "mag24",
+"c": "mag",
+"k": "hit",
+"el": "Είμαι θεωρητικός!",
+"en": "I'm a theorist!"
+},
+{
+"id": "mag25",
+"c": "mag",
+"k": "hit",
+"el": "Σημείωση: πονάει πολύ!",
+"en": "Note to self: hurts a lot!"
+},
+{
+"id": "mag26",
+"c": "mag",
+"k": "ctr",
+"el": "Όπως το προέβλεψε η διατριβή μου!",
+"en": "Just as my thesis predicted!"
+},
+{
+"id": "mag27",
+"c": "mag",
+"k": "ctr",
+"el": "Το απέδειξα στον πίνακα!",
+"en": "I proved it on the blackboard!"
+},
+{
+"id": "mag28",
+"c": "mag",
+"k": "ctr",
+"el": "Η γνώση είναι δύναμη. Και καλή ασπίδα.",
+"en": "Knowledge is power. And a fine shield."
+},
+{
+"id": "mag29",
+"c": "mag",
+"k": "ctr",
+"el": "Αποτέλεσμα: μηδέν. Βαθμός: μηδέν.",
+"en": "Effect: zero. Your grade: zero."
+},
+{
+"id": "mag30",
+"c": "mag",
+"k": "ctr",
+"el": "Κλασικό λάθος αρχάριου τέρατος.",
+"en": "Classic beginner monster mistake."
+},
+{
+"id": "mag31",
+"c": "mag",
+"k": "ctr",
+"el": "Ευχαριστώ τη βιβλιογραφία.",
+"en": "I'd like to thank my sources."
+},
+{
+"id": "mag32",
+"c": "mag",
+"k": "weak",
+"el": "Δεν το είχα στη βιβλιογραφία!",
+"en": "That wasn't in the literature!"
+},
+{
+"id": "mag33",
+"c": "mag",
+"k": "weak",
+"el": "Ξαναγράφω το κεφάλαιο!",
+"en": "I'll have to rewrite the chapter!"
+},
+{
+"id": "mag34",
+"c": "mag",
+"k": "weak",
+"el": "Το πείραμα απέτυχε! Φεύγω από το πείραμα!",
+"en": "The experiment failed! I'm leaving the experiment!"
+},
+{
+"id": "mag35",
+"c": "mag",
+"k": "weak",
+"el": "Στη θεωρία αυτό δεν γίνεται!",
+"en": "In theory, that can't happen!"
+},
+{
+"id": "mag36",
+"c": "mag",
+"k": "weak",
+"el": "Λάθος υπόθεση! Λάθος υπόθεση!",
+"en": "Wrong hypothesis! Wrong hypothesis!"
+},
+{
+"id": "mag37",
+"c": "mag",
+"k": "weak",
+"el": "Ζητάω παράταση!",
+"en": "I request an extension!"
+},
+{
+"id": "mag38",
+"c": "mag",
+"k": "flee",
+"el": "Εξαφανίζομαι! Με τα πόδια!",
+"en": "I vanish! On foot!"
+},
+{
+"id": "mag39",
+"c": "mag",
+"k": "flee",
+"el": "Ξέχασα το ξόρκι της τηλεμεταφοράς!",
+"en": "I forgot the teleport spell!"
+},
+{
+"id": "mag40",
+"c": "mag",
+"k": "flee",
+"el": "Έχω μάθημα σε πέντε λεπτά!",
+"en": "I have a lecture in five minutes!"
+},
+{
+"id": "mag41",
+"c": "mag",
+"k": "flee",
+"el": "Πρέπει να δημοσιεύσω τα ευρήματα!",
+"en": "I must publish my findings!"
+},
+{
+"id": "mag42",
+"c": "mag",
+"k": "flee",
+"el": "Πουφ! Δεν έγινε. Τρέχω!",
+"en": "Poof! Didn't work. Running!"
+},
+{
+"id": "mag43",
+"c": "mag",
+"k": "flee",
+"el": "Η επιστήμη με χρειάζεται ζωντανό!",
+"en": "Science needs me alive!"
+},
+{
+"id": "mag44",
+"c": "mag",
+"k": "flee",
+"el": "Κρατάω τη ρόμπα και τρέχω!",
+"en": "Lifting the robe and running!"
+},
+{
+"id": "mag45",
+"c": "mag",
+"k": "flee",
+"el": "Συνεχίστε χωρίς εμένα, πάρτε σημειώσεις!",
+"en": "Carry on without me, take notes!"
+},
+{
+"id": "mag46",
+"c": "mag",
+"k": "fear",
+"el": "Οι σφυγμοί μου ξέφυγαν από τον πίνακα!",
+"en": "My pulse is off the chart!"
+},
+{
+"id": "mag47",
+"c": "mag",
+"k": "fear",
+"el": "Ποιο ξόρκι κάνει να μην είμαι εδώ;",
+"en": "Which spell makes me not be here?"
+},
+{
+"id": "mag48",
+"c": "mag",
+"k": "fear",
+"el": "Αυτό δεν το διδάσκουν πουθενά!",
+"en": "Nobody teaches this anywhere!"
+},
+{
+"id": "mag49",
+"c": "mag",
+"k": "fear",
+"el": "Το ραβδί τρέμει! Εγώ το τρέμω!",
+"en": "The staff is shaking! I'm shaking it!"
+},
+{
+"id": "mag50",
+"c": "mag",
+"k": "fear",
+"el": "Τα γένια μου άσπρισαν!",
+"en": "My beard just went white!"
+},
+{
+"id": "mag51",
+"c": "mag",
+"k": "fear",
+"el": "Θυμήθηκα γιατί έγινα θεωρητικός!",
+"en": "I remember why I went into theory!"
+},
+{
+"id": "mag52",
+"c": "mag",
+"k": "fear",
+"el": "Να σβήσει κάποιος αυτή την εικόνα από το μυαλό μου!",
+"en": "Someone wipe that from my memory!"
+},
+{
+"id": "mag53",
+"c": "mag",
+"k": "grab",
+"el": "Είμαι τοξικός! Χημικά μιλώντας!",
+"en": "I'm toxic! Chemically speaking!"
+},
+{
+"id": "mag54",
+"c": "mag",
+"k": "grab",
+"el": "Ασ’ με, θα σου μάθω ανάγνωση!",
+"en": "Let go, I'll teach you to read!"
+},
+{
+"id": "mag55",
+"c": "mag",
+"k": "grab",
+"el": "Θα με μελετήσεις ή θα με φας;",
+"en": "Are you going to study me or eat me?"
+},
+{
+"id": "mag56",
+"c": "mag",
+"k": "grab",
+"el": "Η ρόμπα πλένεται μόνο στο χέρι!",
+"en": "The robe is hand wash only!"
+},
+{
+"id": "mag57",
+"c": "mag",
+"k": "grab",
+"el": "Βάτραχος! Γίνε βάτραχος! Τίποτα;",
+"en": "Frog! Become a frog! Nothing?"
+},
+{
+"id": "mag58",
+"c": "mag",
+"k": "grab",
+"el": "Προτείνω διάλογο!",
+"en": "I propose a dialogue!"
+},
+{
+"id": "mag59",
+"c": "mag",
+"k": "grab",
+"el": "Το μυαλό μου ανήκει στο πανεπιστήμιο!",
+"en": "My brain belongs to the university!"
+},
+{
+"id": "mag60",
+"c": "mag",
+"k": "ally",
+"el": "Ενδιαφέρον. Σπλαχνικά ενδιαφέρον.",
+"en": "Interesting. Viscerally interesting."
+},
+{
+"id": "mag61",
+"c": "mag",
+"k": "ally",
+"el": "Στατιστικά, ήταν η σειρά του.",
+"en": "Statistically, it was his turn."
+},
+{
+"id": "mag62",
+"c": "mag",
+"k": "ally",
+"el": "Αυτό δεν το διορθώνει κανένα ξόρκι.",
+"en": "No spell fixes that."
+},
+{
+"id": "mag63",
+"c": "mag",
+"k": "ally",
+"el": "Σημειώνω: μη στέκεσαι εκεί.",
+"en": "Noted: don't stand there."
+},
+{
+"id": "mag64",
+"c": "mag",
+"k": "ally",
+"el": "Χάσαμε το δείγμα ελέγχου!",
+"en": "We lost the control group!"
+},
+{
+"id": "mag65",
+"c": "mag",
+"k": "ally",
+"el": "Θα του αφιερώσω μια υποσημείωση.",
+"en": "I'll give him a footnote."
+},
+{
+"id": "mag66",
+"c": "mag",
+"k": "gen",
+"el": "Κάντε ησυχία, διαβάζω!",
+"en": "Quiet, I'm reading!"
+},
+{
+"id": "mag67",
+"c": "mag",
+"k": "gen",
+"el": "Ποιος μου πήρε τον σελιδοδείκτη;",
+"en": "Who took my bookmark?"
+},
+{
+"id": "mag68",
+"c": "mag",
+"k": "gen",
+"el": "Μη με σπρώχνετε, κρατάω κεραυνό!",
+"en": "Don't push me, I'm holding lightning!"
+},
+{
+"id": "mag69",
+"c": "mag",
+"k": "gen",
+"el": "Συναρπαστικό! Θέλει να μας σκοτώσει!",
+"en": "Fascinating! It wants to kill us!"
+},
+{
+"id": "mag70",
+"c": "mag",
+"k": "gen",
+"el": "Αν γυρίσω, ζητάω αύξηση.",
+"en": "If I get back, I'm asking for tenure."
+},
+{
+"id": "mag71",
+"c": "mag",
+"k": "gen",
+"el": "Στέκεστε μέσα στον κύκλο. Βγείτε.",
+"en": "You're standing in the circle. Get out."
+},
+{
+"id": "mag72",
+"c": "mag",
+"k": "gen",
+"el": "Πώς γράφεται το «αργά και επώδυνα»;",
+"en": "How do you spell \"slow and painful\"?"
+},
+{
+"id": "mag73",
+"c": "mag",
+"k": "gen",
+"el": "Θα χρειαστώ εθελοντή. Όχι εγώ.",
+"en": "I'll need a volunteer. Not me."
+},
+{
+"id": "mag74",
+"c": "mag",
+"k": "stuck",
+"el": "Άνοιξε, σουσάμι! Άνοιξε, πόρτα!",
+"en": "Open sesame! Open, door!"
+},
+{
+"id": "mag75",
+"c": "mag",
+"k": "stuck",
+"el": "Λέει «έλξατε». Τι σημαίνει έλξατε;",
+"en": "It says \"pull\". Define pull!"
+},
+{
+"id": "mag76",
+"c": "mag",
+"k": "stuck",
+"el": "Θα τη λιώσω! Με ποιο ξόρκι;",
+"en": "I'll melt it! With which spell?"
+},
+{
+"id": "mag77",
+"c": "mag",
+"k": "win",
+"el": "Και μετά λένε ότι δεν χρειάζονται θεωρητικούς!",
+"en": "And they say theory is useless!"
+},
+{
+"id": "mag78",
+"c": "mag",
+"k": "win",
+"el": "Θα το βαλσαμώσω για την τάξη.",
+"en": "I'll stuff it for my classroom."
+},
+{
+"id": "mag79",
+"c": "mag",
+"k": "win",
+"el": "Ο κύκλος έκλεισε. Κυριολεκτικά.",
+"en": "Full circle. Literally."
+},
+{
+"id": "mag80",
+"c": "mag",
+"k": "win",
+"el": "Βάζω άριστα στον εαυτό μου.",
+"en": "I'm giving myself top marks."
+},
+{
+"id": "heal01",
+"c": "heal",
+"k": "in",
+"el": "Διπλή βάρδια έχω, κάντε γρήγορα.",
+"en": "I'm on a double shift, make it quick."
+},
+{
+"id": "heal02",
+"c": "heal",
+"k": "in",
+"el": "Ποιος δεν έφερε το βιβλιάριό του;",
+"en": "Who forgot their health card?"
+},
+{
+"id": "heal03",
+"c": "heal",
+"k": "in",
+"el": "Έχω τρεις επιδέσμους για όλους. Μοιραστείτε.",
+"en": "I have three bandages. Share."
+},
+{
+"id": "heal04",
+"c": "heal",
+"k": "in",
+"el": "Μη χτυπήσει κανείς πριν πιω καφέ.",
+"en": "Nobody get hurt before my coffee."
+},
+{
+"id": "heal05",
+"c": "heal",
+"k": "in",
+"el": "Πάρτε χαρτάκι με αριθμό.",
+"en": "Take a number."
+},
+{
+"id": "heal06",
+"c": "heal",
+"k": "in",
+"el": "Ελπίζω να φορέσατε καθαρές κάλτσες.",
+"en": "I hope you all wore clean socks."
+},
+{
+"id": "heal07",
+"c": "heal",
+"k": "in",
+"el": "Εγώ δεν έπρεπε να είμαι εδώ σήμερα.",
+"en": "I wasn't even supposed to be here today."
+},
+{
+"id": "heal08",
+"c": "heal",
+"k": "heal",
+"el": "Ένα φιλάκι και πέρασε!",
+"en": "A little kiss and it's all better!"
+},
+{
+"id": "heal09",
+"c": "heal",
+"k": "heal",
+"el": "Σήκω, δεν έχεις τίποτα!",
+"en": "Get up, you're fine!"
+},
+{
+"id": "heal10",
+"c": "heal",
+"k": "heal",
+"el": "Βάλε λίγο σάλιο και προχώρα!",
+"en": "Spit on it and carry on!"
+},
+{
+"id": "heal11",
+"c": "heal",
+"k": "heal",
+"el": "Έτοιμος! Ο επόμενος!",
+"en": "Done! Next!"
+},
+{
+"id": "heal12",
+"c": "heal",
+"k": "heal",
+"el": "Μην το ξύνεις!",
+"en": "Don't scratch it!"
+},
+{
+"id": "heal13",
+"c": "heal",
+"k": "heal",
+"el": "Πάρε ένα χάπι και πάψε!",
+"en": "Take a pill and hush!"
+},
+{
+"id": "heal14",
+"c": "heal",
+"k": "heal",
+"el": "Ράμματα στο πόδι, στα όρθια!",
+"en": "Stitches, standing up, no waiting!"
+},
+{
+"id": "heal15",
+"c": "heal",
+"k": "heal",
+"el": "Πού πονάει; Παντού; Τέλεια.",
+"en": "Where does it hurt? Everywhere? Great."
+},
+{
+"id": "heal16",
+"c": "heal",
+"k": "heal",
+"el": "Το έκοψε; Το κολλάμε!",
+"en": "It came off? We'll glue it on!"
+},
+{
+"id": "heal17",
+"c": "heal",
+"k": "heal",
+"el": "Θεραπεία χωρίς ραντεβού!",
+"en": "No appointment needed!"
+},
+{
+"id": "heal18",
+"c": "heal",
+"k": "hit",
+"el": "Χτυπάς νοσοκόμα; Ντροπή σου!",
+"en": "You'd hit a nurse? Shame on you!"
+},
+{
+"id": "heal19",
+"c": "heal",
+"k": "hit",
+"el": "Ποιος γιατρεύει τη γιατρό;",
+"en": "Who heals the healer?"
+},
+{
+"id": "heal20",
+"c": "heal",
+"k": "hit",
+"el": "Αυτό μπαίνει στο ποινολόγιο!",
+"en": "That's going in your file!"
+},
+{
+"id": "heal21",
+"c": "heal",
+"k": "hit",
+"el": "Η πλάτη μου! Ήταν ήδη χάλια!",
+"en": "My back! It was already ruined!"
+},
+{
+"id": "heal22",
+"c": "heal",
+"k": "hit",
+"el": "Για αυτό δεν παίρνω επίδομα!",
+"en": "I don't get hazard pay for this!"
+},
+{
+"id": "heal23",
+"c": "heal",
+"k": "hit",
+"el": "Η ποδιά ήταν καθαρή!",
+"en": "This apron was clean!"
+},
+{
+"id": "heal24",
+"c": "heal",
+"k": "hit",
+"el": "Άουτς! Μέτριος πόνος, έξι στα δέκα!",
+"en": "Ouch! Moderate pain, six out of ten!"
+},
+{
+"id": "heal25",
+"c": "heal",
+"k": "ctr",
+"el": "Πρόληψη, παιδιά! Τα λέω εγώ!",
+"en": "Prevention, people! I keep saying it!"
+},
+{
+"id": "heal26",
+"c": "heal",
+"k": "ctr",
+"el": "Ήρθα προετοιμασμένη.",
+"en": "I came prepared."
+},
+{
+"id": "heal27",
+"c": "heal",
+"k": "ctr",
+"el": "Το εμβόλιο έπιασε!",
+"en": "The vaccine works!"
+},
+{
+"id": "heal28",
+"c": "heal",
+"k": "ctr",
+"el": "Μέσα στα φυσιολογικά όρια.",
+"en": "Well within normal limits."
+},
+{
+"id": "heal29",
+"c": "heal",
+"k": "ctr",
+"el": "Ούτε τσιρότο δεν χρειάζομαι!",
+"en": "I don't even need a plaster!"
+},
+{
+"id": "heal30",
+"c": "heal",
+"k": "weak",
+"el": "Αυτό δεν το καλύπτει το ταμείο!",
+"en": "Insurance does not cover this!"
+},
+{
+"id": "heal31",
+"c": "heal",
+"k": "weak",
+"el": "Παρενέργεια! Παρενέργεια!",
+"en": "Side effect! Side effect!"
+},
+{
+"id": "heal32",
+"c": "heal",
+"k": "weak",
+"el": "Λάθος διάγνωση!",
+"en": "Misdiagnosis!"
+},
+{
+"id": "heal33",
+"c": "heal",
+"k": "weak",
+"el": "Χρειάζομαι δεύτερη γνώμη!",
+"en": "I need a second opinion!"
+},
+{
+"id": "heal34",
+"c": "heal",
+"k": "weak",
+"el": "Αλλάξτε αγωγή, γρήγορα!",
+"en": "Change the treatment, quickly!"
+},
+{
+"id": "heal35",
+"c": "heal",
+"k": "flee",
+"el": "Τελείωσε η βάρδια μου!",
+"en": "My shift is over!"
+},
+{
+"id": "heal36",
+"c": "heal",
+"k": "flee",
+"el": "Παίρνω αναρρωτική!",
+"en": "I'm taking sick leave!"
+},
+{
+"id": "heal37",
+"c": "heal",
+"k": "flee",
+"el": "Ζητάω μετάθεση!",
+"en": "I want a transfer!"
+},
+{
+"id": "heal38",
+"c": "heal",
+"k": "flee",
+"el": "Κλείσαμε! Περάστε Δευτέρα!",
+"en": "We're closed! Come back Monday!"
+},
+{
+"id": "heal39",
+"c": "heal",
+"k": "flee",
+"el": "Δεν με πληρώνουν αρκετά!",
+"en": "They don't pay me enough!"
+},
+{
+"id": "heal40",
+"c": "heal",
+"k": "flee",
+"el": "Πάω για επιδέσμους! Στο άλλο χωριό!",
+"en": "Going for bandages! In the next village!"
+},
+{
+"id": "heal41",
+"c": "heal",
+"k": "flee",
+"el": "Απεργία! Από τώρα!",
+"en": "I'm on strike! Starting now!"
+},
+{
+"id": "heal42",
+"c": "heal",
+"k": "flee",
+"el": "Γιάτρεψε τον εαυτό σου!",
+"en": "Heal yourself!"
+},
+{
+"id": "heal43",
+"c": "heal",
+"k": "fear",
+"el": "Τόσα χρόνια στα επείγοντα, τέτοιο δεν έχω δει!",
+"en": "Years in the emergency room, never seen that!"
+},
+{
+"id": "heal44",
+"c": "heal",
+"k": "fear",
+"el": "Θέλω κι εγώ ένα ηρεμιστικό!",
+"en": "I need a sedative too!"
+},
+{
+"id": "heal45",
+"c": "heal",
+"k": "fear",
+"el": "Πού είναι το υπόλοιπο;",
+"en": "Where's the rest of him?"
+},
+{
+"id": "heal46",
+"c": "heal",
+"k": "fear",
+"el": "Εντάξει, αυτό δεν ράβεται!",
+"en": "Okay, that one can't be stitched!"
+},
+{
+"id": "heal47",
+"c": "heal",
+"k": "fear",
+"el": "Αναπνέω. Εισπνοή. Ουρλιαχτό!",
+"en": "Breathing. In. And scream!"
+},
+{
+"id": "heal48",
+"c": "heal",
+"k": "fear",
+"el": "Καθαρίστρια! Χρειαζόμαστε καθαρίστρια!",
+"en": "Cleaner! We need a cleaner!"
+},
+{
+"id": "heal49",
+"c": "heal",
+"k": "grab",
+"el": "Χέρια πλυμένα έχεις;",
+"en": "Did you wash those hands?"
+},
+{
+"id": "heal50",
+"c": "heal",
+"k": "grab",
+"el": "Είμαι γεμάτη φάρμακα!",
+"en": "I'm full of medicine!"
+},
+{
+"id": "heal51",
+"c": "heal",
+"k": "grab",
+"el": "Θα σε πιάσει το στομάχι σου!",
+"en": "You'll get a stomach ache!"
+},
+{
+"id": "heal52",
+"c": "heal",
+"k": "grab",
+"el": "Ασ’ με κάτω, έχω ασθενείς!",
+"en": "Put me down, I have patients!"
+},
+{
+"id": "heal53",
+"c": "heal",
+"k": "grab",
+"el": "Επείγον! Εγώ είμαι το επείγον!",
+"en": "Emergency! I'm the emergency!"
+},
+{
+"id": "heal54",
+"c": "heal",
+"k": "grab",
+"el": "Θα σου γράψω δίαιτα! Χορτάρια!",
+"en": "I'll put you on a diet! Greens!"
+},
+{
+"id": "heal55",
+"c": "heal",
+"k": "ally",
+"el": "Ώρα θανάτου: τώρα.",
+"en": "Time of death: now."
+},
+{
+"id": "heal56",
+"c": "heal",
+"k": "ally",
+"el": "Αυτός δεν είχε ραντεβού.",
+"en": "That one had no appointment."
+},
+{
+"id": "heal57",
+"c": "heal",
+"k": "ally",
+"el": "Τον είχα μόλις μπαλώσει!",
+"en": "I'd only just patched him up!"
+},
+{
+"id": "heal58",
+"c": "heal",
+"k": "ally",
+"el": "Άδειασε ένα κρεβάτι.",
+"en": "Well, that frees up a bed."
+},
+{
+"id": "heal59",
+"c": "heal",
+"k": "ally",
+"el": "Κάποιος να το πει στη γυναίκα του. Όχι εγώ.",
+"en": "Someone tell his wife. Not me."
+},
+{
+"id": "heal60",
+"c": "heal",
+"k": "ally",
+"el": "Ούτε με κόλλα δεν σώζεται.",
+"en": "Not even glue will save that."
+},
+{
+"id": "heal61",
+"c": "heal",
+"k": "gen",
+"el": "Ποιος σας έμαθε να κρατάτε σπαθί; Ο χασάπης;",
+"en": "Who taught you to hold a sword? The butcher?"
+},
+{
+"id": "heal62",
+"c": "heal",
+"k": "gen",
+"el": "Μη στέκεστε στα αίματα, γλιστράνε!",
+"en": "Don't stand in the blood, it's slippery!"
+},
+{
+"id": "heal63",
+"c": "heal",
+"k": "gen",
+"el": "Ένας ένας! Δεν έχω δέκα χέρια!",
+"en": "One at a time! I haven't got ten hands!"
+},
+{
+"id": "heal64",
+"c": "heal",
+"k": "gen",
+"el": "Ποιος αιμορραγεί στα παπούτσια μου;",
+"en": "Who's bleeding on my shoes?"
+},
+{
+"id": "heal65",
+"c": "heal",
+"k": "gen",
+"el": "Πιείτε νερό!",
+"en": "Drink some water!"
+},
+{
+"id": "heal66",
+"c": "heal",
+"k": "gen",
+"el": "Πόσα δάχτυλα βλέπεις; Πόσα έχεις;",
+"en": "How many fingers do you see? How many do you have?"
+},
+{
+"id": "heal67",
+"c": "heal",
+"k": "gen",
+"el": "Ησυχία, εδώ είναι ιατρείο!",
+"en": "Quiet, this is a clinic!"
+},
+{
+"id": "heal68",
+"c": "heal",
+"k": "gen",
+"el": "Μην πεθάνει κανείς, έχω χαρτούρα!",
+"en": "Nobody die, I've got paperwork!"
+},
+{
+"id": "heal69",
+"c": "heal",
+"k": "gen",
+"el": "Θα σας βάλω όλους οροθεραπεία!",
+"en": "I'm putting you all on a drip!"
+},
+{
+"id": "heal70",
+"c": "heal",
+"k": "stuck",
+"el": "Ανοίξτε! Επείγον περιστατικό!",
+"en": "Open up! Medical emergency!"
+},
+{
+"id": "heal71",
+"c": "heal",
+"k": "stuck",
+"el": "Έξοδος κινδύνου είναι αυτή;",
+"en": "Is this the fire exit?"
+},
+{
+"id": "heal72",
+"c": "heal",
+"k": "win",
+"el": "Και τώρα, σφουγγάρισμα.",
+"en": "And now, mopping up."
+},
+{
+"id": "heal73",
+"c": "heal",
+"k": "win",
+"el": "Το τέρας δήλωσε θάνατο. Επιτέλους.",
+"en": "The monster is discharged. Permanently."
+},
+{
+"id": "heal74",
+"c": "heal",
+"k": "win",
+"el": "Σήμερα κοιμάμαι δώδεκα ώρες.",
+"en": "Tonight I sleep twelve hours."
+},
+{
+"id": "scr01",
+"c": "scr",
+"k": "in",
+"el": "Όνομα, επίθετο και πόσα κεφάλια έχετε;",
+"en": "Name, surname, and number of heads?"
+},
+{
+"id": "scr02",
+"c": "scr",
+"k": "in",
+"el": "Κεφάλαιο πρώτο: μπαίνουμε σαν ηλίθιοι.",
+"en": "Chapter one: we walk in like fools."
+},
+{
+"id": "scr03",
+"c": "scr",
+"k": "in",
+"el": "Είμαι ο Τύπος. Μη με χτυπάτε.",
+"en": "I'm the press. Don't hit me."
+},
+{
+"id": "scr04",
+"c": "scr",
+"k": "in",
+"el": "Μια δήλωση για τους αναγνώστες μας;",
+"en": "A word for our readers?"
+},
+{
+"id": "scr05",
+"c": "scr",
+"k": "in",
+"el": "Μελάνι έχω. Θάρρος δεν έχω.",
+"en": "I have ink. I have no courage."
+},
+{
+"id": "scr06",
+"c": "scr",
+"k": "in",
+"el": "Εγώ απλώς κρατάω πρακτικά.",
+"en": "I'm only here to take the minutes."
+},
+{
+"id": "scr07",
+"c": "scr",
+"k": "in",
+"el": "Κάντε κάτι θεαματικό, έχω προθεσμία.",
+"en": "Do something dramatic, I'm on a deadline."
+},
+{
+"id": "scr08",
+"c": "scr",
+"k": "note",
+"el": "Ο μάρτυρας έχασε το κεφάλι του. Επί λέξει.",
+"en": "The witness lost his head. I quote."
+},
+{
+"id": "scr09",
+"c": "scr",
+"k": "note",
+"el": "Γράφω, γράφω!",
+"en": "Writing, writing!"
+},
+{
+"id": "scr10",
+"c": "scr",
+"k": "note",
+"el": "Πώς γράφεται το «ουρλιαχτό»;",
+"en": "How do you spell \"shriek\"?"
+},
+{
+"id": "scr11",
+"c": "scr",
+"k": "note",
+"el": "Πιο αργά, δεν προλαβαίνω!",
+"en": "Slower, I can't keep up!"
+},
+{
+"id": "scr12",
+"c": "scr",
+"k": "note",
+"el": "Ωραίο! Μπορείτε να το ξανακάνετε;",
+"en": "Lovely! Could you do that again?"
+},
+{
+"id": "scr13",
+"c": "scr",
+"k": "note",
+"el": "Τρία θαυμαστικά. Όχι, τέσσερα!",
+"en": "Three exclamation marks. No, four!"
+},
+{
+"id": "scr14",
+"c": "scr",
+"k": "note",
+"el": "Αυτό πάει πρωτοσέλιδο!",
+"en": "That's front page!"
+},
+{
+"id": "scr15",
+"c": "scr",
+"k": "note",
+"el": "Στο χρονικό γράφω ότι ήμουν μπροστά.",
+"en": "In my version I'm at the front."
+},
+{
+"id": "scr16",
+"c": "scr",
+"k": "note",
+"el": "Ύψος: τεράστιο. Διάθεση: κακή.",
+"en": "Height: huge. Mood: bad."
+},
+{
+"id": "scr17",
+"c": "scr",
+"k": "note",
+"el": "Το σκίτσο βγήκε τρεμάμενο.",
+"en": "The sketch came out shaky."
+},
+{
+"id": "scr18",
+"c": "scr",
+"k": "note",
+"el": "Παράγραφος. Αίμα. Τελεία.",
+"en": "New paragraph. Blood. Full stop."
+},
+{
+"id": "scr19",
+"c": "scr",
+"k": "note",
+"el": "Σημείωση: έχει και πίσω δόντια.",
+"en": "Note: it has back teeth too."
+},
+{
+"id": "scr20",
+"c": "scr",
+"k": "note",
+"el": "Μπορεί κάποιος να ζήσει για συνέντευξη;",
+"en": "Could someone survive for an interview?"
+},
+{
+"id": "scr21",
+"c": "scr",
+"k": "note",
+"el": "Η αλήθεια πονάει. Κυρίως αυτούς.",
+"en": "The truth hurts. Mostly them."
+},
+{
+"id": "scr22",
+"c": "scr",
+"k": "note",
+"el": "Να βάλω «σφαγή» ή «σφαγούλα»;",
+"en": "Shall I put \"massacre\" or \"small massacre\"?"
+},
+{
+"id": "scr23",
+"c": "scr",
+"k": "hit",
+"el": "Χτυπάς δημοσιογράφο;",
+"en": "You're hitting a journalist?"
+},
+{
+"id": "scr24",
+"c": "scr",
+"k": "hit",
+"el": "Χύθηκε το μελάνι! Ή είναι αίμα;",
+"en": "I spilled the ink! Or is that blood?"
+},
+{
+"id": "scr25",
+"c": "scr",
+"k": "hit",
+"el": "Θα το γράψω κι αυτό!",
+"en": "I'm writing that down too!"
+},
+{
+"id": "scr26",
+"c": "scr",
+"k": "hit",
+"el": "Λογοκρισία! Αυτό είναι λογοκρισία!",
+"en": "Censorship! This is censorship!"
+},
+{
+"id": "scr27",
+"c": "scr",
+"k": "hit",
+"el": "Η πένα μου! Ήταν δώρο!",
+"en": "My quill! It was a gift!"
+},
+{
+"id": "scr28",
+"c": "scr",
+"k": "hit",
+"el": "Είμαι ουδέτερος!",
+"en": "I'm neutral!"
+},
+{
+"id": "scr29",
+"c": "scr",
+"k": "flee",
+"el": "Γέμισε το τετράδιο!",
+"en": "The notebook is full!"
+},
+{
+"id": "scr30",
+"c": "scr",
+"k": "flee",
+"el": "Τα έγραψα όλα! Όλα!",
+"en": "I got everything! Everything!"
+},
+{
+"id": "scr31",
+"c": "scr",
+"k": "flee",
+"el": "Σταματήστε τα πιεστήρια!",
+"en": "Stop the presses!"
+},
+{
+"id": "scr32",
+"c": "scr",
+"k": "flee",
+"el": "Θα το μάθει όλο το χωριό!",
+"en": "The whole village will hear about this!"
+},
+{
+"id": "scr33",
+"c": "scr",
+"k": "flee",
+"el": "Αποκλειστικό! Αποκλειστικό!",
+"en": "Exclusive! Exclusive!"
+},
+{
+"id": "scr34",
+"c": "scr",
+"k": "flee",
+"el": "Η πένα τρέχει πιο γρήγορα από το σπαθί!",
+"en": "The pen runs faster than the sword!"
+},
+{
+"id": "scr35",
+"c": "scr",
+"k": "flee",
+"el": "Φεύγω, κλείνει το τυπογραφείο!",
+"en": "Must dash, the printer closes!"
+},
+{
+"id": "scr36",
+"c": "scr",
+"k": "flee",
+"el": "Αύριο διαβάστε με!",
+"en": "Read me tomorrow!"
+},
+{
+"id": "scr37",
+"c": "scr",
+"k": "flee",
+"el": "Έχω πηγές! Και πόδια!",
+"en": "I have sources! And legs!"
+},
+{
+"id": "scr38",
+"c": "scr",
+"k": "flee",
+"el": "Συνέχεια στο επόμενο φύλλο!",
+"en": "To be continued in the next issue!"
+},
+{
+"id": "scr39",
+"c": "scr",
+"k": "fear",
+"el": "Χωρίς σχόλια! Χωρίς σχόλια!",
+"en": "No comment! No comment!"
+},
+{
+"id": "scr40",
+"c": "scr",
+"k": "fear",
+"el": "Σβήνω, σβήνω, δεν το είδα!",
+"en": "Erasing, erasing, never saw it!"
+},
+{
+"id": "scr41",
+"c": "scr",
+"k": "fear",
+"el": "Αυτό δεν περνάει από τον αρχισυντάκτη!",
+"en": "The editor will never print that!"
+},
+{
+"id": "scr42",
+"c": "scr",
+"k": "fear",
+"el": "Στα αθλητικά ήθελα να πάω!",
+"en": "I wanted the sports page!"
+},
+{
+"id": "scr43",
+"c": "scr",
+"k": "fear",
+"el": "Τρέμει ο γραφικός μου χαρακτήρας!",
+"en": "My handwriting is shaking!"
+},
+{
+"id": "scr44",
+"c": "scr",
+"k": "grab",
+"el": "Μη! Δεν έκανα αντίγραφο!",
+"en": "No! I didn't make a copy!"
+},
+{
+"id": "scr45",
+"c": "scr",
+"k": "grab",
+"el": "Θα γράψω ότι ήσουν ευγενικό!",
+"en": "I'll write that you were polite!"
+},
+{
+"id": "scr46",
+"c": "scr",
+"k": "grab",
+"el": "Διορθώνω! Ό,τι θες διορθώνω!",
+"en": "I'll correct it! Anything you like!"
+},
+{
+"id": "scr47",
+"c": "scr",
+"k": "grab",
+"el": "Άσε με τουλάχιστον να βάλω τίτλο!",
+"en": "At least let me finish the headline!"
+},
+{
+"id": "scr48",
+"c": "scr",
+"k": "grab",
+"el": "Το χαρτί δεν τρώγεται!",
+"en": "Paper isn't food!"
+},
+{
+"id": "scr49",
+"c": "scr",
+"k": "ally",
+"el": "Ήταν καλή πηγή. Τώρα είναι λίμνη.",
+"en": "He was a good source. Now he is a puddle."
+},
+{
+"id": "scr50",
+"c": "scr",
+"k": "ally",
+"el": "Με δύο λάμδα το όνομά του;",
+"en": "Was his name spelled with two L's?"
+},
+{
+"id": "scr51",
+"c": "scr",
+"k": "ally",
+"el": "Μια γραμμή στις κηδείες.",
+"en": "One line in the obituaries."
+},
+{
+"id": "scr52",
+"c": "scr",
+"k": "ally",
+"el": "Πρόλαβε να πει κάτι; Τελευταία λόγια;",
+"en": "Any last words? Did anyone catch them?"
+},
+{
+"id": "scr53",
+"c": "scr",
+"k": "ally",
+"el": "Αλλάζω τον τίτλο.",
+"en": "I'm changing the headline."
+},
+{
+"id": "scr54",
+"c": "scr",
+"k": "ally",
+"el": "Διαγράφω από τη λίστα. Τακ.",
+"en": "Crossing him off. Tick."
+},
+{
+"id": "scr55",
+"c": "scr",
+"k": "alone",
+"el": "Μόνο εγώ έμεινα; Κακό ρεπορτάζ.",
+"en": "Just me left? This is a bad assignment."
+},
+{
+"id": "scr56",
+"c": "scr",
+"k": "alone",
+"el": "Ας μιλήσουμε σαν πολιτισμένοι.",
+"en": "Let's talk like civilized people."
+},
+{
+"id": "scr57",
+"c": "scr",
+"k": "alone",
+"el": "Εγώ δεν είμαι καν μαζί τους!",
+"en": "I'm not even with them!"
+},
+{
+"id": "scr58",
+"c": "scr",
+"k": "stuck",
+"el": "Η πόρτα κόλλησε, γράφω δίπλα στον θάνατο!",
+"en": "Door's stuck, reporting live from my death!"
+},
+{
+"id": "scr59",
+"c": "scr",
+"k": "stuck",
+"el": "Χτυπάω και δεν ανοίγει κανείς!",
+"en": "I'm knocking and nobody answers!"
+},
+{
+"id": "scr60",
+"c": "scr",
+"k": "win",
+"el": "Τίτλος: «Εγώ το νίκησα».",
+"en": "Headline: \"I Beat It.\""
+},
+{
+"id": "scr61",
+"c": "scr",
+"k": "win",
+"el": "Το τέρας δεν ήταν διαθέσιμο για σχόλιο.",
+"en": "The monster was unavailable for comment."
+},
+{
+"id": "scr62",
+"c": "scr",
+"k": "win",
+"el": "Τέλος. Υπογραφή. Παρακαλώ πληρώστε με.",
+"en": "The end. Signed. Please pay me."
+},
+{
+"id": "kni01",
+"c": "kni",
+"k": "in",
+"el": "Κάνε πέρα, θηρίο! Το άλογο δεν έχει φρένα!",
+"en": "Out of the way, beast! The horse has no brakes!"
+},
+{
+"id": "kni02",
+"c": "kni",
+"k": "in",
+"el": "Σερ Καλπάκης! Οι κυρίες με ξέρουν!",
+"en": "Sir Gallopalot! The ladies know me!"
+},
+{
+"id": "kni03",
+"c": "kni",
+"k": "in",
+"el": "Ήρθα με άλογο. Εσύ με τι ήρθες;",
+"en": "I came on a horse. What did you come on?"
+},
+{
+"id": "kni04",
+"c": "kni",
+"k": "in",
+"el": "Ποιος θα κρατήσει το άλογο; Κανείς; Ντροπή.",
+"en": "Who will hold the horse? Nobody? Shameful."
+},
+{
+"id": "kni05",
+"c": "kni",
+"k": "in",
+"el": "Έχω σπίτι με πύργο. Μικρό πύργο.",
+"en": "I own a house with a tower. A small tower."
+},
+{
+"id": "kni06",
+"c": "kni",
+"k": "in",
+"el": "Υποκλίσου, είμαι ευγενής!",
+"en": "Bow, I'm nobility!"
+},
+{
+"id": "kni07",
+"c": "kni",
+"k": "dash",
+"el": "Έφοδος!",
+"en": "Charge!"
+},
+{
+"id": "kni08",
+"c": "kni",
+"k": "dash",
+"el": "Τρέχα, Ψαρή, τρέχα!",
+"en": "Run, Dapple, run!"
+},
+{
+"id": "kni09",
+"c": "kni",
+"k": "dash",
+"el": "Στρίψε! Στρίψε! Δεν στρίβει!",
+"en": "Turn! Turn! He won't turn!"
+},
+{
+"id": "kni10",
+"c": "kni",
+"k": "dash",
+"el": "Για την τιμή και τον πύργο!",
+"en": "For honour and my tower!"
+},
+{
+"id": "kni11",
+"c": "kni",
+"k": "dash",
+"el": "Κοντάρι ευθεία, μάτια κλειστά!",
+"en": "Lance straight, eyes shut!"
+},
+{
+"id": "kni12",
+"c": "kni",
+"k": "dash",
+"el": "Κάντε χώρο για τους ευγενείς!",
+"en": "Make way for the nobility!"
+},
+{
+"id": "kni13",
+"c": "kni",
+"k": "dash",
+"el": "Με τέσσερα πόδια νικάω!",
+"en": "I win by four legs!"
+},
+{
+"id": "kni14",
+"c": "kni",
+"k": "dash",
+"el": "Πάμε, Ψαρή, για ένα καρότο!",
+"en": "Come on, Dapple, there's a carrot in it!"
+},
+{
+"id": "kni15",
+"c": "kni",
+"k": "tired",
+"el": "Ουφ… ένα λεπτό.",
+"en": "Phew... one minute."
+},
+{
+"id": "kni16",
+"c": "kni",
+"k": "tired",
+"el": "Το άλογο λαχάνιασε!",
+"en": "The horse is out of breath!"
+},
+{
+"id": "kni17",
+"c": "kni",
+"k": "tired",
+"el": "Θέλει νερό ο Ψαρής!",
+"en": "Dapple needs water!"
+},
+{
+"id": "kni18",
+"c": "kni",
+"k": "tired",
+"el": "Διάλειμμα για βρώμη!",
+"en": "Oat break!"
+},
+{
+"id": "kni19",
+"c": "kni",
+"k": "tired",
+"el": "Μην κοιτάς, ξεκουραζόμαστε!",
+"en": "Don't look, we're resting!"
+},
+{
+"id": "kni20",
+"c": "kni",
+"k": "tired",
+"el": "Έφαγε πολύ το πρωί!",
+"en": "He had a big breakfast!"
+},
+{
+"id": "kni21",
+"c": "kni",
+"k": "tired",
+"el": "Παρκάρουμε για λίγο.",
+"en": "We're just parking."
+},
+{
+"id": "kni22",
+"c": "kni",
+"k": "hit",
+"el": "Την πανοπλία! Είναι οικογενειακή!",
+"en": "The armor! It's an heirloom!"
+},
+{
+"id": "kni23",
+"c": "kni",
+"k": "hit",
+"el": "Χτύπα εμένα, όχι το άλογο!",
+"en": "Hit me, not the horse!"
+},
+{
+"id": "kni24",
+"c": "kni",
+"k": "hit",
+"el": "Πρόσεχε το λοφίο!",
+"en": "Mind the plume!"
+},
+{
+"id": "kni25",
+"c": "kni",
+"k": "hit",
+"el": "Αυτό δεν το κάνει ένας κύριος!",
+"en": "A gentleman would never!"
+},
+{
+"id": "kni26",
+"c": "kni",
+"k": "hit",
+"el": "Θα το μάθει ο πατέρας μου!",
+"en": "My father will hear of this!"
+},
+{
+"id": "kni27",
+"c": "kni",
+"k": "hit",
+"el": "Ζητώ μονομαχία! Άλλη μέρα!",
+"en": "I demand a duel! Another day!"
+},
+{
+"id": "kni28",
+"c": "kni",
+"k": "low",
+"el": "Το άλογο θέλει να φύγει. Εγώ όχι. Ψέματα.",
+"en": "The horse wants to leave. I don't. That's a lie."
+},
+{
+"id": "kni29",
+"c": "kni",
+"k": "low",
+"el": "Στάζω γαλάζιο αίμα! Κόκκινο βγαίνει!",
+"en": "I'm bleeding blue blood! It looks red!"
+},
+{
+"id": "kni30",
+"c": "kni",
+"k": "low",
+"el": "Σου δίνω τον πύργο! Τον μισό!",
+"en": "I'll give you the tower! Half of it!"
+},
+{
+"id": "kni31",
+"c": "kni",
+"k": "ally",
+"el": "Ήταν απλός κόσμος.",
+"en": "They were common folk anyway."
+},
+{
+"id": "kni32",
+"c": "kni",
+"k": "ally",
+"el": "Θα τους κάνω άγαλμα. Μικρό.",
+"en": "I'll put up a statue. A small one."
+},
+{
+"id": "kni33",
+"c": "kni",
+"k": "ally",
+"el": "Εγώ φταίω, δεν είχαν άλογα.",
+"en": "My fault, they had no horses."
+},
+{
+"id": "kni34",
+"c": "kni",
+"k": "die",
+"el": "Πείτε στον Ψαρή… ότι φταίει αυτός.",
+"en": "Tell Dapple... it was his fault."
+},
+{
+"id": "kni35",
+"c": "kni",
+"k": "die",
+"el": "Ποιος θα πληρώσει τον στάβλο;",
+"en": "Who will pay the stable?"
+},
+{
+"id": "kni36",
+"c": "kni",
+"k": "win",
+"el": "Μπράβο, Ψαρή! Και εμένα, λίγο.",
+"en": "Well done, Dapple! And me, slightly."
+},
+{
+"id": "kni37",
+"c": "kni",
+"k": "win",
+"el": "Το τέρας έπεσε! Φέρτε ζωγράφο!",
+"en": "The beast has fallen! Fetch a painter!"
+},
+{
+"id": "kni38",
+"c": "kni",
+"k": "win",
+"el": "Καρότα για όλους!",
+"en": "Carrots for everyone!"
+},
+{
+"id": "kni39",
+"c": "kni",
+"k": "gen",
+"el": "Ο Ψαρής ψηφίζει να γυρίσουμε σπίτι.",
+"en": "Dapple votes we go home."
+},
+{
+"id": "kni40",
+"c": "kni",
+"k": "gen",
+"el": "Έλα πιο μπροστά, μη με κουράζεις!",
+"en": "Come closer, don't tire me out!"
+},
+{
+"id": "kni41",
+"c": "kni",
+"k": "gen",
+"el": "Κρατάω τα ηνία. Αυτός κρατάει εμένα.",
+"en": "I hold the reins. He holds me."
+},
+{
+"id": "doc01",
+"c": "doc",
+"k": "in",
+"el": "Ποιος πονάει; Όλοι; Ωραία.",
+"en": "Who's in pain? Everyone? Lovely."
+},
+{
+"id": "doc02",
+"c": "doc",
+"k": "in",
+"el": "Έφερα το μεγάλο πριόνι!",
+"en": "I brought the big saw!"
+},
+{
+"id": "doc03",
+"c": "doc",
+"k": "in",
+"el": "Βγάλε γλώσσα! Παναγία μου!",
+"en": "Stick out your tongue! Good heavens!"
+},
+{
+"id": "doc04",
+"c": "doc",
+"k": "in",
+"el": "Ανοίξαμε! Χωρίς αναισθητικό!",
+"en": "We're open! No anaesthetic!"
+},
+{
+"id": "doc05",
+"c": "doc",
+"k": "in",
+"el": "Μμμ, τέτοια δόντια πρώτη φορά βγάζω!",
+"en": "Mmm, I've never pulled teeth like those!"
+},
+{
+"id": "doc06",
+"c": "doc",
+"k": "atk",
+"el": "Ώρα για το σιρόπι σου!",
+"en": "Time for your syrup!"
+},
+{
+"id": "doc07",
+"c": "doc",
+"k": "atk",
+"el": "Πρόσεχε, τσούζει λιγάκι!",
+"en": "Careful, this stings a little!"
+},
+{
+"id": "doc08",
+"c": "doc",
+"k": "atk",
+"el": "Μία δόση στο κεφάλι!",
+"en": "One dose, to the head!"
+},
+{
+"id": "doc09",
+"c": "doc",
+"k": "atk",
+"el": "Ανακινήστε πριν από τη χρήση!",
+"en": "Shake well before use!"
+},
+{
+"id": "doc10",
+"c": "doc",
+"k": "atk",
+"el": "Τρεις φορές τη μέρα, στο πρόσωπο!",
+"en": "Three times a day, to the face!"
+},
+{
+"id": "doc11",
+"c": "doc",
+"k": "atk",
+"el": "Μη φοβάσαι, είναι πειραματικό!",
+"en": "Don't worry, it's experimental!"
+},
+{
+"id": "doc12",
+"c": "doc",
+"k": "atk",
+"el": "Ληγμένο ήταν; Δεν πειράζει!",
+"en": "Was that expired? Never mind!"
+},
+{
+"id": "doc13",
+"c": "doc",
+"k": "raise",
+"el": "Σήκω, έχεις ακόμα τρία άκρα!",
+"en": "Get up, you still have three limbs!"
+},
+{
+"id": "doc14",
+"c": "doc",
+"k": "raise",
+"el": "Δεν πεθαίνεις αν δεν υπογράψω!",
+"en": "You're not dead until I sign!"
+},
+{
+"id": "doc15",
+"c": "doc",
+"k": "raise",
+"el": "Ζντουπ! Πάλι ζωντανός!",
+"en": "Zap! Alive again!"
+},
+{
+"id": "doc16",
+"c": "doc",
+"k": "raise",
+"el": "Το έραψα ανάποδα, αλλά δουλεύει!",
+"en": "I sewed it on backwards, but it works!"
+},
+{
+"id": "doc17",
+"c": "doc",
+"k": "raise",
+"el": "Κανείς δεν φεύγει χωρίς εξιτήριο!",
+"en": "Nobody leaves without a discharge!"
+},
+{
+"id": "doc18",
+"c": "doc",
+"k": "raise",
+"el": "Ανάσταση με έκπτωση!",
+"en": "Resurrection, half price!"
+},
+{
+"id": "doc19",
+"c": "doc",
+"k": "raised",
+"el": "Πάλι εγώ;",
+"en": "Me again?"
+},
+{
+"id": "doc20",
+"c": "doc",
+"k": "raised",
+"el": "Πέντε λεπτά ακόμα…",
+"en": "Five more minutes..."
+},
+{
+"id": "doc21",
+"c": "doc",
+"k": "raised",
+"el": "Είδα φως! Ήταν το πριόνι της.",
+"en": "I saw a light! It was her saw."
+},
+{
+"id": "doc22",
+"c": "doc",
+"k": "raised",
+"el": "Αυτό το χέρι δεν είναι δικό μου!",
+"en": "This isn't my arm!"
+},
+{
+"id": "doc23",
+"c": "doc",
+"k": "raised",
+"el": "Ήμουν καλύτερα πεθαμένος!",
+"en": "I was better off dead!"
+},
+{
+"id": "doc24",
+"c": "doc",
+"k": "hit",
+"el": "Μμμ! Ενδιαφέρον κάταγμα!",
+"en": "Mmm! Interesting fracture!"
+},
+{
+"id": "doc25",
+"c": "doc",
+"k": "hit",
+"el": "Αυτό το ράβω μόνη μου!",
+"en": "I'll stitch that myself!"
+},
+{
+"id": "doc26",
+"c": "doc",
+"k": "hit",
+"el": "Χτυπάς σαν φοιτητής!",
+"en": "You hit like a student!"
+},
+{
+"id": "doc27",
+"c": "doc",
+"k": "hit",
+"el": "Σπάσε κάτι άλλο, αυτό το έχω!",
+"en": "Break something else, I've got that one!"
+},
+{
+"id": "doc28",
+"c": "doc",
+"k": "hit",
+"el": "Δεν πόνεσε, έχω πάρει δείγματα!",
+"en": "Didn't hurt, I've had the samples!"
+},
+{
+"id": "doc29",
+"c": "doc",
+"k": "low",
+"el": "Κάποιος να με γιατρέψει. Α, εγώ είμαι.",
+"en": "Somebody get a doctor. Oh, that's me."
+},
+{
+"id": "doc30",
+"c": "doc",
+"k": "low",
+"el": "Χάνω αίμα! Μαζέψτε το, είναι καλό!",
+"en": "I'm losing blood! Save it, it's good stuff!"
+},
+{
+"id": "doc31",
+"c": "doc",
+"k": "low",
+"el": "Πρόγνωση: κακή.",
+"en": "Prognosis: poor."
+},
+{
+"id": "doc32",
+"c": "doc",
+"k": "ally",
+"el": "Μην τον πετάξετε, θα μου χρειαστεί!",
+"en": "Don't throw him away, I'll need him!"
+},
+{
+"id": "doc33",
+"c": "doc",
+"k": "ally",
+"el": "Ανταλλακτικά! Τέλεια!",
+"en": "Spare parts! Wonderful!"
+},
+{
+"id": "doc34",
+"c": "doc",
+"k": "ally",
+"el": "Αυτός θέλει δύο ασπιρίνες.",
+"en": "He'll need two aspirins."
+},
+{
+"id": "doc35",
+"c": "doc",
+"k": "die",
+"el": "Κρατήστε μου ένα κρεβάτι…",
+"en": "Save me a bed..."
+},
+{
+"id": "doc36",
+"c": "doc",
+"k": "die",
+"el": "Ο γιατρός… δεν είναι μέσα.",
+"en": "The doctor... is out."
+},
+{
+"id": "doc37",
+"c": "doc",
+"k": "win",
+"el": "Τώρα η νεκροψία! Το αγαπημένο μου!",
+"en": "Now the autopsy! My favourite!"
+},
+{
+"id": "doc38",
+"c": "doc",
+"k": "win",
+"el": "Θα το κάνω δωρεά στην επιστήμη. Σε κομμάτια.",
+"en": "I'll donate it to science. In pieces."
+},
+{
+"id": "doc39",
+"c": "doc",
+"k": "gen",
+"el": "Μη φωνάζεις, τρομάζεις τα πριόνια μου!",
+"en": "No shouting, you will scare my saws!"
+},
+{
+"id": "doc40",
+"c": "doc",
+"k": "gen",
+"el": "Ο επόμενος ασθενής είναι μεγάλος!",
+"en": "The next patient is a big one!"
+},
+{
+"id": "doc41",
+"c": "doc",
+"k": "gen",
+"el": "Κάθισε, να σου πάρω την πίεση!",
+"en": "Sit down, let me take your pressure!"
+},
+{
+"id": "boss01",
+"c": "boss",
+"k": "in",
+"el": "Διάβασα τα πάντα για σένα.",
+"en": "I've read everything about you."
+},
+{
+"id": "boss02",
+"c": "boss",
+"k": "in",
+"el": "Η προφητεία λέει ότι χάνεις.",
+"en": "The prophecy says you lose."
+},
+{
+"id": "boss03",
+"c": "boss",
+"k": "in",
+"el": "Με διάλεξαν. Από έναν υποψήφιο.",
+"en": "I was chosen. Out of one candidate."
+},
+{
+"id": "boss04",
+"c": "boss",
+"k": "in",
+"el": "Γεννήθηκα γι’ αυτό. Και για τα μαλλιά μου.",
+"en": "I was born for this. And for my hair."
+},
+{
+"id": "boss05",
+"c": "boss",
+"k": "in",
+"el": "Επιτέλους, κάποιος στο ύψος μου. Σχεδόν.",
+"en": "Finally, someone at my level. Almost."
+},
+{
+"id": "boss06",
+"c": "boss",
+"k": "atk",
+"el": "Το πεπρωμένο χτυπάει!",
+"en": "Destiny strikes!"
+},
+{
+"id": "boss07",
+"c": "boss",
+"k": "atk",
+"el": "Αυτό το έγραψαν τα άστρα!",
+"en": "The stars wrote that one!"
+},
+{
+"id": "boss08",
+"c": "boss",
+"k": "atk",
+"el": "Μπροστά μου, γονατιστό!",
+"en": "On your knees before me!"
+},
+{
+"id": "boss09",
+"c": "boss",
+"k": "atk",
+"el": "Κεφάλαιο τελευταίο!",
+"en": "Final chapter!"
+},
+{
+"id": "boss10",
+"c": "boss",
+"k": "atk",
+"el": "Για τους θαυμαστές μου!",
+"en": "This one's for my fans!"
+},
+{
+"id": "boss11",
+"c": "boss",
+"k": "atk",
+"el": "Έτσι τελειώνουν οι θρύλοι!",
+"en": "This is how legends end!"
+},
+{
+"id": "boss12",
+"c": "boss",
+"k": "swclaw",
+"el": "Από κοντά; Φοράω σίδερα.",
+"en": "Close up? I'm wearing iron."
+},
+{
+"id": "boss13",
+"c": "boss",
+"k": "swclaw",
+"el": "Αυτό το γράφει στη σελίδα ένα.",
+"en": "That's on page one."
+},
+{
+"id": "boss14",
+"c": "boss",
+"k": "swfire",
+"el": "Πάλι αυτό; Έχω καθρέφτη.",
+"en": "That again? I brought a mirror."
+},
+{
+"id": "boss15",
+"c": "boss",
+"k": "swfire",
+"el": "Κοίτα τον εαυτό σου πρώτα!",
+"en": "Take a look at yourself first!"
+},
+{
+"id": "boss16",
+"c": "boss",
+"k": "swstomp",
+"el": "Στο πάτωμα; Έχω ελατήρια!",
+"en": "The floor? I've got springs!"
+},
+{
+"id": "boss17",
+"c": "boss",
+"k": "swstomp",
+"el": "Πηδάω και γελάω!",
+"en": "I hop and I laugh!"
+},
+{
+"id": "boss18",
+"c": "boss",
+"k": "swcharge",
+"el": "Τρέχεις; Έχω κοντάρι.",
+"en": "Running at me? I have a pike."
+},
+{
+"id": "boss19",
+"c": "boss",
+"k": "swcharge",
+"el": "Έλα, έλα, πέσε πάνω του!",
+"en": "Come on, run right into it!"
+},
+{
+"id": "boss20",
+"c": "boss",
+"k": "hit",
+"el": "Αυτό δεν το έλεγε η προφητεία!",
+"en": "The prophecy didn't mention that!"
+},
+{
+"id": "boss21",
+"c": "boss",
+"k": "hit",
+"el": "Τα μαλλιά μου!",
+"en": "My hair!"
+},
+{
+"id": "boss22",
+"c": "boss",
+"k": "hit",
+"el": "Χτύπησες πεπρωμένο!",
+"en": "You just hit destiny!"
+},
+{
+"id": "boss23",
+"c": "boss",
+"k": "hit",
+"el": "Τυχερό ήταν!",
+"en": "Lucky shot!"
+},
+{
+"id": "boss24",
+"c": "boss",
+"k": "hit",
+"el": "Ξέρεις ποιος είμαι εγώ;",
+"en": "Do you know who I am?"
+},
+{
+"id": "boss25",
+"c": "boss",
+"k": "low",
+"el": "Ο Εκλεκτός δεν ιδρώνει. Στάζει.",
+"en": "The Chosen One doesn't sweat. He glistens."
+},
+{
+"id": "boss26",
+"c": "boss",
+"k": "low",
+"el": "Μήπως διάλεξαν λάθος;",
+"en": "Did they choose the wrong guy?"
+},
+{
+"id": "boss27",
+"c": "boss",
+"k": "low",
+"el": "Ξαναδιαβάζω την προφητεία, ένα λεπτό!",
+"en": "Let me reread the prophecy, one second!"
+},
+{
+"id": "boss28",
+"c": "boss",
+"k": "ally",
+"el": "Κομπάρσοι.",
+"en": "Extras."
+},
+{
+"id": "boss29",
+"c": "boss",
+"k": "ally",
+"el": "Θα τους αναφέρω στον λόγο μου.",
+"en": "I'll mention them in my speech."
+},
+{
+"id": "boss30",
+"c": "boss",
+"k": "ally",
+"el": "Χωρίς θυσίες δεν έχει τραγούδι.",
+"en": "No sacrifice, no ballad."
+},
+{
+"id": "boss31",
+"c": "boss",
+"k": "die",
+"el": "Μα… ήμουν… ο Εκλεκτός…",
+"en": "But... I was... the Chosen One..."
+},
+{
+"id": "boss32",
+"c": "boss",
+"k": "die",
+"el": "Διαλέξτε… άλλον…",
+"en": "Choose... someone else..."
+},
+{
+"id": "boss33",
+"c": "boss",
+"k": "win",
+"el": "Φυσικά και νίκησα. Το έγραφε.",
+"en": "Of course I won. It was written."
+},
+{
+"id": "boss34",
+"c": "boss",
+"k": "win",
+"el": "Η ουρά για αυτόγραφα είναι αριστερά.",
+"en": "The autograph line is on the left."
+},
+{
+"id": "boss35",
+"c": "boss",
+"k": "win",
+"el": "Τα αγάλματά μου να είναι ψηλά.",
+"en": "Make my statues tall."
+},
+{
+"id": "boss36",
+"c": "boss",
+"k": "gen",
+"el": "Σταθείτε πίσω μου. Πιο πίσω. Μου κρύβετε το φως.",
+"en": "Stand behind me. Further. You are in my light."
+},
+{
+"id": "boss37",
+"c": "boss",
+"k": "gen",
+"el": "Όλοι αυτό το πρόσωπο κοιτάνε.",
+"en": "Everybody's here for this face."
+},
+{
+"id": "boss38",
+"c": "boss",
+"k": "gen",
+"el": "Πρόσεχε, με γράφουν τα βιβλία!",
+"en": "Careful, books are written about me!"
+},
+{
+"id": "boss39",
+"c": "boss",
+"k": "gen",
+"el": "Κάνε κάτι καινούργιο, βαρέθηκα.",
+"en": "Do something new, I'm bored."
+},
+{
+"id": "boss40",
+"c": "boss",
+"k": "gen",
+"el": "Θα σε κάνω υποσημείωση.",
+"en": "I'll make you a footnote."
+}
+]

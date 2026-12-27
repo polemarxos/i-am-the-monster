@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "thf01",
+  "c": "thf",
+  "k": "in",
+  "el": "Μην κοιτάτε εμένα. Κοιτάτε το τέρας.",
+  "en": "Don't look at me. Look at the monster."
+ },
+ {
+  "id": "thf02",
+  "c": "thf",
+  "k": "in",
+  "el": "Ήρθα για τα κόκαλα. Κάποιος τα αγοράζει.",
+  "en": "I'm here for the bones. I know a buyer."
+ },
+ {
+  "id": "thf03",
+  "c": "thf",
+  "k": "in",
+  "el": "Η πόρτα ήταν ξεκλείδωτη. Τώρα είναι.",
+  "en": "The door was unlocked. It is now."
+ },
+ {
+  "id": "thf04",
+  "c": "thf",
+  "k": "in",
+  "el": "Εγώ απλώς περνούσα.",
+  "en": "I was just passing by."
+ },
+ {
+  "id": "thf05",
+  "c": "thf",
+  "k": "in",
+  "el": "Ωραίο θησαυροφυλάκιο. Ποιος το φυλάει; Α.",
+  "en": "Nice vault. Who guards it? Oh."
+ },
+ {
+  "id": "thf06",
+  "c": "thf",
+  "k": "steal",
+  "el": "Αυτό ήταν δικό σου; Ήταν.",
+  "en": "Was this yours? It was."
+ },
+ {
+  "id": "thf07",
+  "c": "thf",
+  "k": "steal",
+  "el": "Ευχαριστώ, δεν θέλω απόδειξη!",
+  "en": "Thanks, no receipt needed!"
+ },
+ {
+  "id": "thf08",
+  "c": "thf",
+  "k": "steal",
+  "el": "Ένα για σένα, δύο για μένα!",
+  "en": "One for you, two for me!"
+ },
+ {
+  "id": "thf09",
+  "c": "thf",
+  "k": "steal",
+  "el": "Δεν το πρόσεχες!",
+  "en": "You weren't watching it!"
+ },
+ {
+  "id": "thf10",
+  "c": "thf",
+  "k": "steal",
+  "el": "Το δανείζομαι! Για πάντα!",
+  "en": "I'm borrowing it! Forever!"
+ },
+ {
+  "id": "thf11",
+  "c": "thf",
+  "k": "atk",
+  "el": "Πίσω σου!",
+  "en": "Behind you!"
+ },
+ {
+  "id": "thf12",
+  "c": "thf",
+  "k": "atk",
+  "el": "Τσουπ!",
+  "en": "Whoops!"
+ },
+ {
+  "id": "thf13",
+  "c": "thf",
+  "k": "atk",
+  "el": "Μια γρατζουνίτσα!",
+  "en": "Just a little scratch!"
+ },
+ {
+  "id": "thf14",
+  "c": "thf",
+  "k": "dodge",
+  "el": "Αέρας! Χτύπησες αέρα!",
+  "en": "Air! You hit air!"
+ },
+ {
+  "id": "thf15",
+  "c": "thf",
+  "k": "dodge",
+  "el": "Πολύ αργά!",
+  "en": "Too slow!"
+ },
+ {
+  "id": "thf16",
+  "c": "thf",
+  "k": "dodge",
+  "el": "Εδώ ήμουν, τώρα δεν είμαι!",
+  "en": "Now you see me!"
+ },
+ {
+  "id": "thf17",
+  "c": "thf",
+  "k": "hit",
+  "el": "Έι! Αυτά τα χέρια είναι εργαλεία δουλειάς!",
+  "en": "Hey! These hands are my livelihood!"
+ },
+ {
+  "id": "thf18",
+  "c": "thf",
+  "k": "hit",
+  "el": "Εντάξει, αυτό το άξιζα.",
+  "en": "Fine, I deserved that."
+ },
+ {
+  "id": "thf19",
+  "c": "thf",
+  "k": "hit",
+  "el": "Το σακίδιο! Πρόσεχε το σακίδιο!",
+  "en": "The bag! Mind the bag!"
+ },
+ {
+  "id": "thf20",
+  "c": "thf",
+  "k": "ctr",
+  "el": "Η στολή είναι κλεμμένη, αλλά αντέχει!",
+  "en": "It's stolen, but it holds!"
+ },
+ {
+  "id": "thf21",
+  "c": "thf",
+  "k": "ctr",
+  "el": "Πάντα παίρνω το ακριβό!",
+  "en": "I only take the good stuff!"
+ },
+ {
+  "id": "thf22",
+  "c": "thf",
+  "k": "weak",
+  "el": "Λάθος πράγμα έκλεψα!",
+  "en": "I stole the wrong one!"
+ },
+ {
+  "id": "thf23",
+  "c": "thf",
+  "k": "weak",
+  "el": "Ήταν μαϊμού! Με γέλασαν!",
+  "en": "It was a fake! I've been robbed!"
+ },
+ {
+  "id": "thf24",
+  "c": "thf",
+  "k": "flee",
+  "el": "Έχω αυτό που ήθελα! Γεια!",
+  "en": "I got what I came for! Bye!"
+ },
+ {
+  "id": "thf25",
+  "c": "thf",
+  "k": "flee",
+  "el": "Δεν με είδατε ποτέ!",
+  "en": "You never saw me!"
+ },
+ {
+  "id": "thf26",
+  "c": "thf",
+  "k": "flee",
+  "el": "Τα λέμε στο παζάρι!",
+  "en": "See you at the market!"
+ },
+ {
+  "id": "thf27",
+  "c": "thf",
+  "k": "flee",
+  "el": "Όποιος πρόλαβε, πρόλαβε!",
+  "en": "Finders keepers!"
+ },
+ {
+  "id": "thf28",
+  "c": "thf",
+  "k": "fear",
+  "el": "Προτιμώ τη φυλακή!",
+  "en": "I'd rather go to jail!"
+ },
+ {
+  "id": "thf29",
+  "c": "thf",
+  "k": "fear",
+  "el": "Τα επιστρέφω! Όλα!",
+  "en": "I'll give it back! All of it!"
+ },
+ {
+  "id": "thf30",
+  "c": "thf",
+  "k": "fear",
+  "el": "Κρύψτε με!",
+  "en": "Hide me!"
+ },
+ {
+  "id": "thf31",
+  "c": "thf",
+  "k": "grab",
+  "el": "Ψάξε με, είμαι καθαρός!",
+  "en": "Search me, I'm clean!"
+ },
+ {
+  "id": "thf32",
+  "c": "thf",
+  "k": "grab",
+  "el": "Να τα μοιραστούμε;",
+  "en": "Shall we split it?"
+ },
+ {
+  "id": "thf33",
+  "c": "thf",
+  "k": "grab",
+  "el": "Πάρε το σακίδιο, άσε εμένα!",
+  "en": "Take the bag, leave me!"
+ },
+ {
+  "id": "thf34",
+  "c": "thf",
+  "k": "ally",
+  "el": "Τις μπότες του τις θέλει κανείς;",
+  "en": "Anyone want his boots?"
+ },
+ {
+  "id": "thf35",
+  "c": "thf",
+  "k": "ally",
+  "el": "Μου χρωστούσε. Τώρα είμαστε πάτσι.",
+  "en": "He owed me. Now we're even."
+ },
+ {
+  "id": "thf36",
+  "c": "thf",
+  "k": "ally",
+  "el": "Κρίμα. Είχε ωραίο ρολόι. Έχω ωραίο ρολόι.",
+  "en": "Shame. He had a nice watch. I have a nice watch."
+ },
+ {
+  "id": "thf37",
+  "c": "thf",
+  "k": "gen",
+  "el": "Απασχολήστε το λίγο!",
+  "en": "Keep it busy for a bit!"
+ },
+ {
+  "id": "thf38",
+  "c": "thf",
+  "k": "gen",
+  "el": "Τι έχει πίσω από τον θρόνο;",
+  "en": "What's behind the throne?"
+ },
+ {
+  "id": "thf39",
+  "c": "thf",
+  "k": "gen",
+  "el": "Εσείς πολεμάτε, εγώ κάνω απογραφή.",
+  "en": "You fight, I'll do inventory."
+ },
+ {
+  "id": "thf40",
+  "c": "thf",
+  "k": "gen",
+  "el": "Μη με συστήσετε με το όνομά μου!",
+  "en": "Don't use my real name!"
+ },
+ {
+  "id": "thf41",
+  "c": "thf",
+  "k": "stuck",
+  "el": "Κλειδαριά είναι, θα την ανοίξω! Σε λίγο!",
+  "en": "It's a lock, I'll pick it! In a minute!"
+ },
+ {
+  "id": "thf42",
+  "c": "thf",
+  "k": "win",
+  "el": "Και τώρα, το χρηματοκιβώτιο!",
+  "en": "And now, the safe!"
+ },
+ {
+  "id": "thf43",
+  "c": "thf",
+  "k": "win",
+  "el": "Δεν άγγιξα τίποτα! Ακόμα.",
+  "en": "I touched nothing! Yet."
+ },
+ {
+  "id": "bar01",
+  "c": "bar",
+  "k": "in",
+  "el": "Κυρίες και κύριοι, καλησπέρα σας!",
+  "en": "Ladies and gentlemen, good evening!"
+ },
+ {
+  "id": "bar02",
+  "c": "bar",
+  "k": "in",
+  "el": "Ένα, δύο. Ένα, δύο. Ακούγομαι;",
+  "en": "One, two. One, two. Can you hear me?"
+ },
+ {
+  "id": "bar03",
+  "c": "bar",
+  "k": "in",
+  "el": "Θα γράψω τραγούδι για απόψε. Λυπητερό.",
+  "en": "I'll write a song about tonight. A sad one."
+ },
+ {
+  "id": "bar04",
+  "c": "bar",
+  "k": "in",
+  "el": "Ποιος έχει το λα;",
+  "en": "Who's got the A?"
+ },
+ {
+  "id": "bar05",
+  "c": "bar",
+  "k": "in",
+  "el": "Ωραία αίθουσα. Κακό κοινό.",
+  "en": "Nice hall. Bad crowd."
+ },
+ {
+  "id": "bar06",
+  "c": "bar",
+  "k": "song",
+  "el": "Όλοι μαζί! Παλαμάκια!",
+  "en": "All together! Clap your hands!"
+ },
+ {
+  "id": "bar07",
+  "c": "bar",
+  "k": "song",
+  "el": "Και τώρα, κάτι γρήγορο!",
+  "en": "And now, something fast!"
+ },
+ {
+  "id": "bar08",
+  "c": "bar",
+  "k": "song",
+  "el": "Πάμε πάλι από το ρεφρέν!",
+  "en": "Once more from the chorus!"
+ },
+ {
+  "id": "bar09",
+  "c": "bar",
+  "k": "song",
+  "el": "Αυτό το αφιερώνω στους ζωντανούς!",
+  "en": "This one goes out to the living!"
+ },
+ {
+  "id": "bar10",
+  "c": "bar",
+  "k": "song",
+  "el": "Κουνηθείτε! Δεν είναι μοιρολόι!",
+  "en": "Move it! This is not a dirge!"
+ },
+ {
+  "id": "bar11",
+  "c": "bar",
+  "k": "song",
+  "el": "Νιώστε τον ρυθμό! Και χτυπάτε!",
+  "en": "Feel the beat! And hit it!"
+ },
+ {
+  "id": "bar12",
+  "c": "bar",
+  "k": "hit",
+  "el": "Όχι το λαούτο!",
+  "en": "Not the lute!"
+ },
+ {
+  "id": "bar13",
+  "c": "bar",
+  "k": "hit",
+  "el": "Μου έσπασες χορδή!",
+  "en": "You broke a string!"
+ },
+ {
+  "id": "bar14",
+  "c": "bar",
+  "k": "hit",
+  "el": "Φάλτσο! Αυτό ήταν φάλτσο!",
+  "en": "Off key! That was off key!"
+ },
+ {
+  "id": "bar15",
+  "c": "bar",
+  "k": "hit",
+  "el": "Ούτε στα πανηγύρια δεν με βαράνε έτσι!",
+  "en": "They don't hit me like this even at village fairs!"
+ },
+ {
+  "id": "bar16",
+  "c": "bar",
+  "k": "ctr",
+  "el": "Το είχα στο πρόγραμμα!",
+  "en": "That was in the programme!"
+ },
+ {
+  "id": "bar17",
+  "c": "bar",
+  "k": "ctr",
+  "el": "Αυτό το ξέραμε από την πρόβα!",
+  "en": "We had that in rehearsal!"
+ },
+ {
+  "id": "bar18",
+  "c": "bar",
+  "k": "weak",
+  "el": "Αυτό δεν ήταν στην παρτιτούρα!",
+  "en": "That wasn't in the score!"
+ },
+ {
+  "id": "bar19",
+  "c": "bar",
+  "k": "weak",
+  "el": "Διάλειμμα! Κλείστε την αυλαία!",
+  "en": "Intermission! Drop the curtain!"
+ },
+ {
+  "id": "bar20",
+  "c": "bar",
+  "k": "flee",
+  "el": "Σας ευχαριστώ! Καληνύχτα!",
+  "en": "Thank you! Good night!"
+ },
+ {
+  "id": "bar21",
+  "c": "bar",
+  "k": "flee",
+  "el": "Η περιοδεία συνεχίζεται! Αλλού!",
+  "en": "The tour goes on! Elsewhere!"
+ },
+ {
+  "id": "bar22",
+  "c": "bar",
+  "k": "flee",
+  "el": "Θα στείλω τον λογαριασμό!",
+  "en": "I'll send the bill!"
+ },
+ {
+  "id": "bar23",
+  "c": "bar",
+  "k": "flee",
+  "el": "Όχι άλλο ανκόρ!",
+  "en": "No more encores!"
+ },
+ {
+  "id": "bar24",
+  "c": "bar",
+  "k": "fear",
+  "el": "Ξέχασα τα λόγια!",
+  "en": "I forgot the words!"
+ },
+ {
+  "id": "bar25",
+  "c": "bar",
+  "k": "fear",
+  "el": "Αυτή η κραυγή ήταν ντο! Ψηλό ντο!",
+  "en": "That scream was a C! A high C!"
+ },
+ {
+  "id": "bar26",
+  "c": "bar",
+  "k": "fear",
+  "el": "Θέλω τον μάνατζέρ μου!",
+  "en": "I want my manager!"
+ },
+ {
+  "id": "bar27",
+  "c": "bar",
+  "k": "grab",
+  "el": "Τα δάχτυλα! Πρόσεχε τα δάχτυλα!",
+  "en": "The fingers! Mind the fingers!"
+ },
+ {
+  "id": "bar28",
+  "c": "bar",
+  "k": "grab",
+  "el": "Παίρνω παραγγελιές! Τι θες να ακούσεις;",
+  "en": "I take requests! What do you want to hear?"
+ },
+ {
+  "id": "bar29",
+  "c": "bar",
+  "k": "grab",
+  "el": "Θα σε κάνω μπαλάντα! Καλή μπαλάντα!",
+  "en": "I'll write you a ballad! A nice one!"
+ },
+ {
+  "id": "bar30",
+  "c": "bar",
+  "k": "ally",
+  "el": "Αυτό θέλει μινόρε.",
+  "en": "This calls for a minor key."
+ },
+ {
+  "id": "bar31",
+  "c": "bar",
+  "k": "ally",
+  "el": "Ήταν ο ντράμερ μας!",
+  "en": "He was our drummer!"
+ },
+ {
+  "id": "bar32",
+  "c": "bar",
+  "k": "ally",
+  "el": "Στη μνήμη του, κάτι χαρούμενο!",
+  "en": "In his memory, something cheerful!"
+ },
+ {
+  "id": "bar33",
+  "c": "bar",
+  "k": "gen",
+  "el": "Ποιος κάνει ομοιοκαταληξία με το «άντερα»;",
+  "en": "What rhymes with guts?"
+ },
+ {
+  "id": "bar34",
+  "c": "bar",
+  "k": "gen",
+  "el": "Αν πεθάνω, θα γίνω διάσημος.",
+  "en": "If I die, I'll be famous."
+ },
+ {
+  "id": "bar35",
+  "c": "bar",
+  "k": "gen",
+  "el": "Αφήστε κέρματα στο καπέλο!",
+  "en": "Leave coins in the hat!"
+ },
+ {
+  "id": "bar36",
+  "c": "bar",
+  "k": "gen",
+  "el": "Πιο δυνατά στο πίσω μέρος!",
+  "en": "Louder at the back!"
+ },
+ {
+  "id": "bar37",
+  "c": "bar",
+  "k": "stuck",
+  "el": "Ανοίξτε! Έχω και άλλη συναυλία!",
+  "en": "Open up! I have another gig!"
+ },
+ {
+  "id": "bar38",
+  "c": "bar",
+  "k": "win",
+  "el": "Και τώρα, το ανκόρ!",
+  "en": "And now, the encore!"
+ },
+ {
+  "id": "bar39",
+  "c": "bar",
+  "k": "win",
+  "el": "Χειροκρότημα, παρακαλώ!",
+  "en": "Applause, please!"
+ },
+ {
+  "id": "hun01",
+  "c": "hun",
+  "k": "in",
+  "el": "Ησυχία. Έχει φρέσκα ίχνη. Τεράστια.",
+  "en": "Quiet. Fresh tracks. Huge ones."
+ },
+ {
+  "id": "hun02",
+  "c": "hun",
+  "k": "in",
+  "el": "Αυτό δεν είναι λαγός.",
+  "en": "That's no rabbit."
+ },
+ {
+  "id": "hun03",
+  "c": "hun",
+  "k": "in",
+  "el": "Τριάντα χρόνια κυνηγάω. Τέτοιο δεν έχω δει.",
+  "en": "Thirty years hunting. Never seen one like that."
+ },
+ {
+  "id": "hun04",
+  "c": "hun",
+  "k": "in",
+  "el": "Έφερα το μεγάλο δίχτυ.",
+  "en": "I brought the big net."
+ },
+ {
+  "id": "hun05",
+  "c": "hun",
+  "k": "in",
+  "el": "Μυρίζω αίμα. Δικό μας είναι;",
+  "en": "I smell blood. Is it ours?"
+ },
+ {
+  "id": "hun06",
+  "c": "hun",
+  "k": "net",
+  "el": "Στο δίχτυ!",
+  "en": "Into the net!"
+ },
+ {
+  "id": "hun07",
+  "c": "hun",
+  "k": "net",
+  "el": "Σε έχω! Ψάρι!",
+  "en": "Gotcha! Like a fish!"
+ },
+ {
+  "id": "hun08",
+  "c": "hun",
+  "k": "net",
+  "el": "Κάτσε κάτω, θηρίο!",
+  "en": "Down, beast!"
+ },
+ {
+  "id": "hun09",
+  "c": "hun",
+  "k": "net",
+  "el": "Τώρα! Χτυπάτε όσο κρατάει!",
+  "en": "Now! Hit it while it holds!"
+ },
+ {
+  "id": "hun10",
+  "c": "hun",
+  "k": "net",
+  "el": "Αυτό το έμαθα από τον πατέρα μου!",
+  "en": "My father taught me that one!"
+ },
+ {
+  "id": "hun11",
+  "c": "hun",
+  "k": "hit",
+  "el": "Έχω φάει κλοτσιά από γαϊδούρι. Χειρότερη.",
+  "en": "I've been kicked by a donkey. That was worse."
+ },
+ {
+  "id": "hun12",
+  "c": "hun",
+  "k": "hit",
+  "el": "Άλλη μια ουλή για τη συλλογή!",
+  "en": "One more scar for the collection!"
+ },
+ {
+  "id": "hun13",
+  "c": "hun",
+  "k": "hit",
+  "el": "Εγώ είμαι ο κυνηγός! Εγώ!",
+  "en": "I'm the hunter! Me!"
+ },
+ {
+  "id": "hun14",
+  "c": "hun",
+  "k": "hit",
+  "el": "Αυτό δεν δαγκώνει, είπαν!",
+  "en": "It doesn't bite, they said!"
+ },
+ {
+  "id": "hun15",
+  "c": "hun",
+  "k": "ctr",
+  "el": "Τα ζώα κάνουν πάντα το ίδιο.",
+  "en": "Animals always do the same thing."
+ },
+ {
+  "id": "hun16",
+  "c": "hun",
+  "k": "ctr",
+  "el": "Σε διάβασα από το πάτημα.",
+  "en": "I read you from your footprints."
+ },
+ {
+  "id": "hun17",
+  "c": "hun",
+  "k": "weak",
+  "el": "Αυτό το ζώο είναι πονηρό!",
+  "en": "This one's cunning!"
+ },
+ {
+  "id": "hun18",
+  "c": "hun",
+  "k": "weak",
+  "el": "Λάθος δόλωμα!",
+  "en": "Wrong bait!"
+ },
+ {
+  "id": "hun19",
+  "c": "hun",
+  "k": "flee",
+  "el": "Άλλαξε η εποχή του κυνηγιού!",
+  "en": "Hunting season is over!"
+ },
+ {
+  "id": "hun20",
+  "c": "hun",
+  "k": "flee",
+  "el": "Μπήκα κυνηγός, βγαίνω λαγός!",
+  "en": "Came in a hunter, leaving as a rabbit!"
+ },
+ {
+  "id": "hun21",
+  "c": "hun",
+  "k": "flee",
+  "el": "Πάω να φέρω μεγαλύτερο δίχτυ!",
+  "en": "I'm getting a bigger net!"
+ },
+ {
+  "id": "hun22",
+  "c": "hun",
+  "k": "flee",
+  "el": "Τον σκύλο! Ξέχασα τον σκύλο!",
+  "en": "The dog! I forgot the dog!"
+ },
+ {
+  "id": "hun23",
+  "c": "hun",
+  "k": "fear",
+  "el": "Αυτό κυνηγάει εμάς!",
+  "en": "It's hunting us!"
+ },
+ {
+  "id": "hun24",
+  "c": "hun",
+  "k": "fear",
+  "el": "Στα δέντρα! Πού είναι τα δέντρα;",
+  "en": "To the trees! Where are the trees?"
+ },
+ {
+  "id": "hun25",
+  "c": "hun",
+  "k": "fear",
+  "el": "Δεν κουνιέμαι. Ίσως δεν με βλέπει.",
+  "en": "I'm not moving. Maybe it can't see me."
+ },
+ {
+  "id": "hun26",
+  "c": "hun",
+  "k": "grab",
+  "el": "Τώρα ξέρω πώς νιώθει ο λαγός!",
+  "en": "Now I know how the rabbit feels!"
+ },
+ {
+  "id": "hun27",
+  "c": "hun",
+  "k": "grab",
+  "el": "Είμαι σκληρός! Θέλω πολύ βράσιμο!",
+  "en": "I'm tough! I need lots of boiling!"
+ },
+ {
+  "id": "hun28",
+  "c": "hun",
+  "k": "grab",
+  "el": "Μη! Δεν είμαι στην εποχή μου!",
+  "en": "Don't! I'm out of season!"
+ },
+ {
+  "id": "hun29",
+  "c": "hun",
+  "k": "ally",
+  "el": "Ο αδύναμος πέφτει πρώτος. Έτσι είναι η φύση.",
+  "en": "The weak fall first. That's nature."
+ },
+ {
+  "id": "hun30",
+  "c": "hun",
+  "k": "ally",
+  "el": "Του είπα να μην τρέχει.",
+  "en": "I told him not to run."
+ },
+ {
+  "id": "hun31",
+  "c": "hun",
+  "k": "ally",
+  "el": "Θα τον πω στα εγγόνια μου.",
+  "en": "I'll tell my grandchildren about him."
+ },
+ {
+  "id": "hun32",
+  "c": "hun",
+  "k": "gen",
+  "el": "Από τα πλάγια! Κόντρα στον άνεμο!",
+  "en": "From the side! Against the wind!"
+ },
+ {
+  "id": "hun33",
+  "c": "hun",
+  "k": "gen",
+  "el": "Μην το κοιτάτε στα δόντια!",
+  "en": "Don't look at the teeth!"
+ },
+ {
+  "id": "hun34",
+  "c": "hun",
+  "k": "gen",
+  "el": "Αυτό το κεφάλι θέλει μεγάλο τοίχο.",
+  "en": "That head needs a big wall."
+ },
+ {
+  "id": "hun35",
+  "c": "hun",
+  "k": "gen",
+  "el": "Κάντε ησυχία, θα το τρομάξετε!",
+  "en": "Keep quiet, you'll spook it!"
+ },
+ {
+  "id": "hun36",
+  "c": "hun",
+  "k": "stuck",
+  "el": "Παγίδα! Μας έπιασε σε παγίδα!",
+  "en": "A trap! It got us in a trap!"
+ },
+ {
+  "id": "hun37",
+  "c": "hun",
+  "k": "win",
+  "el": "Κανείς δεν θα με πιστέψει στο καφενείο!",
+  "en": "Nobody at the pub will believe me!"
+ },
+ {
+  "id": "hun38",
+  "c": "hun",
+  "k": "win",
+  "el": "Φέρτε το μέτρο!",
+  "en": "Bring the tape measure!"
+ },
+ {
+  "id": "kam01",
+  "c": "kam",
+  "k": "in",
+  "el": "Μυρίζει κάτι καμένο; Εγώ είμαι!",
+  "en": "Something burning? That's me!"
+ },
+ {
+  "id": "kam02",
+  "c": "kam",
+  "k": "in",
+  "el": "Ποιος θέλει πυροτεχνήματα;",
+  "en": "Who wants fireworks?"
+ },
+ {
+  "id": "kam03",
+  "c": "kam",
+  "k": "in",
+  "el": "Το φιτίλι είναι λίγο κοντό!",
+  "en": "The fuse is a bit short!"
+ },
+ {
+  "id": "kam04",
+  "c": "kam",
+  "k": "in",
+  "el": "Κάντε χώρο! Πολύ χώρο!",
+  "en": "Make room! Lots of room!"
+ },
+ {
+  "id": "kam05",
+  "c": "kam",
+  "k": "in",
+  "el": "Έφερα γλυκά! Όχι, βόμβα έφερα!",
+  "en": "I brought sweets! No, I brought a bomb!"
+ },
+ {
+  "id": "kam06",
+  "c": "kam",
+  "k": "boom",
+  "el": "Μπουμ σε τρία, δύο…",
+  "en": "Boom in three, two…"
+ },
+ {
+  "id": "kam07",
+  "c": "kam",
+  "k": "boom",
+  "el": "Ανάβει! Ανάβει!",
+  "en": "It's lit! It's lit!"
+ },
+ {
+  "id": "kam08",
+  "c": "kam",
+  "k": "boom",
+  "el": "Αγκαλιά!",
+  "en": "Hug!"
+ },
+ {
+  "id": "kam09",
+  "c": "kam",
+  "k": "boom",
+  "el": "Για την επιστήμη!",
+  "en": "For science!"
+ },
+ {
+  "id": "kam10",
+  "c": "kam",
+  "k": "boom",
+  "el": "Τώρα θα δεις ήλιο!",
+  "en": "Now you'll see the sun!"
+ },
+ {
+  "id": "kam11",
+  "c": "kam",
+  "k": "hit",
+  "el": "Μη! Θα σκάσω!",
+  "en": "Don't! I'll blow!"
+ },
+ {
+  "id": "kam12",
+  "c": "kam",
+  "k": "hit",
+  "el": "Όχι κοντά στο φιτίλι!",
+  "en": "Not near the fuse!"
+ },
+ {
+  "id": "kam13",
+  "c": "kam",
+  "k": "hit",
+  "el": "Κρατήστε το ίσια! Ίσια!",
+  "en": "Keep it level! Level!"
+ },
+ {
+  "id": "kam14",
+  "c": "kam",
+  "k": "ctr",
+  "el": "Έβαλα και κράνος! Για ασφάλεια!",
+  "en": "I even wore a helmet! Safety first!"
+ },
+ {
+  "id": "kam15",
+  "c": "kam",
+  "k": "ctr",
+  "el": "Αντιεκρηκτικό! Σχεδόν!",
+  "en": "Blast proof! Almost!"
+ },
+ {
+  "id": "kam16",
+  "c": "kam",
+  "k": "weak",
+  "el": "Βράχηκε! Όχι, δεν βράχηκε!",
+  "en": "It's wet! No, it's not wet!"
+ },
+ {
+  "id": "kam17",
+  "c": "kam",
+  "k": "weak",
+  "el": "Ωχ, κουνήθηκε το βαρέλι!",
+  "en": "Uh oh, the barrel moved!"
+ },
+ {
+  "id": "kam18",
+  "c": "kam",
+  "k": "fear",
+  "el": "Δεν φοβάμαι εσένα, το βαρέλι φοβάμαι!",
+  "en": "I'm not scared of you, I'm scared of the barrel!"
+ },
+ {
+  "id": "kam19",
+  "c": "kam",
+  "k": "fear",
+  "el": "Ποιος έχει νερό;",
+  "en": "Who's got water?"
+ },
+ {
+  "id": "kam20",
+  "c": "kam",
+  "k": "grab",
+  "el": "Εγώ στη θέση σου θα με άφηνα!",
+  "en": "If I were you, I'd let go!"
+ },
+ {
+  "id": "kam21",
+  "c": "kam",
+  "k": "grab",
+  "el": "Μη με κουνάς! Μη με κουνάς!",
+  "en": "Don't shake me! Don't shake me!"
+ },
+ {
+  "id": "kam22",
+  "c": "kam",
+  "k": "grab",
+  "el": "Πέτα με μακριά! Σε παρακαλώ!",
+  "en": "Throw me far away! Please!"
+ },
+ {
+  "id": "kam23",
+  "c": "kam",
+  "k": "ally",
+  "el": "Πήγε να σβήσει το φιτίλι. Κρίμα.",
+  "en": "He tried to put out the fuse. Pity."
+ },
+ {
+  "id": "kam24",
+  "c": "kam",
+  "k": "ally",
+  "el": "Δεν έφταιγα εγώ αυτή τη φορά!",
+  "en": "It wasn't me this time!"
+ },
+ {
+  "id": "kam25",
+  "c": "kam",
+  "k": "gen",
+  "el": "Μην καπνίζει κανείς!",
+  "en": "No smoking, anybody!"
+ },
+ {
+  "id": "kam26",
+  "c": "kam",
+  "k": "gen",
+  "el": "Είναι η πρώτη μου φορά! Και η τελευταία!",
+  "en": "It's my first time! And my last!"
+ },
+ {
+  "id": "kam27",
+  "c": "kam",
+  "k": "gen",
+  "el": "Μη με ακολουθείτε!",
+  "en": "Don't follow me!"
+ },
+ {
+  "id": "kam28",
+  "c": "kam",
+  "k": "gen",
+  "el": "Η μαμά είπε να μην παίζω με τα σπίρτα!",
+  "en": "Mum said not to play with matches!"
+ },
+ {
+  "id": "kam29",
+  "c": "kam",
+  "k": "win",
+  "el": "Και τώρα τι την κάνουμε τη βόμβα;",
+  "en": "Now what do we do with the bomb?"
+ },
+ {
+  "id": "kam30",
+  "c": "kam",
+  "k": "win",
+  "el": "Πάρτι! Ποιος έχει φωτιά;",
+  "en": "Party! Who's got a light?"
+ }
+]

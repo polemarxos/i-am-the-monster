@@ -341,7 +341,7 @@ def finish(name,piv,out,blood=1):
     J=[v for q in P if q['p']=='j'and q['k']!='hair'for v in q['V']];mz=None
     if J and blood:
         zs=sorted(J,key=lambda v:-v.z)[:max(6,len(J)//4)];mz=sum(zs,Vector())/len(zs)
-        for v in random.Random(7).sample(sorted(zs,key=lambda v:v.y)[:max(9,len(zs)//4)],7):
+        for v in random.Random(7).sample(sorted(zs,key=lambda v:v.y)[:max(9,len(zs)//4)],min(7,len(zs))):
             l=random.uniform(.05,.24);chars.tube('j','wet','#3d0205',[(v.x,v.y+.01,v.z-.01,.008),(v.x,v.y-l*.5,v.z,.0045),(v.x,v.y-l*.88,v.z,.005),(v.x,v.y-l,v.z,.0095),(v.x,v.y-l-.012,v.z,.002)],6)
     EY=[]
     for q in P:
