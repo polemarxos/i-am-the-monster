@@ -40,9 +40,9 @@ from PIL import ImageDraw
 S=4;A=Image.new('L',(256*S,256*S),0);Lm=Image.new('L',(256*S,256*S),160);da=ImageDraw.Draw(A);dl=ImageDraw.Draw(Lm)
 for col in range(4):
     for _ in range(42):
-        x0=rs.uniform(8,56);bend=rs.uniform(-9,9);L=rs.uniform(.55,1)*250;w=rs.uniform(1.1,2.5);tone=int(rs.uniform(95,255));cl=32+(x0-32)*rs.uniform(.35,.8)
+        x0=rs.uniform(7,57);bend=rs.uniform(-7,7)*(1 if col<2 else .4);L=rs.uniform(.55,1)*250 if col<2 else (1-.38*(abs(x0-32)/25)**1.3)*rs.uniform(.86,1)*250;w=rs.uniform(1.2,2.7)*(1 if col<2 else 1.25);tone=int(rs.uniform(70,255));cl=32+(x0-32)*(rs.uniform(.35,.8)if col<2 else rs.uniform(.0,.22))
         pts=[]
-        for q in range(15):t=q/14;pts.append((col*64+min(62,max(2,x0*(1-t)+cl*t+bend*t*t)),254-L*t,w*(1-t**2.2)))
+        for q in range(15):t=q/14;u=t**1.5;pts.append((col*64+min(62,max(2,x0*(1-u)+cl*u+bend*t*t)),254-L*t,w*(1-t**2.2)))
         for a,b in zip(pts,pts[1:]):
             for dd,cc in((da,255),(dl,tone)):dd.line([(a[0]*S,a[1]*S),(b[0]*S,b[1]*S)],fill=cc,width=max(1,int(a[2]*S)))
 A=A.resize((256,256),Image.LANCZOS);Lm=Lm.resize((256,256),Image.LANCZOS);l=np.asarray(Lm);Image.merge('RGBA',[Lm]*3+[A]).save('tex_hair.png');Image.merge('RGBA',[Lm]*3+[A]).save('tex_hair.webp',quality=90,exact=True)

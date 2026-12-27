@@ -80,7 +80,7 @@ def hair(part,c,n,l,flow,w=.06,i=-1,seed=1,keep=lambda v,n:True,k='fur',c2=None)
 _sp=chars.spike
 def spike(part,k,c,p,d,l,r,bend=(0,0,0),n=8):
     if k=='fur'and l/r>3.2:
-        p=Vector(p);d=Vector(d).normalized();b=Vector(bend);a=d.cross(Vector((0,1,.01)));a=a.normalized()if a.length>.1 else Vector((1,0,0));Q=[p-d*.04]+[p+d*l*1.12*t+b*1.3*t*t for t in(.3,.65,1)];nn=a.cross(d).normalized();u=random.randrange(4)*.25;cc=rgb(c)*random.uniform(.75,1.3)
+        p=Vector(p);d=Vector(d).normalized();b=Vector(bend);a=d.cross(Vector((0,1,.01)));a=a.normalized()if a.length>.1 else Vector((1,0,0));Q=[p-d*.04]+[p+d*l*1.12*t+b*1.3*t*t for t in(.3,.65,1)];nn=a.cross(d).normalized();u=random.choice((.5,.75));cc=rgb(c)*random.uniform(.75,1.3)
         for m in(nn,(nn*.4+a*.9).normalized()):card(part,cc,Q,max(.045 if l>.12 else .012,r*1.35*(1 if l>.12 else .7)),m,u)
         return
     if k!='metal'and l<.6 and n<8:n=7
@@ -251,13 +251,64 @@ def ogre(c,one=False,eye='#ffd23a',lidc='#3a1a14',tusk=0,brow=None,old=False,p='
             for i in range(26):t=i/25;spike(p,'fur',brow,(s*(.02+.15*t)if not one else s*.14*t,(.13 if not one else .17)+.035*sin(t*2.4)*(1 if not one else -.6),(.262 if not one else .29)-.1*t*t),(s*(.5+t),.55-.3*t,.5),.075,.02,(0,-.02,0),5)
     n=len(P);sdf(j,'skin',c,[((0,-.225,.12),(.105,.05,.09)),((0,-.245,.18),(.06,.045,.045)),('c',(-.12,-.17,.03),(-.05,-.23,.15),.045,.04),('c',(.12,-.17,.03),(.05,-.23,.15),.045,.04)],.0145,.024)
     ell(j,'wet','#1a0505',(0,-.172,.17),(.095,.035,.06),seg=14)
-    ct(j,'skin','#6b2a22',[(-.1,-.16,.165,.01),(-.045,-.138,.222,.018),(0,-.143,.235,.016),(.045,-.138,.222,.018),(.1,-.16,.165,.01)],14,8);ct(j,'skin','#6b2a22',[(-.098,-.168,.165,.01),(-.05,-.2,.212,.018),(0,-.208,.226,.02),(.05,-.2,.212,.018),(.098,-.168,.165,.01)],14,8)
+    ct(j,'skin','#33170f',[(-.1,-.16,.165,.01),(-.045,-.138,.222,.018),(0,-.143,.235,.016),(.045,-.138,.222,.018),(.1,-.16,.165,.01)],14,8);ct(j,'skin','#33170f',[(-.098,-.168,.165,.01),(-.05,-.2,.212,.018),(0,-.208,.226,.02),(.05,-.2,.212,.018),(.098,-.168,.165,.01)],14,8)
     teeth(p,-.142,.215,.075,7,.034,-1,dep=.035,c='#b9a56f',r=.0125);teeth(j,-.198,.205,.07,6,.032,1,dep=.03,c='#b9a56f',r=.0125)
     if tusk:
         for s in S1:spike(j,'tooth','#dccfa8',(s*.078,-.2,.2),(s*.18,1,.22),tusk,.024,(s*.02,0,-.03),9)
 def beard(c,n=60,l=.3,p='j',y=-.23,w=.13):
     for i in range(n):a=pi*random.random();u=random.random();spike(p,'fur',c,(cos(a)*w*(1-.2*u),y-.02*u+.07*(1-sin(a)),.05+.13*sin(a)*(1-.35*u)),(cos(a)*.35,-1,.18*sin(a)),l*random.uniform(.7,1.2)*(.6+.4*sin(a)),.045,(0,0,-.05),5)
 mon.ogre=ogre;mon.beard=beard;mon.ear=ear;mon.sdf=sdf
+def icon():
+    pv={'b':(0,0,0),'h':(0,2.1,.45),'j':(0,1.95,.6),'l':(-.95,1.9,.12),'r':(.95,1.9,.12),'fl':(-.4,.85,0),'fr':(.4,.85,0)};C='#0a0a0d';C2='#15161c'
+    R=random.Random(11)
+    def coat(part,i,n,l,w,flow,keep=lambda v,n:True,seed=1):
+        q=P[i];n0=len(P);fur(part,'fur',C,q,n,l if callable(l)else(lambda p:l),flow,w,seed,keep)
+        for j,k in enumerate(P[n0:]):
+            u=R.choice((.5,.5,.75,.75,0,.25));k['T']=[(t[0]%.25+u,t[1])for t in k['T']]
+            m=.6+R.random()*.6 if j%6 else 1.5;k['C']=[c*m for c in k['C']]
+    sdf('b','fur',C,[((0,1.5,-.05),(.78,.6,.5)),((0,1.0,0),(.58,.5,.42)),((0,1.98,-.12),(.74,.36,.44)),('c',(0,2.0,.0),(0,2.2,.42),.46,.36)]+[((s*.72,1.95,.02),(.32,.32,.32))for s in S1],.045,.1);b=len(P)-1
+    coat('b',b,560,lambda p:.4+.25*max(0,p.y-1.2),.1,lambda p:Vector((p.x*.5,-1,-.35 if p.z<.2 else .12)))
+    coat('b',b,150,.62,.13,lambda p:Vector((p.x*.9,-.35,-1)),lambda v,n:v.y>1.85 and v.z<.25,3)
+    for s in S1: # τούφες που πετάγονται στους ώμους
+        for i in range(26):
+            a=R.random();p=(s*(.25+.85*a),2.3-.36*a*a+R.uniform(-.05,.05),-.12+R.uniform(-.2,.22));card('b',rgb(C2)*R.uniform(.5,1.2),[p,(p[0]+s*.14,p[1]+.12,p[2]-.1),(p[0]+s*.36,p[1]+.16,p[2]-.26),(p[0]+s*.6,p[1]+.1+R.uniform(-.05,.1),p[2]-.42)],.095,Vector((s*.2,1,.35)).normalized(),R.choice((.5,.75)))
+    with At((0,2.32,.55),(.16,0,0),1.08):
+        sdf('h','fur',C,[((0,.06,0),(.3,.34,.31)),((0,-.12,.12),(.22,.26,.24)),((0,.12,.2),(.24,.1,.13)),('c',(0,.1,.31),(0,-.3,.33),.05,.07)]+[('c',(s*.02,.06,.335),(s*.24,.17,.21),.045,.04)for s in S1]+[('-',(s*.13,.03,.33),(.085,.035,.05),(0,0,s*.45))for s in S1],.022,.04);h=len(P)-1
+        coat('h',h,210,.3,.062,lambda p:Vector((p.x*1.5,-1,.0)),lambda v,n:v.z>.0 and v.y<-.075+.35*max(0,abs(v.x)-.12))
+        coat('h',h,170,.3,.075,lambda p:Vector((p.x*.9,.75,-1)),lambda v,n:v.z<.12 and v.y>-.15,2)
+        coat('h',h,120,.17,.05,lambda p:Vector((p.x*1.2,1.5,-.1)),lambda v,n:v.z>.05 and v.y>.17+.25*abs(v.x),4)
+        for i in range(74): # το στέμμα από φλόγες, γέρνει όπως στο εικονίδιο
+            a=-1.5+3.0*i/73+R.uniform(-.08,.08);z=R.uniform(-.2,.2);l=(.34+.34*math.exp(-((a+.12)/.22)**2)+.2*math.exp(-((a-.75)/.16)**2))*R.uniform(.75,1.12);d=Vector((sin(a),cos(a),-.25+z));p=Vector((sin(a)*.27,.1+cos(a)*.27,z));sw=Vector((-.12+.05*sin(i*2.1),.02,0))
+            for m in(Vector((0,.15,1)),Vector((cos(a),-sin(a),.5)).normalized()):card('h',rgb(C2)*R.uniform(.4,1.1),[p-d*.08,p+d*l*.35+sw*.5,p+d*l*.72+sw*.6,p+d*l*1.05-sw*.9],.105,m,R.choice((.5,.75)))
+        for s in S1:
+            def eye(k,cc,g,z,n=9):
+                V=[];F=[]
+                for i in range(n):
+                    t=i/(n-1);x=.05+.235*t;m=.0+.135*t**1.25;up=.034*sin(pi*t)**.8*g*(1.0-.25*t);dn=.046*sin(pi*t)**.75*g
+                    zz=.425-.36*max(0,x-.05)**1.6*2.0+z
+                    V+=[(s*x,.0+m+up,zz-.004),(s*x,.0+m-dn,zz+.004)]
+                for i in range(n-1):F.append((2*i,2*i+1,2*i+3,2*i+2))
+                me=bpy.data.meshes.new('e');me.from_pydata(V+[(a,b,c-.03)for a,b,c in V],[],F+[tuple(2*n+x for x in f)[::-1]for f in F]);put('h',k,cc,me)
+            eye('glow','#e80800',1.45,.0);eye('glow','#ff2a12',.95,.006);eye('glow','#ffd9b8',.36,.011)
+            for i in range(16): # τρίχες πάνω από το μάτι: θυμωμένο φρύδι
+                t=i/15;x=.03+.24*t;card('h',rgb(C)*R.uniform(.5,1.4),[(s*(x-.03),.075+.14*t,.38-.5*max(0,x-.05)**1.6*2),(s*(x+.02),.062+.15*t,.45-.5*max(0,x-.05)**1.6*2),(s*(x+.09),.075+.165*t,.44-.6*max(0,x-.05)**1.6*2)],.02,Vector((s*.3,.4,1)).normalized(),R.choice((.5,.75)))
+    ell('j','fur',C,(0,1.98,.72),(.1,.08,.08),seg=8)
+    for s,q in((-1,'l'),(1,'r')):
+        x=s*.95
+        sdf(q,'fur',C,[((x,1.92,.08),(.31,.32,.32)),('c',(x+s*.05,1.85,.05),(x+s*.2,1.3,.2),.24,.15),('c',(x+s*.2,1.32,.18),(x+s*.2,.98,.5),.15,.125)],.035,.07);i=len(P)-1
+        coat(q,i,210,lambda p:.42 if p.y>1.4 else .27,.095,lambda p:Vector((s*.35,-1,-.25)),lambda v,n:v.y>1.02,5)
+        a=.25;W=(x+s*.2,.93,.62);E=[('c',(x+s*.2,1.05,.45),W,.12,.15),((W[0],W[1],W[2]+.03),(.2,.105,.19)),((W[0],W[1]-.05,W[2]-.02),(.16,.09,.15))]
+        for j,(u,l)in enumerate(((-1.25,.9),(-.42,1.12),(.42,1.08),(1.2,.84))):
+            b=W[0]+u*.125;K=[(b,W[1]+.02,W[2]+.13,.085),(b+u*.06,W[1]+.17*l,W[2]+.33*l,.092),(b+u*.095,W[1]+.12*l,W[2]+.47*l,.07),(b+u*.115,W[1]-.03*l,W[2]+.6*l,.083),(b+u*.115,W[1]-.24*l,W[2]+.66*l,.056),(b+u*.095,W[1]-.44*l,W[2]+.62*l,.028),(b+u*.07,W[1]-.62*l,W[2]+.5*l,.004)]
+            Q=curve(K,16);E+=[('c',m[:3],n[:3],m[3],n[3])for m,n in zip(Q,Q[1:])]
+            E+=[('-c',(m[0]-.09,m[1]+.0,m[2]),(m[0]+.09,m[1]+.0,m[2]),.0,.0)for m in()]
+        K=[(W[0]-s*.13,W[1]-.02,W[2]+.02,.085),(W[0]-s*.27,W[1]+.0,W[2]+.17,.078),(W[0]-s*.32,W[1]-.1,W[2]+.33,.07),(W[0]-s*.29,W[1]-.27,W[2]+.4,.042),(W[0]-s*.24,W[1]-.42,W[2]+.33,.004)];Q=curve(K,14);E+=[('c',m[:3],n[:3],m[3],n[3])for m,n in zip(Q,Q[1:])]
+        sdf(q,'claw','#14141a',E,.0165,.022,.012,.6);q2='fl'if s<0 else'fr';y=s*.4
+        sdf(q2,'fur',C,[((y,.82,0),(.3,.34,.31)),('c',(y,.7,.05),(y*1.1,.2,-.02),.22,.14)],.035,.07);coat(q2,len(P)-1,90,.32,.09,lambda p:Vector((s*.2,-1,-.2)),lambda v,n:v.y>.2,8)
+        E=[('c',(y*1.1,.2,-.03),(y*1.12,.12,.16),.14,.13)]
+        for u in(-1,0,1):K=[(y*1.12+u*.1,.12,.2,.075),(y*1.12+u*.16,.15,.36,.07),(y*1.12+u*.19,.08,.52,.045),(y*1.12+u*.19,.015,.64,.004)];Q=curve(K,8);E+=[('c',m[:3],n[:3],m[3],n[3])for m,n in zip(Q,Q[1:])]
+        sdf(q2,'claw','#14141a',E,.018,.022,.01,.6)
+    return pv
 def horn(p,c,s,B,ri=True,n=16):
     Q=curve([(s*x,y,z,r)for x,y,z,r in B],n*3);chars.tube(p,'horn',c,[(x,y,z,r*(1+(.05*(1-abs((i%3)-1)*2)if ri and i<n*2.4 else 0)))for i,(x,y,z,r)in enumerate(Q)],14)
 def ct2(p,k,c,B,n=14,s=10):
@@ -285,6 +336,16 @@ def finish(name,piv,out,blood=1):
     for q in P:
         if q['p']in('l','r'):lo[q['p']]=min(lo.get(q['p'],9),min(v.y for v in q['V']))
     import bmesh
+    J=[v for q in P if q['p']=='j'and q['k']!='hair'for v in q['V']];mz=None
+    if J and blood:
+        zs=sorted(J,key=lambda v:-v.z)[:max(6,len(J)//4)];mz=sum(zs,Vector())/len(zs)
+        for v in random.Random(7).sample(sorted(zs,key=lambda v:v.y)[:max(9,len(zs)//4)],7):
+            l=random.uniform(.05,.24);chars.tube('j','wet','#3d0205',[(v.x,v.y+.01,v.z-.01,.008),(v.x,v.y-l*.5,v.z,.0045),(v.x,v.y-l*.88,v.z,.005),(v.x,v.y-l,v.z,.0095),(v.x,v.y-l-.012,v.z,.002)],6)
+    EY=[]
+    for q in P:
+        if q['k']=='glow'and len(q['V'])<330 and name!='baba':
+            m=sum(q['V'],Vector())/len(q['V']);
+            if not any((m-Vector(e[1:4])).length<.05 for e in EY):EY.append([q['p'],*[round(x,3)for x in m],*[round(float(x)**(1/2.2),3)for x in q['c']],round(max((v-m).length for v in q['V']),3)])
     for q in P:
         K=(q['p'],q['k']);g=G.setdefault(K,dict(v=[],n=[],c=[],i=[],**({'t':[]}if q['k']=='hair'else{})));b0=len(g['v'])//3;pv=Vector(piv[q['p']])
         if q['k']=='hair':
@@ -316,13 +377,15 @@ def finish(name,piv,out,blood=1):
                 if blood and q['k']not in('hair',):
                     w=0
                     if q['p']in lo:w=max(0,1-(v.co.y-lo[q['p']])/.42)
-                    if q['p']=='j'or(q['p']=='h'and q['k']=='tooth'):w=max(w,.55)
+                    if q['p']=='j'or q['k']=='tooth':w=max(w,.68)
+                    if q['p']=='h'and mz is not None:w=max(w,.72-1.5*(v.co-mz).length)
+                    if q['p']=='b'and mz is not None and v.normal.z>0:w=max(w,.42-.45*abs(v.co.x-mz.x)-.22*abs(mz.y-.45-v.co.y))
                     w=max(0,min(1,(w*1.15+noise.noise(v.co*7+Vector((3,1,8)))*.9+noise.noise(v.co*19)*.4-.62)*3))*blood
                     c=c*(1-w)+np.array([.085,.004,.004])*w
             g['v']+=[round(x,4)for x in v.co-pv];g['n']+=[round(x,3)for x in v.normal];g['c']+=[round(float(x),4)for x in c]
         for f in bm.faces:g['i']+=[b0+v.index for v in f.verts]
         bm.free()
-    out[name]=dict(piv=piv,parts=[dict(p=p,k=k,**g)for(p,k),g in G.items()]);print(name,sum(len(g['i'])//3 for g in G.values()),'tris',flush=True);P.clear()
+    out[name]=dict(eyes=EY,piv=piv,parts=[dict(p=p,k=k,**g)for(p,k),g in G.items()]);print(name,sum(len(g['i'])//3 for g in G.values()),'tris',flush=True);P.clear()
 DK=dict(cerb=1.15,kali=1.0,kram=1.0,joro=.9,yeti=.75,skyl=.8,talos=.95,hydra=.85,fenr=.85,baba=.85,golem=.7)
 SKIN={'golem':'stone','baba':'wood'}
 if __name__=='__main__':
@@ -331,17 +394,15 @@ if __name__=='__main__':
         bpy.ops.wm.read_factory_settings(use_empty=True);random.seed(3);P.clear();BASE[0]=0;O={}
         try:
             if n=='drak':
-                cap={}
-                chars.fur=lambda part,k,c,src,m,L,flow,w=.05,seed=1,keep=lambda v,nn:True:fur(part,k,c,src,int(m*1.5),L,flow,w*1.1,seed,keep)
-                chars.spike=spike;chars.blob=blob;chars.finish=lambda nm,p,o:cap.update(p=p);chars.shade();pv=cap['p']
-                finish(n,pv,O,.5);json.dump(O[n],open(f'mreal/{n}.json','w'),separators=(',',':'));continue
+                pv=icon()
+                finish(n,pv,O,0);json.dump(O[n],open(f'mreal/{n}.json','w'),separators=(',',':'));continue
             pv=getattr(mon,n)()
             for q in P:
                 if q['k']=='glow':continue
-                k=DK.get(n,.8)*.6;f=lambda c:(c*.78+c.mean()*.22)*k
+                k=DK.get(n,.8)*.36*(1.45 if n in('mino','cerb','fenr','kali','kram','joro')else 1);f=lambda c:(c*.66+c.mean()*.34)*k
                 sc=q['k']=='matte'and any(np.allclose(q['c'],rgb(h))for h in mon.SCALE.get(n,[]))
                 q['c']=f(q['c'])
-                if'C'in q:q['C']=[f(c)for c in q['C']]
+                if'C'in q:q['C']=[f(c)*2.3+.004 for c in q['C']]
                 if sc:q['k']='scale'
                 elif q['k']=='matte':q['k']=SKIN.get(n,'skin')if len(q['V'])>100 or n in SKIN else'matte'
             finish(n,pv,O,0 if n in('baba',)else 1);json.dump(O[n],open(f'mreal/{n}.json','w'),separators=(',',':'))
