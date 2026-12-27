@@ -9,7 +9,7 @@ def cut(a,b,new=''):
     i=s.index(a);j=s.index(b,i);s=s[:i]+new+s[j:]
 # ---------- κανόνες: τέρατα
 r("const GEAR={",open('lands.js').read()+"const GEAR={")
-r("hp:206,sp:5.4","hp:228,sp:5.4");r("hp:272,sp:4.25","hp:284,sp:4.25")
+r("hp:206,sp:5.4","hp:240,sp:5.4");r("d:15,L:3.7,W:.75","d:16.5,L:3.7,W:.8");r("hp:272,sp:4.25","hp:284,sp:4.25")
 r("chew:['Αχόρταγο','{fire}: σε γιατρεύει διπλά και ξαναπεινάς πιο γρήγορα',['cycl']]","chew:['Αχόρταγο','{fire}: σε γιατρεύει διπλά και ξαναπεινάς πιο γρήγορα',kindM('fire','eat').filter(k=>MON[k].at.fire.heal!==0)]")
 r("['drak','mino','medu']],","kindM('fire','swing','roar','gaze','pull','volley','pool')],")
 r("fireG:['Μύλος','{fire}: τον στριφογυρίζεις διπλάσιο χρόνο',['drak']]","fireG:['Μύλος','{fire}: τον στριφογυρίζεις διπλάσιο χρόνο',kindM('fire','swing')]")

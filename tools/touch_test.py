@@ -18,5 +18,6 @@ with sync_playwright() as p:
                 out.append((r[0]==a) and (bool(r[1])==bool(held)));
                 rel=g.evaluate("__inp.b");out.append(rel is None)
                 if held:T('touchEnd',[(1,110,600)])
+        g.evaluate("G.rage=100;G.m.act=null");q=g.locator('#b_rage').bounding_box();T('touchStart',[(3,q['x']+20,q['y']+30)]);out.append(g.evaluate('G.m.rg>7'));T('touchEnd',[(3,q['x']+20,q['y']+30)])
         print(m,all(out),out if not all(out) else '');c.close()
     b.close()

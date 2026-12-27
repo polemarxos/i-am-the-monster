@@ -159,6 +159,87 @@ def kam():
     bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1,radius=.05,location=(.04,1.85,-.36));fromO(bpy.context.object,'b','glow','#ffb030',False)
     for s in S1:tube('b','matte',LE,[(s*.15,1.3,-.22,.028),(s*.19,1.33,.04,.03),(s*.17,1.12,.175,.028),(s*.19,.9,.05,.028),(s*.13,.92,-.2,.028)],6)
     x,z=.4,.12;tube('w','matte','#5b3a20',[(x,.55,z,.022),(x,1.05,z,.026)],7);blob('w','matte','#3a2418',[((x,1.13,z),(.055,.09,.055))],.02,.4,2);rspike('w','glow','#ff8a20',(x,1.15,z),(0,1,0),.24,.06);rspike('w','glow','#ffe08a',(x,1.15,z+.03),(0,1,0),.15,.035)
+
+BR='#b07a34';BRL='#e8bc62'
+def skirt(c,trim,w=.3):lathe('b','matte',c,[(.52,w),(.66,w*.9),(.8,.225),(.9,.2)],n=32,flat=.85,fold=.13);lathe('b','matte',trim,[(.52,w+.006),(.56,w-.004)],n=32,flat=.85,fold=.13)
+def greek(c,trim,cu=BR,sk=C0,bare=0):
+    for s,q in((1,'r'),(-1,'l')):
+        x=s*.15;tube(q,'skinf',sk,[(x,.62,0,.1),(x*1.04,.36,.02,.075),(x*1.05,.1,.0,.055)],12);ell(q,'matte','#4a2f1d',(x*1.05,.045,.05),(.075,.05,.13));lathe(q,'metal',cu,[(.12,.07),(.22,.088),(.34,.092),(.42,.08)],at=(x*1.05,0,.012),n=16)
+    skirt(c,trim);
+    if bare:sdf('b','skinf',sk,[((0,1.1,.02),(.27,.2,.17)),((0,.92,0),(.2,.17,.15)),((.12,1.15,.12),(.13,.1,.08)),((-.12,1.15,.12),(.13,.1,.08)),((0,.95,.13),(.09,.13,.03))],.03,.03)
+    else:sdf('b','metal',cu,[((0,1.1,.02),(.26,.2,.17)),((0,.93,0),(.2,.17,.15)),((.11,1.15,.12),(.125,.1,.07)),((-.11,1.15,.12),(.125,.1,.07)),((0,.96,.13),(.08,.1,.03))],.03,.03)
+    lathe('b','matte','#4a2f1d',[(.82,.215),(.89,.215)],n=22,flat=.88);ell('b','metal',BRL,(0,.855,.2),(.05,.05,.02),seg=10)
+    for s,q in((1,'a'),(-1,'o')):
+        x=s*.33;b=1.25 if bare else 1;tube(q,'skinf',sk,[(x,1.22,0,.1*b),(x+s*.05,1.05,.0,.088*b),(x+s*.065,.95,.02,.07*b),(x+s*.07,.8,.09,.055*b)],12);hand(q,s,sk);lathe(q,'metal',cu,[(0,.075*b),(.12,.085*b)],at=(x+s*.068,.83,.07),n=14,rot=(-.35,0,0),cap=False)
+        if not bare:ell(q,'metal',cu,(s*.35,1.27,0),(.14,.09,.14),(0,0,-s*.45))
+def capeof(c,w=.24):
+    V=[];F=[];n,m=9,8
+    for i in range(m+1):
+        t=i/m
+        for j in range(n+1):u=j/n*2-1;V.append((u*(w+.2*t),1.34-1.2*t,-.17-.16*t-.05*cos(u*9)*t))
+    for i in range(m):
+        for j in range(n):a=i*(n+1)+j;F+=[(a,a+1,a+n+2,a+n+1)]
+    k=len(V);V+=[(x,y,z-.02)for x,y,z in V];F+=[tuple(k+x for x in f)[::-1]for f in F];me=bpy.data.meshes.new('cape');me.from_pydata(V,[],F);put('b','matte',c,me)
+def sword(l=.9,cu=BRL):
+    x,y,z=.4,.72,.12;box('w','metal','#dfe6ee',(x,y+.12+l/2,z),(.09,l,.022),bv=.01);rspike('w','metal','#dfe6ee',(x,y+.12+l-.01,z),(0,1,0),.16,.045);box('w','metal',cu,(x,y+.12,z),(.24,.05,.06));tube('w','matte','#4a2f1d',[(x,y-.12,z,.028),(x,y+.11,z,.028)]);ell('w','metal',cu,(x,y-.15,z),(.045,.045,.045),seg=8)
+def helmet(c,crest,crest2=None):
+    lathe('hd','metal',c,[(1.46,.2),(1.56,.21),(1.66,.195),(1.74,.13),(1.77,.02)],n=26);
+    for s in S1:sdf('hd','metal',c,[('c',(s*.15,1.52,.1),(s*.12,1.36,.14),.055,.04)],.02,.02)
+    box('hd','metal',c,(0,1.5,.205),(.035,.13,.03),bv=.008)
+    for i in range(26):
+        t=i/25;a=-.35+t*2.9;rspike('hd','fur',crest if i%2 or not crest2 else crest2,(0,1.6+.17*cos(a-.2)*1.05,-.18*sin(a-.25)),(.0,cos(a-.2),-sin(a-.2)),.24,.05,(0,0,-.04),5)
+def the():
+    greek('#e4dcc8','#2c5a9a');capeof('#244f92');hum(C0,1.5,brow='#5a3a1e');helmet('#b8863c','#2c5a9a','#e4dcc8');sword(.95)
+    lathe('o','metal','#b8863c',[(0,.42),(.05,.41),(.1,.25),(.12,.02)],at=(-.44,.9,.2),n=30,rot=(pi/2,0,-.25));lathe('o','metal','#e4c070',[(-.02,.44),(.05,.44)],at=(-.44,.9,.2),n=30,rot=(pi/2,0,-.25),cap=False)
+    # ο μίτος στη ζώνη
+    ell('b','cloth'if 0 else'matte','#c8202a',(.24,.78,.12),(.09,.09,.09),seg=12)
+    for i in range(3):tube('b','matte','#e03038',[(.24+.092*cos(t/12*6.283)*cos(i),.78+.092*sin(t/12*6.283),.12+.092*cos(t/12*6.283)*sin(i),.008)for t in range(13)],4)
+    tube('b','matte','#c8202a',[(.28,.72,.18,.008),(.33,.55,.2,.008),(.29,.35,.18,.008),(.35,.16,.2,.007)],4)
+def per():
+    greek('#cfe0ea','#d0a040',cu='#c8ccd4');hum('#d2a07a',1.5,brow='#6a4420');blob('hd','fur','#7a5228',[((0,1.6,-.03),(.18,.13,.17)),((0,1.5,-.12),(.15,.14,.08))],.026,.5,3)
+    lathe('hd','metal','#d0a040',[(1.6,.205),(1.635,.205)],n=28)
+    for s,q in((1,'r'),(-1,'l')):
+        for i in range(4):rspike(q,'tooth','#f4efe2',(s*.23,.16+.045*i,-.03),(s*.75,.55+.18*i,-.9),.26+.05*i,.04,(0,.05,0),5)
+    for s in S1:
+        for i in range(3):rspike('hd','tooth','#f4efe2',(s*.19,1.62+.03*i,.02),(s*.6,.8,-.6),.17+.04*i,.03,(0,.02,0),5)
+    x,y,z=.4,.72,.12;tube('w','metal','#dfe6ee',[(x,y+.1,z,.035),(x,y+.5,z,.04),(x+.05,y+.75,z,.045),(x+.2,y+.92,z,.035),(x+.36,y+.86,z,.004)],8);tube('w','matte','#4a2f1d',[(x,y-.12,z,.028),(x,y+.11,z,.028)])
+    # ασπίδα καθρέφτης
+    lathe('o','metal','#f2f6fc',[(0,.5),(.04,.49),(.09,.3),(.1,.02)],at=(-.44,.9,.22),n=34,rot=(pi/2,0,-.2));lathe('o','metal','#d0a040',[(-.03,.53),(.05,.53)],at=(-.44,.9,.22),n=34,rot=(pi/2,0,-.2),cap=False)
+    blob('b','matte','#8a7450',[((-.02,.98,-.3),(.17,.2,.13))],.03,.4,4)
+def her():
+    greek('#8a5a2a','#4a2f1d',sk='#b87a50',bare=1);hum('#b87a50',1.5,beard='#2a1810',brow='#1c100a',sc=.92,old=0)
+    # λεοντή: το κεφάλι του λιονταριού για κουκούλα
+    sdf('hd','fur','#a8762e',[((0,1.66,-.03),(.21,.15,.22)),((0,1.7,.14),(.12,.08,.12)),((0,1.5,-.15),(.2,.2,.1)),((.17,1.82,-.02),(.05,.06,.03)),((-.17,1.82,-.02),(.05,.06,.03))],.025,.04);ell('hd','wet','#1a0f0a',(0,1.73,.26),(.035,.025,.02),seg=8)
+    for s in S1:
+        rspike('hd','tooth','#f0e8d0',(s*.07,1.65,.21),(0,-1,.1),.11,.022);ell('hd','wet','#120a06',(s*.075,1.77,.15),(.02,.015,.02),seg=6)
+    random.seed(5)
+    for i in range(90):a=random.uniform(.5,pi*2-.5);u=random.random();rspike('hd','fur',random.choice(('#5a3414','#6e4218','#3e220e')),(.2*sin(a),1.72-.34*u,-.02+.17*cos(a)),(sin(a),-.2-.4*u,cos(a)*.8-.2),random.uniform(.16,.28),.045,(0,-.06,0),5)
+    capeof('#a8762e',.26)
+    for s in S1:tube('b','fur','#a8762e',[(s*.22,1.3,.06,.05),(s*.1,1.18,.18,.045),(0,1.1,.21,.04)],7)
+    x,z=.4,.12;tube('w','wood','#5a3a1e',[(x,.5,z,.04),(x,.9,z,.05),(x+.02,1.3,z,.085),(x+.03,1.62,z,.13),(x+.03,1.82,z,.1),(x+.03,1.88,z,.02)],10)
+    for i in range(9):a=i*2.4;y=1.3+.06*i;rspike('w','horn','#c8b48a',(x+.03+.1*cos(a),y,z+.1*sin(a)),(cos(a),.2,sin(a)),.1,.028)
+def ody():
+    greek('#7a2a22','#d0a040',cu='#7a5a34');capeof('#5a2a1a');hum('#b98560',1.5,beard='#4a3626',brow='#3a281a')
+    lathe('hd','matte','#d8c8a4',[(1.6,.2),(1.68,.19),(1.8,.12),(1.88,.02)],n=26,fold=.03);lathe('hd','matte','#7a2a22',[(1.59,.208),(1.63,.205)],n=26)
+    B=[(-.42,.82+.78*t,.16+.26*(1-t*t)-.12,.03-.014*abs(t))for t in[k/8-1 for k in range(17)]];tube('o','horn','#8a6a3a',B,8);tube('o','matte','#e8e2d0',[B[0][:3]+(.005,),B[-1][:3]+(.005,)],4)
+    tube('b','matte','#5a3a22',[(-.12,.8,-.36,.075),(-.2,1.4,-.33,.085)],10)
+    for i in range(6):x=-.2+.03*(i-2.5);tube('b','matte','#b89a66',[(x,1.38,-.33,.008),(x,1.56,-.33,.008)],5);box('b','matte','#c8402a',(x,1.59,-.33),(.03,.09,.006),bv=.001)
+    # ξύλινο αλογάκι στη ζώνη
+    box('b','wood','#a87a48',(.25,.76,.15),(.06,.07,.15));box('b','wood','#a87a48',(.25,.84,.22),(.045,.12,.05),(-.5,0,0))
+def props():
+    lathe('ppot','matte','#8a4a26',[(0,.17),(.12,.28),(.34,.36),(.54,.3),(.68,.17),(.76,.16),(.82,.22),(.84,.19),(.78,.12)],n=30);lathe('ppot','matte','#1c120e',[(.3,.361),(.37,.362),(.44,.348)],n=30,cap=False)
+    for i in range(14):a=i/14*6.283;rspike('ppot','matte','#1c120e',(.325*cos(a),.5,.325*sin(a)),(-sin(a),.2,cos(a)),.1,.02)
+    for i in range(3):a=i*2.1;rspike('ppot','horn','#d9cba6',(.05*cos(a),.7,.05*sin(a)),(.35*cos(a),1,.35*sin(a)),.4,.035);ell('ppot','horn','#d9cba6',(.05*cos(a)+.12*cos(a),1.04,.17*sin(a)),(.05,.045,.05),seg=8)
+    for i in range(4):box('pmeat','wood','#6b4526',((i-1.5)*.2,.08,0),(.185,.05,.7));
+    for s in S1:box('pmeat','wood','#5a3a20',(0,.03,s*.25),(.82,.06,.08))
+    sdf('pmeat','wet','#8a2a22',[((0,.28,0),(.27,.17,.2)),((.18,.27,.05),(.13,.12,.14))],.03,.04);lathe('pmeat','horn','#e8dcc0',[(-.02,.055),(.24,.045),(.27,.075),(.33,.06)],at=(-.24,.3,0),n=12,rot=(0,0,1.45));ell('pmeat','matte','#c87a4a',(.02,.4,.02),(.2,.06,.14),seg=12)
+    n=26;lathe('ptnt','wood','#7a3a1c',[(0,.3),(.12,.37),(.42,.41),(.72,.37),(.84,.3),(.845,.02)],n=n)
+    for y,w in((.1,.365),(.3,.408),(.54,.408),(.74,.365)):lathe('ptnt','metal','#5a5f68',[(y-.025,w),(y+.025,w)],n=n,cap=False)
+    for k in range(4):a=k*pi/2+.4;box('ptnt','matte','#d02028',(.415*cos(a),.42,.415*sin(a)),(.3,.2,.02),(0,-a+pi/2,0));rspike('ptnt','matte','#ffd040',(.43*cos(a),.37,.43*sin(a)),(0,1,0),.12,.04)
+    tube('ptnt','matte','#d8c9a0',[(.05,.84,0,.018),(.09,.95,.03,.018),(.03,1.04,.0,.016),(.1,1.12,-.02,.014)],6);bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1,radius=.05,location=(.1,1.14,-.02));fromO(bpy.context.object,'ptnt','glow','#ffb030',False)
+    # επίδεσμος για όποιον γυρίζει
+    lathe('gscar','matte','#d8cfb8',[(1.585,.212),(1.665,.205)],n=26,flat=1.03,at=(0,0,-.015),cap=False);lathe('gscar','matte','#cfc4a8',[(1.5,.2),(1.56,.215)],n=26,flat=1.05,at=(0,0,-.015),rot=(0,0,.35),cap=False);ell('gscar','matte','#8a0c10',(.09,1.62,.19),(.055,.04,.02),seg=10);ell('gscar','matte','#0a0807',(-.06,1.525,.185),(.05,.042,.02),seg=10)
+    return{k:(0,0,0)for k in('ppot','pmeat','ptnt','gscar')}
 D={}
 SKN={rgb(h).tobytes()for h in(C0,)}
 def fin(n,pv):
@@ -168,7 +249,7 @@ def fin(n,pv):
         if'C'in q:q['C']=[c*.75 for c in q['C']]
         if q['k']=='matte'and len(q['V'])>40:q['k']='cloth'
     real.finish(n,pv,D,0)
-ALL=('war','arc','mag','heal','scr','doc','boss','kni','gear','thf','bar','hun','kam');ONLY=sys.argv[1:]
+ALL=('war','arc','mag','heal','scr','doc','boss','kni','gear','thf','bar','hun','kam','the','per','her','ody','props');ONLY=sys.argv[1:]
 if ONLY:D.update(json.load(open('heroes.json')))
 for n in ONLY or ALL:
     bpy.ops.wm.read_factory_settings(use_empty=True);random.seed(3);P.clear();mon.BASE[0]=0

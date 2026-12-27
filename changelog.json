@@ -1,5 +1,22 @@
 [
   {
+    "version": "0.5.0-beta",
+    "date": "2026-12-27",
+    "changes": [
+      "Rage: hits fill the meter. Press the new button (or R) to grow bigger, faster and stronger for 8 seconds.",
+      "Heroes of myth as final bosses: Theseus, Perseus, Heracles and Odysseus, each with his own trick.",
+      "Break things: pots give bones, meat heals you, barrels blow up.",
+      "A hero who escapes with a scar comes back for revenge, by name.",
+      "Missions and 21 achievements that give bones."
+    ],
+    "changes_el": [
+      "Οργή: γεμίζει με τα χτυπήματα. Πάτα το νέο κουμπί και γίνεσαι πιο μεγάλος, πιο γρήγορος και πιο δυνατός για 8 δευτερόλεπτα.",
+      "Ήρωες των μύθων για τελικοί αρχηγοί: Θησέας, Περσέας, Ηρακλής και Οδυσσέας.",
+      "Σπάσε κιούπια για κόκαλα, κρέας για ζωή και βαρέλια που σκάνε. Αποστολές και 21 επιτεύγματα.",
+      "Όποιος ήρωας γλιτώσει με ουλή γυρίζει να σε εκδικηθεί, με το όνομά του."
+    ]
+  },
+  {
     "version": "0.4.0-beta",
     "date": "2026-12-27",
     "changes": [
