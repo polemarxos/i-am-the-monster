@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.9.1-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "English voices: 422 of the 965 lines so far. The rest still appear as text."
+  ],
+  "changes_el": [
+   "Αγγλικές φωνές: 422 από τις 965 ατάκες ως τώρα. Οι υπόλοιπες βγαίνουν ακόμα γραπτές."
+  ]
+ },
+ {
   "version": "0.9.0-beta",
   "date": "2026-12-28",
   "changes": [

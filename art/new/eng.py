@@ -29,6 +29,7 @@ def eng(s,miss=None):
     s=s.replace('<html lang="el">','<html lang="en">').replace('<button id="lang">English<','<button id="lang">Ελληνικά<').replace(".replace(/^Ο /,'').replace(/^Η /,'')",".replace(/^The /,'the ')").replace(".replace('Ο ','ο ')","")
     s=s.replace(".replace('.',',')",'')
     s=re.sub(r'VOK=\[[^\]]*\]','VOK='+json.dumps(sorted(re.search(r'v_(\w+)\.js',f).group(1) for f in glob.glob('/home/claude/teras2/art/en/v_*.js'))),s)
+    s=s.replace("'art/v_'","'art/en/v_'")
     return s.replace('«','“').replace('»','”')
 if __name__=='__main__':
     M=[];s=eng(open('/home/claude/teras2/index.html').read(),M);open('/home/claude/teras2/en.html','w').write(s);print('λείπουν',len(M));[print(x[:700],'\n--') for x in M]
