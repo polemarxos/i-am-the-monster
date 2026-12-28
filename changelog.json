@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.11.1-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Fixed: progress on the world map was lost when you closed the game. Areas you had already conquered come back.",
+   "Fixed: some houses were invisible in world map villages."
+  ],
+  "changes_el": [
+   "Διορθώθηκε: η πρόοδος στον χάρτη του κόσμου χανόταν όταν έκλεινες το παιχνίδι. Όσες περιοχές είχες κατακτήσει επιστρέφουν.",
+   "Διορθώθηκε: κάποια σπίτια ήταν αόρατα στα χωριά του χάρτη."
+  ]
+ },
+ {
   "version": "0.11.0-beta",
   "date": "2026-12-28",
   "changes": [

@@ -76,3 +76,10 @@ r("sfx('drop',.5,.5)","sfx('squish',.8,.45)")
 r("function loop(t){if(!paused","function loop(t){requestAnimationFrame(loop);if(!paused")
 r("if(paused)draw(0,T);else tick(dt)};requestAnimationFrame(loop)}","if(paused)draw(0,T);else tick(dt)}}")
 r("if(!v){const D=ART.M.props,n='p'+b.k;","if(!v){if(HB(b)&&!ART.M[BSET(b)])continue;const D=ART.M.props,n='p'+b.k;")
+# οι αριθμοί συνεχίζουν από παιχνίδι σε παιχνίδι: αλλιώς ένα σπίτι έπαιρνε το μοντέλο που είχε μείνει από την προηγούμενη μάχη
+r("\nG={t:0,wave:0,on:false,","\nG={t:0,wave:0,on:false,nid:0,") if "\nG={t:0,wave:0,on:false," in s else r("G={t:0,wave:0,on:false,","G={t:0,wave:0,on:false,nid:0,")
+r("id:1,","id:G&&G.id||1,")
+# φορτώνει ό,τι σώθηκε: τα κλειδιά του χάρτη έλειπαν από τη λίστα και η πρόοδος χανόταν στο κλείσιμο
+import re as _re
+_a=s.index("for(const k of['xp','tr','sm'");_b=s.index("sv.own.drak=1;if(!sv.own[sv.mon]",_a);s=s[:_a]+"for(const k in o)if(!(k in sv)&&o[k]!=null)sv[k]=o[k];if(!sv.fx1){sv.fx1=1;const c=(sv.st||{}).wm||0;if(c>(sv.wm||0)){sv.wm=Math.min(28,c);sv.wr={}}}"+s[_b:]
+r("msg(tName(G.vil.lv)+'!',1900)","msg((G.vil.nm||tName(G.vil.lv))+'!',1900)")
