@@ -1,0 +1,295 @@
+503	{a}: {n}% more damage
+504	{a}: recharges {n}% faster
+505	{a}: reaches {n}% further
+506	{a}: stuns {t} sec longer
+507	{a}: leaves a wound that bleeds for {n} sec
+508	{a}: you take back {n}% of the damage as health
+509	{a}: ignores {n}% of their gear
+510	{a}: {n}% more damage to stunned heroes
+511	{a}: throws them {n}% further
+512	{a}: {n}% chance to hit twice
+513	{a}: the next hit does {n}% more damage
+514	{a}: scares whoever it hits for {t} sec
+515	{a}: {n}% more damage when it's their weakness
+516	{a}: when it kills, it recharges by {n}%
+517	{n} extra hit|{n} extra hits
+518	throws {n} more
+519	catches one more hero|catches {n} more heroes
+520	bounces off the wall one more time
+521	{n} more health
+522	You run {n}% faster
+523	You take {n}% less damage
+524	Anyone who hits you up close takes {n} damage
+525	You heal {t} per second
+526	Every hero that falls gives {n} extra health
+527	You can execute anyone with up to {x}% health
+528	Fear lasts {n}% longer
+529	Rage fills {n}% faster
+530	Rage lasts {n} sec longer
+531	In rage you hit {n}% harder
+532	Below half health you hit {n}% harder
+533	{n}% more bones
+534	Meat heals {n} more
+535	Every pot gives {n} extra bone|Every pot gives {n} extra bones
+536	Barrels do {n}% more damage and don't hurt you
+537	Escapees run {n}% slower
+538	{n}% more damage to escapees
+539	When someone runs for it, you move {n}% faster
+540	You heal {n} after every party
+541	Arrows do {n}% less damage
+542	Nets and stuns last half as long
+543	{n}% more damage to bosses
+544	{n}% chance to dodge a hit
+545	Once per game, instead of dying, you get up with {n}% health
+546	Anyone near you moves {n}% slower
+547	You burn anyone next to you, {n} per second
+548	The first hit on each hero does {n}% more damage
+549	For every hero that falls you hit {n}% harder for 5 sec, up to 5 times
+550	{n}% chance that an escapee remembers nothing
+551	Scribes stay {n} sec longer
+552	{n}% more damage when three or more are near you
+553	Every hit slows them by {n}% for 2 sec
+554	When a hero falls, you turn invisible for {t} sec
+555	The first escapee of each party gets lost and comes back|The first two escapees of each party get lost and come back
+556	{n}% chance to petrify anyone who hits you up close
+557	The first hit of each party misses you
+558	You take {n}% of all their healing
+559	Their healing works {n}% less
+560	{n}% more damage to anyone bleeding
+561	You take {n}% of all bleeding as health
+562	Anyone bleeding moves {n}% slower
+563	Every {n} sec one hit doesn't touch you at all
+564	Every {n} sec a storm slows them down for 3 sec
+565	Anyone who comes through the door is scared for {t} sec
+566	Below a third of your health you let off steam that burns, {n} per second
+567	Every party finds a web at the door|Every party finds two webs at the door
+568	Every hero you eat or execute gives you {n} permanent health, until the end of the game
+569	For every quarter of health you lose you hit {n}% harder
+570	One in every {n} hits does triple damage
+571	Anyone who drops below {n}% health dies at once
+572	{n}% chance that a fallen hero leaves meat
+573	{n}% chance that a fallen hero leaves 5 bones
+574	Everything you break fills rage by {q}%
+575	Escapees fight with the door for {t} sec longer
+576	While you spin, you suck in the heroes around you
+577	Barry
+578	Steve
+579	Nate
+580	Tom
+581	Larry
+582	Archie
+583	Stan
+584	Percy
+585	Eugene
+586	Socrates
+587	Tess
+588	Florence
+589	Joyce
+590	Lucky
+591	Spike
+592	Orson
+593	Melvin
+594	John
+595	Mitch
+596	Frank
+597	Peter
+598	Upper Chickenham
+599	Lower Chickenham
+600	Little Ridge
+601	Three Wells
+602	Saint Peter the Hasty
+603	Great Muddle
+604	Little Muddle
+605	Forgotten
+606	Lamebury
+607	Last Village
+610	Drag anywhere to move. Hold a button to keep attacking.
+611	Move: WASD or arrows. Attacks: J, K, L, I. Pause: Esc.
+612	Sound: 
+613	off
+614	on
+615	Sir Colander!
+616	The Doctor!
+617	 and 
+618	Party 
+619	 of 8
+620	Back again: 
+621	
+622	
+623	
+624	
+625	 won't be coming back
+626	RAGE!
+627	The bell brought more guards!
+628	Guards are coming!
+629	The bell is silent
+630	The town hall is down!
+631	Nothing is left
+632	Here again?
+633	But… didn't I just leave this way?
+634	I'm going in circles!
+635	Remembers nothing
+636	Net!
+637	Second life!
+638	Down goes 
+639	One got away! He'll tell them everything
+640	Ouch!
+641	They beat you
+642	Nobody made it home!
+643	Perform {n} executions
+644	Eat {n} heroes
+645	Eat {n} archers
+646	Eat {n} mages
+647	Catch {n} scribes
+648	Catch {n} thieves
+649	Silence {n} bards
+650	Blow up {n} heroes with barrels
+651	Break {n} things
+652	Enter rage {n} times
+653	Finish {n} parties with no escapees
+654	Beat {n} bosses
+655	Knock {n} heroes into a pit
+656	Finish {n} parties
+657	Tear down {n} houses in the village
+658	The village surrenders
+659	Win once
+660	Tyrant
+661	Win 10 times
+662	Well fed
+663	Eat 100 heroes
+664	Bottomless stomach
+665	Eat 1000 heroes
+666	Butcher
+667	Perform 50 executions
+668	Virtuoso
+669	Perform 300 executions
+670	Day trip
+671	Destroy a village
+672	Map without villages
+673	Destroy 10 villages
+674	Demolition
+675	Tear down 50 houses
+676	Fireworks
+677	Blow up 25 heroes
+678	Spring cleaning
+679	Break 100 things
+680	Remembering makes me angry
+681	Enter rage 25 times
+682	For good this time
+683	Eat someone who came back for revenge
+684	Accounts settled
+685	Eat 10 who came back
+686	Poor choice
+687	Beat a final boss
+688	The Labyrinth won
+689	Eat Theseus
+690	The mirror cracked
+691	Eat Perseus
+692	The labour that failed
+693	Eat Heracles
+694	Who ate him? Nobody
+695	Eat Odysseus
+696	No one ever knew
+697	Win with no escapees
+698	Certified terror
+699	Win at rank 5 or higher
+700	Monster party
+701	Wake 6 monsters
+702	All sorts
+703	Wake 12 monsters
+704	The whole book
+705	Wake all 24 monsters
+706	 bones
+707	villager
+708	villagers
+709	granny
+710	grannies
+711	Theseus
+712	Perseus
+713	Heracles
+714	Odysseus
+715	warrior
+716	warriors
+717	archer
+718	archers
+719	mage
+720	mages
+721	healer
+722	healers
+723	thief
+724	thieves
+725	bard
+726	bards
+727	hunter
+728	hunters
+729	bomber
+730	bombers
+731	scribe
+732	scribes
+733	Chosen One
+734	Chosen Ones
+735	1 bone
+737	<p>A <b>thief</b> comes with them. He dodges the first hit and steals bones from you. Catch him and you get them back.</p>
+738	<p>A <b>hunter with a net</b> is coming, and a <b>bard</b> who makes them all faster. Start with the bard.</p>
+739	<p><b>Sir Colander is coming.</b> He charges on horseback. Step aside, and hit him when he's out of breath.</p>
+740	<p>You move to a new place. A <b>bomber</b> with a barrel is coming too: throw him at his friends.</p>
+741	<p><b>The Doctor is coming.</b> She gets the fallen back up. Start with her.</p>
+742	<p>You're going home, with everyone right behind you. Push them into the pits, but don't step in yourself.</p>
+743	Learns during the fight and changes gear.
+744	Ties you up with his thread. Then charges with his sword.
+745	When he raises his shield, whatever you do comes back at you. Wait until he lowers it.
+746	Pounds the floor with his club. Get out of the circle.
+747	Shoots three arrows at once and swaps places with his friends.
+748	One came back, but remembers nothing
+749	Nobody came back
+751	Nobody knows what happened. The old stories are starting to fade.
+752	The next party comes knowing nothing.
+756	Nobody wrote this monster down. Whoever saw it never came back to tell. Except for the escapees, and no one believes them.
+757	Minos, king of Crete, did not sacrifice to Poseidon the bull he owed him. The Minotaur was born of that punishment, and Daedalus built the Labyrinth to hide it. Athens sent seven young men and seven young women there, until Theseus went in with Ariadne's thread.
+758	One of the three Gorgons, and the only mortal one. Anyone who looked at her turned to stone. Perseus approached her looking only at her reflection in his shield. Pegasus sprang from her neck.
+759	Polyphemus, son of Poseidon, shut Odysseus in his cave and ate his companions two by two. Odysseus got him drunk, told him his name was “Nobody” and blinded him. When he shouted “Nobody is killing me”, nobody came to help.
+760	All year long they saw at the tree that holds up the earth. At Christmas they come up and pester people until Epiphany, getting in through the chimney. When they go back down, the tree is whole again. A sieve at the door stops them: they sit and count the holes.
+761	The Harpies, meaning “the snatchers”, were women with wings. They snatched the food of the blind seer Phineus before he could eat, until the Argonauts Zetes and Calais, sons of the North Wind, chased them off.
+762	First heard of in Puerto Rico in 1995, when farmers found dead goats. The name means “goat sucker”. Many of the creatures found later were coyotes with mange.
+763	The hound of Hades let everyone in and no one out. Orpheus put it to sleep with his lyre. Heracles brought it up to the world above with his bare hands, in his last labour, and then took it back.
+764	No weapon could pierce its hide. In his first labour, Heracles blocked one entrance of its cave and strangled it with his hands. He skinned it with its own claws and wore its pelt.
+765	In the Himalayas they talk of a great ape that lives in the snow. The name “abominable snowman” reached the newspapers in 1921, from a wrong translation. Many samples that were tested came from bears.
+766	Rabbi Loew of Prague, the legend says, shaped a guardian from river clay to protect the ghetto. A sacred word brought it to life. When it got out of control, the rabbi erased the word and the Golem turned back into clay.
+767	In the Alps, on the night before Saint Nicholas' Day, the saint brings presents to good children. With him comes Krampus, with horns, chains and a rod, for the rest. Even today people dress up as Krampus and run through the streets.
+768	A bronze giant who circled Crete three times a day and threw rocks at foreign ships. He had a single vein, closed by a nail at the ankle. Medea tricked him, the nail came out, and he drained away.
+769	In Japan they say that a spider that reaches four hundred years can turn into a beautiful woman. She plays music to enchant the traveller, and while he listens she wraps him in silk. There is a real spider with her name too.
+770	Red or blue demons with horns and an iron club, who punish the wicked in hell in Japan. “An oni with a club” is what they say there about someone who is already strong and becomes unbeatable. In early February people drive them out by throwing beans.
+771	Son of Loki. The gods feared how fast he was growing and bound him with a ribbon made of things that don't exist, like the sound a cat makes when it walks. He bit off the hand of the god Tyr. At the end of the world he will break free and swallow Odin.
+772	It lived in the lake of Lerna, near Argos, and its breath was poison. For every head Heracles cut off, two grew. His nephew Iolaus burned the necks with a torch so they wouldn't grow back. The immortal head was buried under a rock.
+773	Chinese legend says it came out every New Year's Eve and ate people. Until they realised it was afraid of red, fire and noise. That, they say, is why they hang red lanterns and set off firecrackers.
+774	Its name means “man-eater” in Persian. The ancient Greeks learned of it from the physician Ctesias: a human face, a lion's body, three rows of teeth and a tail that shoots spines. Pausanias believed it was simply a tiger.
+775	She lived in a cave above the strait, opposite Charybdis. She had six heads and twelve feet. When Odysseus passed, she seized six of his companions, one for each mouth. According to Ovid she was a beautiful girl, changed by Circe out of jealousy.
+776	In Egypt, after death, your heart was weighed against a feather. If the heart was heavier, because of your wrongs, Ammit ate it and you were lost forever. She had the head of a crocodile, the chest of a lion and the hind legs of a hippo.
+777	In Russian fairy tales she lives in the forest, in a hut that stands on chicken legs, with a fence of bones. She flies in a mortar and wipes away her tracks with a broom. Some she puts in the oven, and others, if they are polite, she helps.
+778	In the Richtersveld in South Africa they say the gods made a mistake and gave one creature too much strength and too much wit. They split it in two, and out came the elephant and the snake. But one escaped, and guards a deep cave full of diamonds.
+779	Norwegian sailors spoke of a creature so big they took it for an island. When it dived, the whirlpool sucked ships down. Behind the legend is probably the giant squid, which can grow longer than ten metres.
+780	1 point
+781	 points
+783	Others depend on this one
+784	First take one from the previous step
+785	You've spent all 20 points
+786	No points left. Level up
+793	The village remembers nothing about this monster.
+794	Any hero who escapes tells the next ones how you fight. Catch the escapees, change your tricks or fool them.
+795	Play
+796	Wake it
+797	Need 
+798	Village 
+799	Lair <small>
+801	Wake this monster first
+802	Finish 4 parties to find the way there
+803	Voices: 
+804	Blood: 
+805	Houses 
+806	Smash the bell
+807	Tear it all down
+808	One is escaping!
+809	 are escaping!
+810	1 left
+811	Left: 
+812	Execution

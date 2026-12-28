@@ -1,0 +1,431 @@
+0	I Am the Monster
+1	Pause
+2	The myth
+3	Missions
+4	Lower rank
+5	Higher rank
+6	Play
+7	Village
+8	Your lair
+9	Back
+10	Restart
+11	Resume
+12	Sound: on
+13	Voices: on
+14	Blood: on
+15	Quit game
+16	You keep the bones you collected
+17	The Monster
+18	spiked shields
+19	Tears with its claws and beats heroes with their own friends.
+20	Claws
+21	Watch the claws!
+22	It has claws! Write that down!
+23	Ever heard of a manicure?
+24	Claws? I'm wearing iron.
+25	Grab
+26	It grabs one of us and hits the rest with him!
+27	It used me as a club!
+28	Put him down! Not on me!
+29	Grabbing? My shield has spikes.
+30	Stomp
+31	It has an enormous foot!
+32	The floor is shaking!
+33	What shoe size is that?
+34	Stomping? I've got springs.
+35	Charge
+36	It runs you over like a bus!
+37	It's coming like a bull!
+38	Out of the way!
+39	Too heavy to lift: the stomp knocks them down.
+40	Unsteady on their feet: the charge sends them flying.
+41	Awkward up close: use your claws.
+42	Heavy armour makes a perfect club: grab them.
+43	Minotaur
+44	thick shields
+45	Runs, hits a wall and goes again. The axe catches many at once.
+46	Axe
+47	It's got an axe!
+48	It has an axe! Write that down!
+49	Who gave it that thing?
+50	An axe? I'm wearing iron.
+51	Bellow
+52	It bellows and you lose your ears!
+53	What? I can't hear you!
+54	It smells of hay too!
+55	Bellowing? I've got a shield.
+56	Quake
+57	It splits the floor in two!
+58	The ground opened! Write that down!
+59	Don't stand in a line!
+60	A quake? I've got springs.
+61	Horns
+62	Its horns bounce off the walls!
+63	Here comes the bull!
+64	Nobody wear red!
+65	Horns? I've got a pike.
+66	Too heavy to lift: the quake knocks them down.
+67	Unsteady on their feet: the horns send them flying.
+68	Awkward up close: use the axe.
+69	The bellow rings them like bells.
+70	Medusa
+71	mirrors
+72	Little health, but she petrifies anyone she looks at and fights from afar.
+73	Snakes
+74	Her hair bites!
+75	Her hair bit me!
+76	Doesn't she go to a hairdresser?
+77	Snakes? I'm wearing iron.
+78	Gaze
+79	Don't look her in the eyes!
+80	Don't look! Write that down!
+81	Kostas is a statue now!
+82	Staring? I've got a mirror.
+83	Venom
+84	She spits venom!
+85	It's sticky! And it stinks!
+86	The floor is boiling!
+87	Venom? I've got springs.
+88	Slither
+89	She slides like an eel!
+90	Where did she go? Oh, here!
+91	She slithers! Write that down!
+92	Slithering? I've got a pike.
+93	Mirrors are too heavy: they can't get out of the venom quickly.
+94	Unsteady on their feet: the slither sends them flying.
+95	Awkward up close: use the snakes.
+96	Only their eyes are uncovered: use the gaze.
+97	Cyclops
+98	Slow and heavy. Eats heroes to heal and throws rocks.
+99	Club
+100	His club is an entire tree!
+101	He's holding a tree!
+102	Duck! Write that down!
+103	A club? I'm wearing iron.
+104	Bite
+105	He eats people!
+106	He ate him! Whole!
+107	I'm all bones!
+108	Hungry? My shield has spikes.
+109	Rock
+110	He throws rocks inside the house!
+111	Falling rocks!
+112	That was the wall!
+113	A rock? I've got springs.
+114	Leap
+115	He falls from the sky!
+116	He jumps! How does he jump?
+117	Look up!
+118	Jumping? I've got a pike.
+119	Too heavy: they can't dodge the rock in time.
+120	Unsteady on their feet: the leap sends them flying.
+121	Awkward up close: use the club.
+122	Armour opens like a tin can: eat them.
+123	Kallikantzaros
+124	Greece
+125	Small and fast. Scratches non-stop and spills oil.
+126	Thief: 25% more bones.
+127	Scratches
+128	It scratches like a cat!
+129	Bite
+130	It bites, and it hasn't had its shots!
+131	Oil
+132	It spilled the oil from the doughnuts!
+133	Tumble
+134	It tumbles from wall to wall!
+135	Harpy
+136	Lifts a hero into the air and drops him on the others.
+137	She flies: webs and lava can't touch her.
+138	Her talons are like sickles!
+139	Snatch
+140	She lifts you up and lets go. From high up!
+141	Wing beat
+142	She flaps her wings and you're the one flying!
+143	Dive
+144	She dives from the ceiling!
+145	Chupacabra
+146	Latin America
+147	Drinks blood. The more it hits, the more it heals.
+148	Takes health from every hit with its claws.
+149	Something's scratching us in the dark!
+150	Slurp
+151	It drank him like an iced coffee!
+152	Shriek
+153	It shrieks and the glasses break!
+154	It jumps like a grasshopper!
+155	Cerberus
+156	Three heads, three bites. Performs executions more often than anyone.
+157	Three mouths: the execution recharges almost twice as fast.
+158	Bites
+159	It bites with three heads!
+160	Howl
+161	It barks in stereo!
+162	Tail
+163	Even its tail is a snake!
+164	Pounce
+165	It jumps like a puppy. A very big puppy!
+166	Nemean Lion
+167	Nothing can pierce its hide. Raise the pelt and let them hit you.
+168	Arrows break on it.
+169	Its claws cut through iron!
+170	Roar
+171	It roars and your helmet flies off!
+172	Pelt
+173	Swords break on it!
+174	It lands on you with its full weight!
+175	Yeti
+176	Himalayas
+177	Throws snowballs that stun and brings down avalanches.
+178	Cold: anyone near it moves more slowly.
+179	Fists
+180	Its punches are like stone columns!
+181	Snowballs
+182	It plays snowball fights with rocks!
+183	Avalanche
+184	It brought an avalanche indoors!
+185	Downhill
+186	It comes down like a skier!
+187	Golem
+188	Prague
+189	Slow, made of clay and stone. Every hit it takes counts for less.
+190	Stone: every hit does 3 less damage to it.
+191	Fist
+192	Its fists are boulders!
+193	Crush
+194	It turns you into a sticker!
+195	Every step it takes is an earthquake!
+196	Roll
+197	It rolls like a boulder downhill!
+198	Krampus
+199	Alps
+200	Pulls heroes in with his chain and scares them with his bells.
+201	Terror: fear lasts 60% longer.
+202	Birch rod
+203	He beats you with a rod, like my grandpa!
+204	Chain
+205	He pulls you in with a chain!
+206	Bells
+207	When you hear bells, run!
+208	He butts like a goat!
+209	Talos
+210	Crete
+211	A bronze giant. Heats up, hugs you, and throws rocks.
+212	Bronze: lava doesn't burn him.
+213	His fist is a church bell!
+214	Hug
+215	He hugs, and it burns!
+216	He throws rocks at us as if we were ships!
+217	Lap
+218	He does three laps and finds you!
+219	Jorogumo
+220	Japan
+221	Woman and spider. Sets webs, sticks you, reels you in.
+222	She never gets stuck in webs.
+223	Eight legs
+224	She has eight legs and uses them all!
+225	Silk
+226	She ties you up with silk!
+227	Web
+228	The whole floor is sticky!
+229	She drops from the ceiling on a thread!
+230	Oni
+231	Carries an iron club. The more wounded, the stronger.
+232	Fury: at low health it hits up to 30% harder.
+233	Its club has spikes!
+234	It hits us with our own people!
+235	Crack
+236	It splits the floor in two!
+237	It lands like a mountain!
+238	Fenrir
+239	Scandinavia
+240	The wolf that swallowed a god. No one gets away.
+241	Hunter: when someone runs for it, he moves 35% faster.
+242	Every bite is half a man!
+243	Swallow
+244	He swallowed him without chewing!
+245	He howls and the candles go out!
+246	Hunt
+247	Don't run, he likes it!
+248	Lernaean Hydra
+249	Many heads that grow back, and poisonous breath.
+250	The heads grow back: it slowly heals by itself.
+251	Heads
+252	Cut off one head, two come out!
+253	Breath
+254	Its breath kills. Literally!
+255	Its tail knocks down walls!
+256	Crawl
+257	It crawls faster than a horse!
+258	Nian
+259	China
+260	Comes once a year, and comes hungry.
+261	Appetite: every hero that falls makes it faster.
+262	It ruined our New Year!
+263	It's eating the guests!
+264	Stampede
+265	It hops and the roof tiles fall!
+266	Dance
+267	It's dancing, and don't you join in!
+268	Manticore
+269	Persia
+270	A lion with a human face. Shoots spikes from its tail.
+271	The spikes leave a bleeding wound.
+272	Teeth
+273	It has three rows of teeth. I counted!
+274	Spikes
+275	It shoots spikes from its tail!
+276	Sting
+277	Its sting drips poison!
+278	It jumps, and it smiles!
+279	Scylla
+280	Strait of Messina
+281	Six mouths all around. No one is safe next to her.
+282	Six mouths: the execution heals double.
+283	Six mouths
+284	Six mouths, six sailors!
+285	Tentacles
+286	She grabs you off the deck!
+287	Wave
+288	A wave! Inside a house!
+289	Whirl
+290	She spins and takes everyone with her!
+291	Ammit
+292	Egypt
+293	Crocodile, lion and hippo in one. Eats hearts.
+294	Eats hearts: every bite heals double.
+295	Jaws
+296	She has a crocodile's mouth!
+297	Heart
+298	She weighed his heart, then ate it!
+299	Weight
+300	She stomps like a hippo!
+301	Death roll
+302	She rolls like a crocodile in a river!
+303	Baba Yaga
+304	Russia
+305	A house on chicken legs. There's an oven inside.
+306	The forest turns: escapees lose their way and take longer.
+307	Chicken leg
+308	A house just kicked us!
+309	Oven
+310	She put him in the oven with potatoes!
+311	The house is hopping!
+312	A house fell on my head!
+313	Grootslang
+314	South Africa
+315	Elephant and snake in one. Guards diamonds and doesn't share.
+316	Thick skin, and 15% more bones.
+317	Tusks
+318	The tusks lifted me sky high!
+319	Trunk
+320	It waves us about like a hanky!
+321	It steps and wells open up!
+322	Steamroller
+323	It goes right over you!
+324	Kraken
+325	North Sea
+326	Came out of the sea. Pulls, spins and squirts ink.
+327	The tentacles grow back: it slowly heals.
+328	It has arms everywhere!
+329	Pull
+330	It drags whole ships!
+331	Ink
+332	It drenched us in ink!
+333	It made a whirlpool in the living room!
+334	Your dungeon
+335	The shields can't be lifted. They're too slow for: 
+336	Unsteady on their feet. Sent flying by: 
+337	Awkward up close. They hate: 
+338	They're heavy and slow. Their weakness: 
+339	mirror shields
+340	spring boots
+341	long pikes
+342	iron armour
+343	Sir Colander
+344	The Doctor
+345	The Chosen One
+346	Theseus
+347	Perseus
+348	Heracles
+349	Odysseus
+350	The throne room
+351	The spider crypt
+352	The lava cauldron
+353	The snowy pass
+354	water
+355	The deck
+356	The dark forest
+357	The desert tomb
+358	spikes
+359	The ruined temple
+360	The mountain shrine
+361	The village
+362	Normal game
+363	Heroes have 15% more health
+364	Two scribes come
+365	Heroes hit 15% harder
+366	Escapees run faster
+367	You heal half as much between parties
+368	One more warrior in every party
+369	The weakness of their gear counts for less
+370	Sir Colander and the Doctor have 60% more health
+371	They learn one extra level each time
+372	Two Chosen Ones come
+373	Thick hide
+374	+50 health until the end of the game
+375	Scales
+376	You take 20% less damage
+377	Long legs
+378	You move 18% faster
+379	Gluttony
+380	Every hero that falls gives you 8 health instead of 3
+381	Junk pile
+382	Escapees trip: 40% slower
+383	False witness
+384	Half the escapees remember it wrong and report a different attack
+385	Vengeful
+386	The weakness of their gear counts for much more
+387	Thirsty
+388	{claw}: you take back 12% of the damage as health
+389	Third time's the charm
+390	{claw}: every third hit does double damage
+391	Windmill
+392	{fire}: you spin him for twice as long
+393	Insatiable
+394	{fire}: heals double and you get hungry again sooner
+395	Extra everything
+396	{fire}: covers a 30% larger area
+397	Vortex
+398	{stomp}: pulls them towards you first
+399	Size forty-eight
+400	{stomp}: covers a 35% larger area
+401	Again!
+402	{charge}: if it hits someone, it recharges in half the time
+403	Dizzy
+404	{charge}: stuns for 1.4 seconds
+405	Amok
+406	Every hero that falls makes you 35% faster for 2 seconds
+407	Statue garden
+408	Anyone who falls while petrified bursts and hits those nearby
+409	Gravel
+410	{stomp}: breaks into two smaller ones
+411	Thick skin
+412	+12 health
+413	Body
+414	Sharpening
+415	+5% damage on all attacks
+416	Gym
+417	+4% speed
+418	Second life
+419	Once per game you get back up with 40% health
+420	In front of the door, they pierce anyone who passes
+421	Traps
+422	Oil
+423	Escapees slip near the door and take longer
+424	Sticky door
+425	Escapees fight with the doorknob before they get out
+426	Bat
+427	Bites escapees, and anyone it finds when no one is escaping
+428	Helpers
+429	Spy
+430	Tells you who's coming and what they wear. At level 2 you choose from 4 mutations

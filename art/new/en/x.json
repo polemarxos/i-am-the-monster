@@ -1,0 +1,19 @@
+{
+"Αλλάζεις": "",
+"η φορά": "×",
+"<p>Αλλάζεις μέρος. Έρχεται και <b>μπουρλοτιέρης</b> με βαρέλι: ρίξ’ τον πάνω στους φίλους του.</p>": "<p>You move to a new place. A <b>bomber</b> with a barrel is coming too: throw him at his friends.</p>",
+"<p>Φτάνεις στην τελευταία αίθουσα. Πιο πίσω δεν έχει.</p>": "<p>You've reached the last room. There's nowhere left to retreat.</p>",
+"Ρίξε {n} ήρωες σε λάκκο": "Knock {n} heroes into a pit",
+"Έκδοση ": "Version ",
+"Έλεγχος για νέα": "Check for updates",
+"Νέα έκδοση ": "New version ",
+": ενημέρωση τώρα": ": update now",
+"Έχεις την πιο νέα": "You have the latest",
+"Δεν βρέθηκε ίντερνετ": "No internet found",
+"Ψάχνω…": "Checking…",
+"Κατεβαίνει: ": "Downloading: ",
+"Δώσε άδεια στις ρυθμίσεις και πάτα ξανά": "Allow it in the settings and tap again",
+"Εγκατάσταση…": "Installing…",
+"Ακυρώθηκε. Πάτα για νέα προσπάθεια": "Cancelled. Tap to try again",
+"Δεν έγινε. Πάτα για νέα προσπάθεια": "That didn't work. Tap to try again"
+}

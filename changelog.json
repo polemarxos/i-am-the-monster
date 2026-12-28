@@ -1,139 +1,155 @@
 [
-  {
-    "version": "0.7.0-beta",
-    "date": "2026-12-28",
-    "changes": [
-      "Every monster now levels up to 20 and has its own skill tree: 30 passives each, 720 in all, that fit its story. You get 20 points, so you have to choose.",
-      "Every monster has its own voice.",
-      "The last hero of each party falls in slow motion.",
-      "Higher dread ranks are harder, because your monster grows."
-    ],
-    "changes_el": [
-      "Κάθε τέρας ανεβαίνει ως το επίπεδο 20 και έχει δικό του δέντρο ικανοτήτων: 30 στο καθένα, 720 συνολικά, ταιριαστές με την ιστορία του. Έχεις 20 πόντους, άρα πρέπει να διαλέξεις.",
-      "Κάθε τέρας έχει τη δική του φωνή.",
-      "Ο τελευταίος ήρωας κάθε παρέας πέφτει σε αργή κίνηση.",
-      "Οι ψηλοί βαθμοί τρόμου είναι πιο δύσκολοι, γιατί το τέρας σου μεγαλώνει."
-    ]
-  },
-  {
-    "version": "0.6.0-beta",
-    "date": "2026-12-28",
-    "changes": [
-      "The heroes speak: more than 420 spoken lines in Greek, with a different voice for each of 15 heroes.",
-      "A switch in the pause menu turns the voices off."
-    ],
-    "changes_el": [
-      "Οι ήρωες μιλάνε: πάνω από 420 ατάκες με φωνή, διαφορετική για καθέναν από 15 ήρωες.",
-      "Οι φωνές κλείνουν από την Παύση."
-    ]
-  },
-  {
-    "version": "0.5.0-beta",
-    "date": "2026-12-27",
-    "changes": [
-      "Rage: hits fill the meter. Press the new button (or R) to grow bigger, faster and stronger for 8 seconds.",
-      "Heroes of myth as final bosses: Theseus, Perseus, Heracles and Odysseus, each with his own trick.",
-      "Break things: pots give bones, meat heals you, barrels blow up.",
-      "A hero who escapes with a scar comes back for revenge, by name.",
-      "Missions and 21 achievements that give bones."
-    ],
-    "changes_el": [
-      "Οργή: γεμίζει με τα χτυπήματα. Πάτα το νέο κουμπί και γίνεσαι πιο μεγάλος, πιο γρήγορος και πιο δυνατός για 8 δευτερόλεπτα.",
-      "Ήρωες των μύθων για τελικοί αρχηγοί: Θησέας, Περσέας, Ηρακλής και Οδυσσέας.",
-      "Σπάσε κιούπια για κόκαλα, κρέας για ζωή και βαρέλια που σκάνε. Αποστολές και 21 επιτεύγματα.",
-      "Όποιος ήρωας γλιτώσει με ουλή γυρίζει να σε εκδικηθεί, με το όνομά του."
-    ]
-  },
-  {
-    "version": "0.4.0-beta",
-    "date": "2026-12-27",
-    "changes": [
-      "20 new monsters: Hydra, Cerberus, Harpy, Talos, Nemean Lion, Scylla, Kallikantzaros, Fenrir, Oni, Yeti, Kraken, Baba Yaga, Golem, Jorogumo, Ammit, Krampus, Nian, Manticore, Grootslang and Chupacabra. Each has its own attacks and trait.",
-      "The true myth of every monster, in the main menu.",
-      "4 new heroes: a thief who steals your bones, a bard, a hunter with a net and a bomber with a barrel.",
-      "Every hero now has his own lines, about 650 in all."
-    ],
-    "changes_el": [
-      "20 νέα τέρατα: Ύδρα, Κέρβερος, Άρπυια, Τάλως, Σκύλλα, Κράκεν, Φενρίρ, Μπάμπα Γιάγκα και άλλα. Το καθένα με δικές του επιθέσεις.",
-      "Ο αληθινός μύθος κάθε τέρατος, στο κεντρικό μενού.",
-      "4 νέοι ήρωες: κλέφτης, βάρδος, κυνηγός με δίχτυ και μπουρλοτιέρης με βαρέλι.",
-      "Κάθε ήρωας έχει τις δικές του ατάκες, περίπου 650 συνολικά."
-    ]
-  },
-  {
-    "version": "0.3.0-beta",
-    "date": "2026-12-27",
-    "changes": [
-      "New graphics everywhere: realistic monsters, heroes, bosses and halls.",
-      "The Monster looks like the one on the icon. It grabs a hero and beats the others with him, instead of breathing fire.",
-      "The Cyclops eats heroes to heal, instead of shooting a beam.",
-      "Closer camera that follows you, with arrows that point to fleeing heroes."
-    ],
-    "changes_el": [
-      "Νέα γραφικά παντού: ρεαλιστικά τέρατα, ήρωες, boss και αίθουσες.",
-      "Το Τέρας είναι όπως στο εικονίδιο. Αντί για φωτιά, αρπάζει έναν ήρωα και χτυπάει τους άλλους με αυτόν.",
-      "Ο Κύκλωπας τρώει ήρωες για να γιατρευτεί, αντί να βγάζει ακτίνα.",
-      "Πιο κοντινή κάμερα που σε ακολουθεί, με βελάκια προς όποιον το σκάει."
-    ]
-  },
-  {
-    "version": "0.2.1-beta",
-    "date": "2026-12-27",
-    "changes": [
-      "New icon."
-    ],
-    "changes_el": [
-      "Νέο εικονίδιο."
-    ]
-  },
-  {
-    "version": "0.2.0-beta",
-    "date": "2026-12-27",
-    "changes": [
-      "First public beta. The game updates itself: it looks for a new version in the main menu and installs it with one tap."
-    ],
-    "changes_el": [
-      "Πρώτη δημόσια beta. Το παιχνίδι ενημερώνεται μόνο του: ψάχνει για νέα έκδοση στο κεντρικό μενού και την εγκαθιστά με ένα πάτημα."
-    ]
-  },
-  {
-    "version": "0.1.3",
-    "date": "2026-12-27",
-    "changes": [
-      "The attack buttons work on phones again."
-    ],
-    "changes_el": [
-      "Τα κουμπιά επίθεσης δουλεύουν ξανά στο κινητό."
-    ]
-  },
-  {
-    "version": "0.1.2",
-    "date": "2026-12-27",
-    "changes": [
-      "Buttons on the newspaper, lair and pause screens now react even while another finger is still on the screen."
-    ],
-    "changes_el": [
-      "Τα κουμπιά στην εφημερίδα, στη φωλιά και στην παύση πιάνουν και όταν έχεις ακόμα άλλο δάχτυλο στην οθόνη."
-    ]
-  },
-  {
-    "version": "0.1.1",
-    "date": "2026-12-27",
-    "changes": [
-      "The first monster is now stone with lava cracks, like the icon."
-    ],
-    "changes_el": [
-      "Το πρώτο τέρας είναι τώρα από πέτρα με ρωγμές λάβας, όπως στο εικονίδιο."
-    ]
-  },
-  {
-    "version": "0.1.0",
-    "date": "2026-12-27",
-    "changes": [
-      "First test version."
-    ],
-    "changes_el": [
-      "Πρώτη δοκιμαστική έκδοση."
-    ]
-  }
+ {
+  "version": "0.8.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Attack the village: tear down six houses, the town hall and the bell while the guards keep coming. Every village is tougher than the last, and when one falls nobody remembers how you fight.",
+   "Every monster now fights in its own place: snowy pass, ship's deck, dark forest, desert tomb, ruined temple, mountain shrine.",
+   "The whole game in English. Switch with the button at the bottom of the menu.",
+   "Greek voices for every hero line, plus villagers and grannies."
+  ],
+  "changes_el": [
+   "Επίθεση στο χωριό: γκρέμισε έξι σπίτια, το δημαρχείο και την καμπάνα, όσο έρχεται φρουρά. Κάθε χωριό είναι πιο δύσκολο, και όταν πέσει, κανείς δεν θυμάται πώς πολεμάς.",
+   "Κάθε τέρας πολεμάει στον τόπο του: χιονισμένο πέρασμα, κατάστρωμα, σκοτεινό δάσος, τάφος στην έρημο, γκρεμισμένος ναός, ιερό στα βουνά.",
+   "Όλο το παιχνίδι και στα αγγλικά, με το κουμπί κάτω κάτω στο μενού.",
+   "Ελληνικές φωνές για όλες τις ατάκες των ηρώων, και για χωρικούς και γιαγιάδες."
+  ]
+ },
+ {
+  "version": "0.7.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Every monster now levels up to 20 and has its own skill tree: 30 passives each, 720 in all, that fit its story. You get 20 points, so you have to choose.",
+   "Every monster has its own voice.",
+   "The last hero of each party falls in slow motion.",
+   "Higher dread ranks are harder, because your monster grows."
+  ],
+  "changes_el": [
+   "Κάθε τέρας ανεβαίνει ως το επίπεδο 20 και έχει δικό του δέντρο ικανοτήτων: 30 στο καθένα, 720 συνολικά, ταιριαστές με την ιστορία του. Έχεις 20 πόντους, άρα πρέπει να διαλέξεις.",
+   "Κάθε τέρας έχει τη δική του φωνή.",
+   "Ο τελευταίος ήρωας κάθε παρέας πέφτει σε αργή κίνηση.",
+   "Οι ψηλοί βαθμοί τρόμου είναι πιο δύσκολοι, γιατί το τέρας σου μεγαλώνει."
+  ]
+ },
+ {
+  "version": "0.6.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "The heroes speak: more than 420 spoken lines in Greek, with a different voice for each of 15 heroes.",
+   "A switch in the pause menu turns the voices off."
+  ],
+  "changes_el": [
+   "Οι ήρωες μιλάνε: πάνω από 420 ατάκες με φωνή, διαφορετική για καθέναν από 15 ήρωες.",
+   "Οι φωνές κλείνουν από την Παύση."
+  ]
+ },
+ {
+  "version": "0.5.0-beta",
+  "date": "2026-12-27",
+  "changes": [
+   "Rage: hits fill the meter. Press the new button (or R) to grow bigger, faster and stronger for 8 seconds.",
+   "Heroes of myth as final bosses: Theseus, Perseus, Heracles and Odysseus, each with his own trick.",
+   "Break things: pots give bones, meat heals you, barrels blow up.",
+   "A hero who escapes with a scar comes back for revenge, by name.",
+   "Missions and 21 achievements that give bones."
+  ],
+  "changes_el": [
+   "Οργή: γεμίζει με τα χτυπήματα. Πάτα το νέο κουμπί και γίνεσαι πιο μεγάλος, πιο γρήγορος και πιο δυνατός για 8 δευτερόλεπτα.",
+   "Ήρωες των μύθων για τελικοί αρχηγοί: Θησέας, Περσέας, Ηρακλής και Οδυσσέας.",
+   "Σπάσε κιούπια για κόκαλα, κρέας για ζωή και βαρέλια που σκάνε. Αποστολές και 21 επιτεύγματα.",
+   "Όποιος ήρωας γλιτώσει με ουλή γυρίζει να σε εκδικηθεί, με το όνομά του."
+  ]
+ },
+ {
+  "version": "0.4.0-beta",
+  "date": "2026-12-27",
+  "changes": [
+   "20 new monsters: Hydra, Cerberus, Harpy, Talos, Nemean Lion, Scylla, Kallikantzaros, Fenrir, Oni, Yeti, Kraken, Baba Yaga, Golem, Jorogumo, Ammit, Krampus, Nian, Manticore, Grootslang and Chupacabra. Each has its own attacks and trait.",
+   "The true myth of every monster, in the main menu.",
+   "4 new heroes: a thief who steals your bones, a bard, a hunter with a net and a bomber with a barrel.",
+   "Every hero now has his own lines, about 650 in all."
+  ],
+  "changes_el": [
+   "20 νέα τέρατα: Ύδρα, Κέρβερος, Άρπυια, Τάλως, Σκύλλα, Κράκεν, Φενρίρ, Μπάμπα Γιάγκα και άλλα. Το καθένα με δικές του επιθέσεις.",
+   "Ο αληθινός μύθος κάθε τέρατος, στο κεντρικό μενού.",
+   "4 νέοι ήρωες: κλέφτης, βάρδος, κυνηγός με δίχτυ και μπουρλοτιέρης με βαρέλι.",
+   "Κάθε ήρωας έχει τις δικές του ατάκες, περίπου 650 συνολικά."
+  ]
+ },
+ {
+  "version": "0.3.0-beta",
+  "date": "2026-12-27",
+  "changes": [
+   "New graphics everywhere: realistic monsters, heroes, bosses and halls.",
+   "The Monster looks like the one on the icon. It grabs a hero and beats the others with him, instead of breathing fire.",
+   "The Cyclops eats heroes to heal, instead of shooting a beam.",
+   "Closer camera that follows you, with arrows that point to fleeing heroes."
+  ],
+  "changes_el": [
+   "Νέα γραφικά παντού: ρεαλιστικά τέρατα, ήρωες, boss και αίθουσες.",
+   "Το Τέρας είναι όπως στο εικονίδιο. Αντί για φωτιά, αρπάζει έναν ήρωα και χτυπάει τους άλλους με αυτόν.",
+   "Ο Κύκλωπας τρώει ήρωες για να γιατρευτεί, αντί να βγάζει ακτίνα.",
+   "Πιο κοντινή κάμερα που σε ακολουθεί, με βελάκια προς όποιον το σκάει."
+  ]
+ },
+ {
+  "version": "0.2.1-beta",
+  "date": "2026-12-27",
+  "changes": [
+   "New icon."
+  ],
+  "changes_el": [
+   "Νέο εικονίδιο."
+  ]
+ },
+ {
+  "version": "0.2.0-beta",
+  "date": "2026-12-27",
+  "changes": [
+   "First public beta. The game updates itself: it looks for a new version in the main menu and installs it with one tap."
+  ],
+  "changes_el": [
+   "Πρώτη δημόσια beta. Το παιχνίδι ενημερώνεται μόνο του: ψάχνει για νέα έκδοση στο κεντρικό μενού και την εγκαθιστά με ένα πάτημα."
+  ]
+ },
+ {
+  "version": "0.1.3",
+  "date": "2026-12-27",
+  "changes": [
+   "The attack buttons work on phones again."
+  ],
+  "changes_el": [
+   "Τα κουμπιά επίθεσης δουλεύουν ξανά στο κινητό."
+  ]
+ },
+ {
+  "version": "0.1.2",
+  "date": "2026-12-27",
+  "changes": [
+   "Buttons on the newspaper, lair and pause screens now react even while another finger is still on the screen."
+  ],
+  "changes_el": [
+   "Τα κουμπιά στην εφημερίδα, στη φωλιά και στην παύση πιάνουν και όταν έχεις ακόμα άλλο δάχτυλο στην οθόνη."
+  ]
+ },
+ {
+  "version": "0.1.1",
+  "date": "2026-12-27",
+  "changes": [
+   "The first monster is now stone with lava cracks, like the icon."
+  ],
+  "changes_el": [
+   "Το πρώτο τέρας είναι τώρα από πέτρα με ρωγμές λάβας, όπως στο εικονίδιο."
+  ]
+ },
+ {
+  "version": "0.1.0",
+  "date": "2026-12-27",
+  "changes": [
+   "First test version."
+  ],
+  "changes_el": [
+   "Πρώτη δοκιμαστική έκδοση."
+  ]
+ }
 ]

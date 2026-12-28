@@ -1,0 +1,205 @@
+[
+ {
+  "id": "vil01",
+  "c": "vil",
+  "k": "hit",
+  "el": "Το πόδι μου! Το καλό!",
+  "en": "My leg! The good one!"
+ },
+ {
+  "id": "vil02",
+  "c": "vil",
+  "k": "hit",
+  "el": "Εγώ καλαμπόκια φυτεύω!",
+  "en": "I only plant corn!"
+ },
+ {
+  "id": "vil03",
+  "c": "vil",
+  "k": "flee",
+  "el": "Τρέξτε! Αφήστε τις κότες!",
+  "en": "Run! Leave the chickens!"
+ },
+ {
+  "id": "vil04",
+  "c": "vil",
+  "k": "flee",
+  "el": "Έρχεται! Έρχεται! Ήρθε!",
+  "en": "It's coming! It's coming! It's here!"
+ },
+ {
+  "id": "vil05",
+  "c": "vil",
+  "k": "flee",
+  "el": "Το σπίτι μου! Το είχα βάψει χθες!",
+  "en": "My house! I painted it yesterday!"
+ },
+ {
+  "id": "vil06",
+  "c": "vil",
+  "k": "flee",
+  "el": "Πού είναι οι ήρωες; Τους πληρώνουμε!",
+  "en": "Where are the heroes? We pay them!"
+ },
+ {
+  "id": "vil07",
+  "c": "vil",
+  "k": "flee",
+  "el": "Πάρε τον γείτονα! Είναι πιο παχύς!",
+  "en": "Take the neighbour! He's fatter!"
+ },
+ {
+  "id": "vil08",
+  "c": "vil",
+  "k": "flee",
+  "el": "Χτυπήστε την καμπάνα!",
+  "en": "Ring the bell!"
+ },
+ {
+  "id": "vil09",
+  "c": "vil",
+  "k": "flee",
+  "el": "Εγώ σου έστελνα γλυκά!",
+  "en": "I was the one sending you cakes!"
+ },
+ {
+  "id": "vil10",
+  "c": "vil",
+  "k": "grab",
+  "el": "Δεν τρώγομαι! Κάνω γυμναστική!",
+  "en": "I'm inedible! I exercise!"
+ },
+ {
+  "id": "vil11",
+  "c": "vil",
+  "k": "grab",
+  "el": "Άσε με και σου δίνω την κατσίκα!",
+  "en": "Let me go and you can have the goat!"
+ },
+ {
+  "id": "vil12",
+  "c": "vil",
+  "k": "fear",
+  "el": "Θα γίνω μοναχός! Το υπόσχομαι!",
+  "en": "I'll become a monk! I promise!"
+ },
+ {
+  "id": "vil13",
+  "c": "vil",
+  "k": "ally",
+  "el": "Πάει κι ο φούρναρης. Ποιος θα κάνει ψωμί;",
+  "en": "There goes the baker. Who'll make the bread?"
+ },
+ {
+  "id": "vil14",
+  "c": "vil",
+  "k": "ally",
+  "el": "Μου χρωστούσε δύο κότες!",
+  "en": "He owed me two chickens!"
+ },
+ {
+  "id": "vil15",
+  "c": "vil",
+  "k": "win",
+  "el": "Το διώξαμε! Μόνοι μας! Σχεδόν!",
+  "en": "We drove it off! By ourselves! Almost!"
+ },
+ {
+  "id": "vig01",
+  "c": "vig",
+  "k": "hit",
+  "el": "Εγώ έχω μέση, παιδάκι μου!",
+  "en": "I've got a bad back, my child!"
+ },
+ {
+  "id": "vig02",
+  "c": "vig",
+  "k": "hit",
+  "el": "Ντροπή! Δεν σέβεσαι τα χρόνια μου!",
+  "en": "Shame! Have you no respect for my age!"
+ },
+ {
+  "id": "vig03",
+  "c": "vig",
+  "k": "flee",
+  "el": "Παναγία μου, το σίδερο! Το άφησα αναμμένο!",
+  "en": "Good heavens, the iron! I left it on!"
+ },
+ {
+  "id": "vig04",
+  "c": "vig",
+  "k": "flee",
+  "el": "Οι γλάστρες! Σώστε τις γλάστρες!",
+  "en": "The flower pots! Save the flower pots!"
+ },
+ {
+  "id": "vig05",
+  "c": "vig",
+  "k": "flee",
+  "el": "Σε ξέρω εγώ εσένα! Ξέρω και τη μάνα σου!",
+  "en": "I know you! I know your mother too!"
+ },
+ {
+  "id": "vig06",
+  "c": "vig",
+  "k": "flee",
+  "el": "Πάτησες τα λουλούδια μου!",
+  "en": "You stepped on my flowers!"
+ },
+ {
+  "id": "vig07",
+  "c": "vig",
+  "k": "flee",
+  "el": "Μόλις είχα σφουγγαρίσει!",
+  "en": "I had just mopped!"
+ },
+ {
+  "id": "vig08",
+  "c": "vig",
+  "k": "grab",
+  "el": "Κάτσε να σου φτιάξω μια πίτα!",
+  "en": "Wait, let me make you a pie!"
+ },
+ {
+  "id": "vig09",
+  "c": "vig",
+  "k": "grab",
+  "el": "Είσαι αδύνατος! Δεν τρως καλά!",
+  "en": "You're skinny! You're not eating properly!"
+ },
+ {
+  "id": "vig10",
+  "c": "vig",
+  "k": "grab",
+  "el": "Άσε με κάτω, έχω φαΐ στη φωτιά!",
+  "en": "Put me down, I've got food on the stove!"
+ },
+ {
+  "id": "vig11",
+  "c": "vig",
+  "k": "fear",
+  "el": "Ούτε στην κατοχή δεν τρέχαμε έτσι!",
+  "en": "We never ran like this, not even in the war!"
+ },
+ {
+  "id": "vig12",
+  "c": "vig",
+  "k": "ally",
+  "el": "Τον είχα βαφτίσει εγώ αυτόν!",
+  "en": "I baptised that one!"
+ },
+ {
+  "id": "vig13",
+  "c": "vig",
+  "k": "ally",
+  "el": "Του το είπα να βάλει ζακέτα.",
+  "en": "I told him to put on a cardigan."
+ },
+ {
+  "id": "vig14",
+  "c": "vig",
+  "k": "win",
+  "el": "Φύγε! Και πάρε ένα τάπερ!",
+  "en": "Go away! And take some leftovers!"
+ }
+]

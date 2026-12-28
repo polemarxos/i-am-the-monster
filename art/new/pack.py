@@ -33,5 +33,7 @@ def main(W,mons):
         open(W+'base.js','w').write(s);print('base',len(s)//1024,'KB')
     for k in mons:
         if k=='base':continue
+        if k[0]=='p'and k[1:].isdigit():
+            s=f'PLC[{k[1:]}]='+json.dumps(dict(f=img(f'floor{k[1:]}.png',82),c=img(f'cam{k[1:]}.png',82,1)),separators=(',',':'))+';';open(W+f'{k}.js','w').write(s);print(k,len(s)//1024,'KB');continue  # startswith('p')
         s=f'ARTM.{k}='+json.dumps(model(json.load(open(G+f'mlite/{k}.json'))),separators=(',',':'))+';';open(W+f'm_{k}.js','w').write(s);print(k,len(s)//1024,'KB')
 if __name__=='__main__':main('/home/claude/teras2/art/',sys.argv[1:]or['base','drak','mino','medu','cycl'])

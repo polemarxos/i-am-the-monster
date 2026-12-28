@@ -240,6 +240,53 @@ def props():
     # επίδεσμος για όποιον γυρίζει
     lathe('gscar','matte','#d8cfb8',[(1.585,.212),(1.665,.205)],n=26,flat=1.03,at=(0,0,-.015),cap=False);lathe('gscar','matte','#cfc4a8',[(1.5,.2),(1.56,.215)],n=26,flat=1.05,at=(0,0,-.015),rot=(0,0,.35),cap=False);ell('gscar','matte','#8a0c10',(.09,1.62,.19),(.055,.04,.02),seg=10);ell('gscar','matte','#0a0807',(-.06,1.525,.185),(.05,.042,.02),seg=10)
     return{k:(0,0,0)for k in('ppot','pmeat','ptnt','gscar')}
+
+def vil():
+    c='#8a7a58';legs('#4a4236','#33261a');blob('b','matte','#c8b890',[((0,1.06,.02),(.24,.2,.17)),((0,.9,.02),(.2,.17,.17))],.03,.4,4);lathe('b','matte',c,[(.6,.27),(.74,.245),(.9,.2)],n=26,flat=.88,fold=.09);sleeves('#c8b890');hum(C0,1.5,beard='#5a4632',brow='#4a3826')
+    lathe('hd','matte','#b89a5a',[(1.61,.36),(1.63,.37),(1.65,.21),(1.77,.19),(1.8,.04)],n=30,fold=.03);tube('w','wood','#6b4a2c',[(.4,.25,.12,.02),(.4,1.55,.12,.02)],7)
+    for i in(-1,0,1):tube('w','metal','#8a8e96',[(.4,1.55,.12,.014),(.4+.075*i,1.62,.12,.014),(.4+.075*i,1.86,.12,.004)],5)
+def vig():
+    lathe('b','matte','#3a2c40',[(.04,.32),(.1,.33),(.5,.27),(.88,.19)],n=34,fold=.14);lathe('b','matte','#d8cfb8',[(.3,.0),(.32,.2),(.86,.14)],(0,0,.1),20,.8,.08);blob('b','matte','#6a2a34',[((0,1.05,.02),(.23,.19,.17)),((0,.92,.03),(.2,.15,.17))],.03,.4,4);sleeves('#6a2a34');hum('#cf9a78',1.48,brow='#8f8a82',old=1)
+    blob('hd','matte','#1f1a22',[((0,1.57,-.05),(.215,.2,.2)),((0,1.36,.02),(.17,.09,.17)),((0,1.4,-.12),(.2,.16,.14))],.028,.4,4);ell('hd','skinf','#cf9a78',(0,1.5,.12),(.125,.14,.09));lathe('w','matte','#7a5a34',[(.55,.12),(.62,.17),(.78,.19),(.8,.185)],(.42,0,.16),18);tube('w','matte','#7a5a34',[(.42+.17*cos(a),.78+.24*sin(a),.16,.016)for a in[pi*i/8 for i in range(9)]],5)
+def houses():
+    random.seed(4)
+    def wallb(n,w,d,h,c):
+        box(n,'matte',c,(0,h/2,0),(w,h,d));
+        for x in(-w/2,w/2):
+            for z in(-d/2,d/2):box(n,'wood','#3a2616',(x,h/2,z),(.16,h,.16),bv=.01)
+        for z in(-d/2-.01,d/2+.01):
+            box(n,'wood','#3a2616',(0,h-.08,z),(w,.15,.07),bv=.01);box(n,'wood','#3a2616',(0,.1,z),(w,.18,.07),bv=.01)
+        for i in range(9):s=random.choice((-1,1));box(n,'stone','#6a645c',(random.uniform(-w/2,w/2),random.uniform(.1,.35),s*(d/2+.02)),(.3,.2,.06),bv=.02)
+    def roof(n,w,d,h,rh,c,rows=6):
+        for s in(-1,1):
+            L=math.hypot(d/2+.25,rh);a=math.atan2(rh,d/2+.25)
+            for r in range(rows):
+                t=(r+.5)/rows;y=h+rh*(1-t)+.07;z=s*(d/2+.25)*t
+                k=int(w/.34)+1
+                for i in range(k):box(n,'matte',random.choice(c),((i-(k-1)/2)*(w+.4)/k+random.uniform(-.02,.02),y+random.uniform(-.015,.015),z),((w+.4)/k-.015,.055,L/rows+.09),(s*a,0,0),bv=0)
+        for x in(-w/2,w/2):
+            me=bpy.data.meshes.new('g');me.from_pydata([(x,h-.02,-d/2),(x,h-.02,d/2),(x,h+rh-.05,0)],[],[(0,1,2),(2,1,0)]);put(n,'matte','#a89a80',me)
+        box(n,'wood','#3a2616',(0,h+rh+.06,0),(w+.45,.1,.14),bv=.02)
+    T=('#8a3a22','#7a3220','#9a4a2c','#6e2c1c');Hy=('#a8843c','#94722f','#bb9548')
+    def front(n,d,x,w=.55,h=1.15,c='#5a3318'):
+        box(n,'wood',c,(x,h/2+.02,d/2+.03),(w,h,.09),bv=.015);ell(n,'metal','#c9a24a',(x+w*.3,h*.5,d/2+.1),(.03,.03,.03),seg=6)
+    def win(n,x,y,z,w=.42):box(n,'glow','#ffb850',(x,y,z),(w,w,.05));box(n,'wood','#3a2616',(x,y,z+.03),(.05,w+.08,.05));box(n,'wood','#3a2616',(x,y,z+.03),(w+.08,.05,.05));box(n,'wood','#3a2616',(x,y-w/2-.05,z+.04),(w+.18,.07,.1))
+    wallb('phse',2.3,1.9,1.45,'#a89a80');roof('phse',2.3,1.9,1.45,1.0,T);front('phse',1.9,-.55);win('phse',.5,.85,.97);box('phse','stone','#6a645c',(.7,2.35,-.35),(.36,.9,.36),bv=.03)
+    wallb('phsf',2.2,2.0,1.3,'#8f9a86');roof('phsf',2.2,2.0,1.3,1.15,Hy);front('phsf',2.0,.5,c='#3a5a4a');win('phsf',-.5,.8,1.02);lathe('phsf','matte','#6b4a2a',[(0,.22),(.2,.27),(.5,.27),(.7,.22)],at=(-1.3,0,.9),n=16)
+    wallb('phal',3.2,2.4,2.2,'#b0a288');roof('phal',3.2,2.4,2.2,1.3,('#3a4a5a','#33424f','#465868'));front('phal',2.4,0,.9,1.45);
+    for x in(-1.05,1.05):win('phal',x,1.0,1.22,.5);win('phal',x*.62,1.8,1.22,.4)
+    box('phal','matte','#8c1418',(0,2.05,1.26),(.5,.8,.03));box('phal','stone','#6a645c',(0,.08,1.45),(1.3,.16,.5),bv=.03)
+    for x in(-.55,.55):
+        for z in(-.55,.55):tube('pbel','wood','#4a3020',[(x*1.25,0,z*1.25,.09),(x,2.7,z,.07)],7)
+    for y in(.8,1.7):
+        for z in(-1,1):box('pbel','wood','#4a3020',(0,y,z*.62),(1.3,.1,.08),bv=.01);box('pbel','wood','#4a3020',(z*.62,y,0),(.08,.1,1.3),bv=.01)
+    roof('pbel',1.2,1.3,2.75,.7,T,4);lathe('pbel','metal','#c9973a',[(1.95,.36),(1.98,.35),(2.1,.27),(2.35,.22),(2.45,.16),(2.5,.02)],n=24);ell('pbel','metal','#5a4a20',(0,1.93,0),(.07,.07,.07),seg=8)
+    for i in range(60):
+        a,r=random.random()*6.28,random.random()**.7*1.35;q=random.random();y=.12+.28*(1.35-r)*random.random()
+        if q<.45:box('prub','stone',random.choice(('#6a645c','#847c70','#a89a80')),(r*cos(a),y,r*sin(a)*.85),(random.uniform(.2,.5),random.uniform(.12,.3),random.uniform(.2,.4)),(random.random()*2,random.random()*6,random.random()*2),bv=.02)
+        elif q<.75:box('prub','wood','#2a1a10',(r*cos(a),y+.1,r*sin(a)*.85),(random.uniform(.7,1.5),.12,.14),(random.uniform(-.5,.5),random.random()*6,random.uniform(-.5,.5)),bv=.01)
+        else:box('prub','matte',random.choice(T),(r*cos(a),y+.04,r*sin(a)*.85),(.3,.05,.3),(random.uniform(-.6,.6),random.random()*6,random.uniform(-.6,.6)),bv=.008)
+    return{k:(0,0,0)for k in('phse','phsf','phal','pbel','prub')}
 D={}
 SKN={rgb(h).tobytes()for h in(C0,)}
 def fin(n,pv):
@@ -249,7 +296,7 @@ def fin(n,pv):
         if'C'in q:q['C']=[c*.75 for c in q['C']]
         if q['k']=='matte'and len(q['V'])>40:q['k']='cloth'
     real.finish(n,pv,D,0)
-ALL=('war','arc','mag','heal','scr','doc','boss','kni','gear','thf','bar','hun','kam','the','per','her','ody','props');ONLY=sys.argv[1:]
+ALL=('war','arc','mag','heal','scr','doc','boss','kni','gear','thf','bar','hun','kam','the','per','her','ody','props','vil','vig','houses');ONLY=sys.argv[1:]
 if ONLY:D.update(json.load(open('heroes.json')))
 for n in ONLY or ALL:
     bpy.ops.wm.read_factory_settings(use_empty=True);random.seed(3);P.clear();mon.BASE[0]=0

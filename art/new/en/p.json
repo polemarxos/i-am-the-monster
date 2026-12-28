@@ -1,0 +1,278 @@
+[
+[
+"Γέμισε",
+"Full"
+],
+[
+"Το χωριό θυμάται: ",
+"The village remembers: "
+],
+[
+" (πολύ καλά)",
+" (very well)"
+],
+[
+". Για τη φήμη σου παίρνεις ${n*15}% πιο πολλά κόκαλα.",
+". Your fame gives you ${n*15}% more bones."
+],
+[
+"Βαθμός τρόμου ",
+"Terror rank "
+],
+[
+", και όλα τα προηγούμενα",
+", plus everything before"
+],
+[
+"Μια νίκη ανοίγει τον επόμενο",
+"Win once to open the next"
+],
+[
+"<span>Επίπεδο ${l}",
+"<span>Level ${l}"
+],
+[
+"Ικανότητες${p>0",
+"Skills${p>0"
+],
+[
+"Βαθμός 10 ✓",
+"Rank 10 ✓"
+],
+[
+"'Βαθμός '",
+"'Rank '"
+],
+[
+"'Ως '",
+"'Up to '"
+],
+[
+"' από 8'",
+"' of 8'"
+],
+[
+"'Νέο'",
+"'New'"
+],
+[
+"'Έγινε'",
+"'Done'"
+],
+[
+"Επιτεύγματα ",
+"Achievements "
+],
+[
+"} από 10<",
+"} of 10<"
+],
+[
+"Η Φωνή του Χωριού",
+"The Village Voice"
+],
+[
+"Το χωριό παραδίνεται!",
+"The village surrenders!"
+],
+[
+"Νικήσαμε το τέρας!",
+"We beat the monster!"
+],
+[
+"Ο Εκλεκτός έπεσε και το χωριό αποφάσισε να σου στέλνει γλυκά κάθε Κυριακή.",
+"The Chosen One fell, and the village decided to send you cakes every Sunday."
+],
+[
+"'Άντεξες '+",
+"(bn>7?'':'You lasted ')+"
+],
+[
+"'μία παρέα'",
+"'one party'"
+],
+[
+"bn+' παρέες'",
+"bn+' parties'"
+],
+[
+"' από τις 8.'",
+"' out of 8.'"
+],
+[
+"Έφαγες ${G.tot} ήρωες σε ",
+"You ate ${G.tot} heroes in "
+],
+[
+"Έφαγες ${G.tot} σε ",
+"You ate ${G.tot} in "
+],
+[
+"</b> για τη φωλιά. Έχεις ${sv.bones}.",
+"</b> for the lair. You have ${sv.bones}."
+],
+[
+"<b>Επίπεδο ${G.lv1}!</b> Έχεις ",
+"<b>Level ${G.lv1}!</b> You have "
+],
+[
+"'έναν πόντο'",
+"'one point'"
+],
+[
+"ptsOf(G.mon)+' πόντους'",
+"ptsOf(G.mon)+' points'"
+],
+[
+"} για ικανότητες.",
+"} to spend on skills."
+],
+[
+"Το τέρας είναι στο επίπεδο 20.",
+"The monster is at level 20."
+],
+[
+"Επίπεδο ${G.lv1}. Θέλεις λίγη εμπειρία ακόμα για το ${G.lv1+1}.",
+"Level ${G.lv1}. A little more experience until ${G.lv1+1}."
+],
+[
+"`Επίπεδο ${G.lv1}.`",
+"`Level ${G.lv1}.`"
+],
+[
+"Άνοιξε ο βαθμός τρόμου ",
+"New terror rank open: "
+],
+[
+"Βαθμός 10! Δεν έχει πιο πάνω.",
+"Rank 10! There is nothing higher."
+],
+[
+"Το χωριό θα θυμάται: ",
+"The village will remember: "
+],
+[
+". Αν παίξεις με άλλο τέρας, το ξεχνάει σιγά σιγά.",
+". If you play another monster, it slowly forgets."
+],
+[
+"Το χωριό δεν έμαθε κάτι που να θυμάται.",
+"The village learned nothing worth remembering."
+],
+[
+">Πάλι<",
+">Again<"
+],
+[
+"'Πάλι'",
+"'Again'"
+],
+[
+"Στο επόμενο",
+"On to the next"
+],
+[
+"<b>Ικανότητες</b><span>Έχεις πόντους να δώσεις",
+"<b>Skills</b><span>You have points to spend"
+],
+[
+"Φωλιά και τέρατα",
+"Lair and monsters"
+],
+[
+"Ξόδεψε τα κόκαλά σου",
+"Spend your bones"
+],
+[
+"Πίσω στη φωλιά",
+"Back to the lair"
+],
+[
+"Τέρατα, φωλιά και παρέες ηρώων",
+"Monsters, lair and hero parties"
+],
+[
+"Δεν υπάρχει πια χωριό",
+"There is no village anymore"
+],
+[
+"Το χωριό άντεξε!",
+"The village held out!"
+],
+[
+"Αυτό είναι το τελευταίο φύλλο της εφημερίδας για τους κατοίκους: ",
+"This is the last issue of the paper for the people of "
+],
+[
+". Τα γραφεία μας κάηκαν.",
+". Our offices burned down."
+],
+[
+"'Γκρέμισες '+n+' από τα 8 κτίρια. Οι κάτοικοι χτίζουν πιο χοντρούς τοίχους.'",
+"'You tore down '+n+' of the 8 buildings. The villagers are building thicker walls.'"
+],
+[
+"Κανείς δεν έμεινε να θυμάται πώς πολεμάς. Επόμενο: ",
+"No one is left to remember how you fight. Next: "
+],
+[
+"<b>Έρχεται ${CLS[c].n.replace('Ο ','ο ')}.</b>",
+"<b>${CLS[c].n} is coming.</b>"
+],
+[
+"(G.sworn.c=='heal'?'Η ':'Ο ')+",
+"''+"
+],
+[
+"</b> γλίτωσε με μια ουλή και ορκίστηκε να γυρίσει.",
+"</b> got away with a scar and swore to come back."
+],
+[
+"Λένε πως μαζί τους έρχεται <b>${(sv.ret.c=='heal'?'η ':'ο ')+",
+"They say someone is coming with them: <b>${''+"
+],
+[
+"</b>. Σε θυμάται.",
+"</b>, who remembers you."
+],
+[
+"Διάλεξε μετάλλαξη",
+"Choose a mutation"
+],
+[
+"Ένας γύρισε και τα είπε όλα",
+"One came back and told everything"
+],
+[
+"'Γύρισαν '+r.esc+' και τα είπαν όλα'",
+"r.esc+' came back and told everything'"
+],
+[
+", αλλά μάλλον τα μπέρδεψαν",
+", but probably got it mixed up"
+],
+[
+". Οι επόμενοι αγόρασαν ",
+". The next ones bought "
+],
+[
+"' και '",
+"' and '"
+],
+[
+"Ο κατάσκοπος λέει:",
+"The spy says:"
+],
+[
+"'Φοράνε: '",
+"'Wearing: '"
+],
+[
+"Δεν φοράνε τίποτα ιδιαίτερο.",
+"Wearing nothing special."
+],
+[
+"Οργή",
+"Rage"
+]
+]
