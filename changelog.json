@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.17.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "New main menu: see your whole monster, and switch with the arrows or a swipe",
+   "All 24 monsters on one screen, with pictures",
+   "One new look for every screen, plus settings for sound, voices, blood and language",
+   "The door and traps no longer show in front of the gods, and a severed hand no longer comes back"
+  ],
+  "changes_el": [
+   "Νέο κεντρικό μενού: βλέπεις ολόκληρο το τέρας σου, και αλλάζεις με τα βελάκια ή με σύρσιμο",
+   "Και τα 24 τέρατα σε μία οθόνη με εικόνες",
+   "Νέα, ίδια εμφάνιση σε όλες τις οθόνες, και ρυθμίσεις για ήχο, φωνές, αίμα και γλώσσα",
+   "Η πόρτα και οι παγίδες δεν φαίνονται πια μπροστά στους θεούς, και το κομμένο χέρι δεν ξαναεμφανίζεται"
+  ]
+ },
+ {
   "version": "0.16.0-beta",
   "date": "2026-12-28",
   "changes": [

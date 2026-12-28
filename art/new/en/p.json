@@ -686,5 +686,25 @@
 [
 "'Στο μενού'",
 "'To the menu'"
+],
+[
+", επίπεδο ${fl}</b><br>Τάισμα: ανεβαίνει ένα επίπεδο",
+", level ${fl}</b><br>Feeding: gain one level"
+],
+[
+", φυλακισμένο",
+", imprisoned"
+],
+[
+"replace(/^Το /,'')",
+"replace(/^The /,'')"
+],
+[
+"${dn} από ${A_.length}",
+"${dn} of ${A_.length}"
+],
+[
+"'Επίπεδο '+lvOf",
+"'Level '+lvOf"
 ]
 ]

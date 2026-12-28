@@ -20,9 +20,9 @@ def f(g):
         e=g.evaluate("n=>{const e=document.getElementById(n);return Math.round(e.scrollHeight-e.clientHeight-e.scrollTop)}",n)
         print(n,'κυλάει',round(r[0]),'μετά από ένα σύρσιμο',round(a),'υπόλοιπο',e,'ΟΚ' if r[0]<3 or (a>5 and e<3) else 'ΟΧΙ');g.screenshot(path='tmp.png');ims.append(Image.open('tmp.png').convert('RGB'))
     ck=lambda i:f"document.getElementById('{i}').click()"
-    go('menu','', '#mons button');go('menu','','.two button,#rankb,#lvb');go('tree',ck('lvb'),'#trl button');go('nest',ck('nestb'),'button');go('dung',ck('start'),'.dg');go('miss',ck('missb'),'.ms');go('story',ck('stob'),'button');go('myth',ck('mythb'),'p')
+    go('ros',ck('monb'),'#mons button');go('sett',ck('setb'),'.tg');go('tree',ck('lvb'),'#trl button');go('nest',ck('nestb'),'button');go('dung',ck('start'),'.dg');go('miss',ck('missb'),'.ms');go('story',ck('stob'),'button');go('myth',ck('mythb'),'p')
     print(g.evaluate('JSON.stringify(sv.tr||{})'),'πόντοι ίδιοι:',tr0==g.evaluate("JSON.stringify(sv.tr||{})"))
-    w,h=ims[0].size;o=Image.new('RGB',(7*w,h))
+    w,h=ims[0].size;o=Image.new('RGB',(8*w,h))
     for i,m in enumerate(ims):o.paste(m,(i*w,0))
     o.save('/tmp/scroll.png')
 run(f,(395,int(sys.argv[2]) if len(sys.argv)>2 else 620),1,P)
