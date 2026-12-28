@@ -129,3 +129,10 @@ r("['war','arc','war','arc'],'x2'","['war','arc','war'],'x2'")
 r(".concat(r>4?['war','arc','thf']:['war','arc'])",".concat(r>5?['war','arc']:['war'])")
 r("['the','arc'],'b'","['the'],'b'")
 r("</style>","#dgl .dg h3{border:0!important;padding:0!important;top:70px}#dgl .dg p{font:400 15px/1.35 'Sofia Sans',sans-serif}#dgl .dg p.w{font-size:15.5px}#dgl .dg em,#dgl .dg b{font-weight:800}#dung #rankb{min-height:64px}\n</style>")
+# το χωριστό «Χωριό» έφυγε από το μενού: το κάνει ο χάρτης
+r('<button class="go vb" id="vilb">','<button class="go vb" id="vilb" hidden style="display:none">')
+r("</style>","#menu .two #nestb{grid-column:1/3}\n</style>")
+r("if(G.vil&&WM[n][0]=='v')sm().v++;","if(G.vil&&WM[n][0]=='v'){sm().v++;st('vil')}")
+# η Μήδεια κουράζεται: κάθε γιατρειά είναι πιο αδύναμη, αλλιώς μια μεγάλη παρέα δεν πέφτει ποτέ
+r("if(k=='cure'){for(const o of L)if(!o.dead&&o.wait<=0){o.hp=Math.min(o.max,o.hp+o.max*(o===h?.08:.35));","if(k=='cure'){const f=Math.pow(.6,h.cu=(h.cu||0)+1)/.6;for(const o of L)if(!o.dead&&o.wait<=0){o.hp=Math.min(o.max,o.hp+o.max*(o===h?.08:.35)*f);")
+r("if(k=='call'){const n=","if(k=='call'&&(h.cl=(h.cl||0)+1)<6){const n=")

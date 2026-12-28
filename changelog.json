@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.12.1-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Simpler menu: Village is gone, since the world map does the same job. Its achievements now count on the map.",
+   "Fixed: fights against Medea in a large party could go on forever. Her healing gets weaker each time, and leaders can call for help only five times."
+  ],
+  "changes_el": [
+   "Πιο καθαρό μενού: το «Χωριό» έφυγε, αφού το ίδιο κάνει ο χάρτης. Τα επιτεύγματά του μετράνε πια από εκεί.",
+   "Διορθώθηκε: με τη Μήδεια σε μεγάλη παρέα η μάχη μπορούσε να μην τελειώνει ποτέ. Η γιατρειά της αδυνατίζει κάθε φορά, και οι αρχηγοί καλούν βοήθεια ως πέντε φορές."
+  ]
+ },
+ {
   "version": "0.12.0-beta",
   "date": "2026-12-28",
   "changes": [
