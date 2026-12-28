@@ -630,5 +630,13 @@
 [
 "Νομίζουν ότι σε ξεπέρασαν. Οι επόμενοι θα είναι λίγο πιο εύκολοι.",
 "They think they have you figured out. The next ones will be a little easier."
+],
+[
+"`Κατάρες: ${L.length}, +${skN(L.length)} στη νίκη`",
+"`Curses: ${L.length}, +${skN(L.length)} for a win`"
+],
+[
+"<em>+1 κρανίο</em>",
+"<em>+1 skull</em>"
 ]
 ]

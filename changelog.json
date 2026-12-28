@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.15.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Leaders have a second phase: at half health all 22 of them change, with two new tricks each. Heracles tries to grab you, Zetes pulls you in, Perseus leaps three times.",
+   "Curses: pick up to eight handicaps before a dungeon. Each one gives one more skull for a win."
+  ],
+  "changes_el": [
+   "Οι αρχηγοί έχουν δεύτερη φάση: στα μισά της ζωής τους αλλάζουν και οι 22, με δύο νέα κόλπα ο καθένας. Ο Ηρακλής θέλει να σε πιάσει, ο Ζήτης σε τραβάει κοντά του, ο Περσέας πηδάει τρεις φορές.",
+   "Κατάρες: διάλεξε ως οκτώ δυσκολίες πριν από ένα μπουντρούμι. Κάθε μία δίνει ένα κρανίο παραπάνω στη νίκη."
+  ]
+ },
+ {
   "version": "0.14.1-beta",
   "date": "2026-12-28",
   "changes": [
