@@ -1,5 +1,23 @@
 [
  {
+  "version": "0.9.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "16 new final bosses from the myths: every monster now meets its own hero, from Beowulf and Momotaro to Medea and William Tell. Each has two tricks and its own voice.",
+   "Story mode: five chapters for every monster, 120 in all, taken from its myth.",
+   "Castle attack: every fifth village is a castle with towers, a gate and a King.",
+   "Your monster visibly grows at levels 5, 10, 15 and 20.",
+   "Weather in every place, and it affects the fight. Statistics for every monster."
+  ],
+  "changes_el": [
+   "16 νέοι τελικοί αρχηγοί από τους μύθους: κάθε τέρας έχει τον δικό του ήρωα, από τον Μπέογουλφ και τον Μομοτάρο ως τη Μήδεια και τον Διγενή. Ο καθένας με δύο κόλπα και δική του φωνή.",
+   "Ιστορία: πέντε κεφάλαια για κάθε τέρας, 120 συνολικά, βγαλμένα από τον μύθο του.",
+   "Επίθεση στο κάστρο: κάθε πέμπτο χωριό είναι κάστρο με πύργους, πύλη και Βασιλιά.",
+   "Το τέρας σου μεγαλώνει και φαίνεται, στα επίπεδα 5, 10, 15 και 20.",
+   "Καιρός σε κάθε τόπο, που αλλάζει τη μάχη. Στατιστικά για κάθε τέρας."
+  ]
+ },
+ {
   "version": "0.8.0-beta",
   "date": "2026-12-28",
   "changes": [

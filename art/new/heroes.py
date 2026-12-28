@@ -289,6 +289,8 @@ def houses():
     return{k:(0,0,0)for k in('phse','phsf','phal','pbel','prub')}
 D={}
 SKN={rgb(h).tobytes()for h in(C0,)}
+from math import sqrt
+exec(open('/home/claude/gfx/heroes2.py').read())
 def fin(n,pv):
     for q in P:
         if q['k']=='glow':continue
@@ -296,7 +298,7 @@ def fin(n,pv):
         if'C'in q:q['C']=[c*.75 for c in q['C']]
         if q['k']=='matte'and len(q['V'])>40:q['k']='cloth'
     real.finish(n,pv,D,0)
-ALL=('war','arc','mag','heal','scr','doc','boss','kni','gear','thf','bar','hun','kam','the','per','her','ody','props','vil','vig','houses');ONLY=sys.argv[1:]
+ALL=('war','arc','mag','heal','scr','doc','boss','kni','gear','thf','bar','hun','kam','the','per','her','ody','props','vil','vig','houses','dig','zet','mdi','vid','bru','mom','rai','zho','ros','stn','iva','hei','unp','beo','tel','gsr','bas','castle');ONLY=sys.argv[1:]
 if ONLY:D.update(json.load(open('heroes.json')))
 for n in ONLY or ALL:
     bpy.ops.wm.read_factory_settings(use_empty=True);random.seed(3);P.clear();mon.BASE[0]=0

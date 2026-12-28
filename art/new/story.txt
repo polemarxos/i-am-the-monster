@@ -1,0 +1,144 @@
+#drak
+Κάτω από το κρεβάτι~Δύο αδέρφια πήραν φακό και κατέβηκαν να δουν τι κάνει θόρυβο. Εσύ κάνεις θόρυβο.~wwa~k~Under the bed~Two brothers took a torch and came down to see what's making the noise. You are making the noise.
+Σβήσε το φως~Έφεραν μάγο για να φωτίσει το μπουντρούμι. Κανείς δεν πρέπει να δει πώς μοιάζεις.~wmaa~n w:dar~Lights out~They brought a mage to light up the dungeon. No one must see what you look like.
+Κανείς δεν θα σε πιστέψει~Ένας γραφιάς ορκίστηκε να γράψει την αλήθεια. Δύο άλλοι τον κρατάνε από το χέρι.~swws~n~No one will believe you~A scribe has sworn to write the truth. Two others are holding his hand.
+Εφιάλτης~Κοιμούνται όλοι μαζί στον διάδρομο, για ασφάλεια. Ξύπνησέ τους έναν έναν.~wwhatw~x3~Nightmare~They all sleep in the corridor together, to be safe. Wake them one by one.
+Το τέρας είναι αλήθεια~Ο Εκλεκτός λέει ότι δεν υπάρχεις. Απόψε θα αλλάξει γνώμη.~Xwa~b~The monster is real~The Chosen One says you don't exist. Tonight he will change his mind.
+#mino
+Το πρώτο καράβι~Από την Αθήνα ήρθαν επτά νέοι. Δεν τους είπαν γιατί.~wwwa~k~The first ship~Seven young people came from Athens. Nobody told them why.
+Χωρίς άκρη~Ο Δαίδαλος έφτιαξε στροφές που δεν τελειώνουν. Φρόντισε να μη βρει κανείς την πόρτα.~wawat~n~No way out~Daedalus built turns that never end. Make sure no one finds the door.
+Κόκκινο πανί~Κάποιος φόρεσε κόκκινα. Κάρφωσέ τους με τα κέρατα.~wwuaw~acharge3~Red rag~Someone wore red. Get them with your horns.
+Μαύρα πανιά~Το δεύτερο καράβι έφερε και γιατρό και βάρδο. Έμαθαν να έρχονται έτοιμοι.~wwhabw~q70~Black sails~The second ship brought a healer and a bard. They've learned to come prepared.
+Ο μίτος~Ένας κρατάει μια κόκκινη κλωστή. Αν τον αφήσεις, θα βρει τον δρόμο.~Xwwa~b~The thread~One of them is holding a red thread. Leave him alone and he'll find the way.
+#medu
+Ήσουν όμορφη~Ήρθαν να σε δουν από κοντά. Τουλάχιστον θα τους μείνει.~wwa~k~You were beautiful~They came to see you up close. At least it will stay with them.
+Κήπος~Ο κήπος του ναού θέλει κι άλλα αγάλματα.~wwaaw~afire3~Garden~The temple garden needs a few more statues.
+Με κλειστά μάτια~Έδεσαν μαντίλια στα μάτια τους. Τα φίδια δεν χρειάζονται μάτια.~wuwaw~aclaw3~Eyes shut~They tied scarves over their eyes. The snakes don't need eyes.
+Οι αδελφές σου κοιμούνται~Κάνε ησυχία και μην αφήσεις κανέναν να φύγει.~awthaw~n~Your sisters are asleep~Keep it quiet and let no one leave.
+Ο καθρέφτης~Κάποιος πετάει με σανδάλια που έχουν φτερά και δεν σε κοιτάει ποτέ.~Xaaw~b~The mirror~Someone flies on winged sandals and never looks at you.
+#cycl
+Τυρί~Μπήκαν στη σπηλιά και έφαγαν το τυρί σου. Χωρίς να ρωτήσουν.~wwt~k~Cheese~They came into your cave and ate your cheese. Without asking.
+Κλείσε τον βράχο~Θέλουν να φύγουν. Η πόρτα είναι βράχος, και ο βράχος είναι δικός σου.~waaww~n~Shut the boulder~They want to leave. The door is a boulder, and the boulder is yours.
+Δύο δύο~Βραδινό. Όπως πάντα, σε ζευγάρια.~wwaawh~afire3~Two by two~Dinner. In pairs, as always.
+Βράχια στη θάλασσα~Ένα καράβι φεύγει. Σημάδεψε με το αυτί.~aaaww~q60~Rocks at sea~A ship is leaving. Aim by ear.
+Ο Κανένας~Κέρασε κρασί και είπε ένα παράξενο όνομα. Μην πιεις.~Xwwt~b~Nobody~He offered wine and told you a strange name. Don't drink.
+#kali
+Η πρώτη νύχτα~Χριστούγεννα. Ανέβηκες από κάτω και μυρίζει λουκουμάδες.~www~k~The first night~Christmas. You came up from below and it smells of doughnuts.
+Λάδια στο πάτωμα~Κάποιος άφησε το τηγάνι στη φωτιά. Κρίμα να πάει χαμένο.~wwawt~astomp2~Oil on the floor~Someone left the pan on the stove. A shame to waste it.
+Τα κάλαντα~Ήρθε βάρδος να πει τα κάλαντα. Δεν τα λέει καλά.~bwwah~k~Carols~A bard has come to sing carols. He isn't very good.
+Δώδεκα μέρες~Όλο το χωριό σε κυνηγάει με δαυλούς. Άντεξε ως το πρωί.~wwaauwh~t60~Twelve days~The whole village is after you with torches. Hold out until morning.
+Ως τα Φώτα~Τους έστειλαν τον φύλακα των συνόρων. Αύριο φεύγεις, απόψε όχι.~Xwwa~b~Until Epiphany~They sent the guardian of the border. You leave tomorrow, not tonight.
+#harp
+Το τραπέζι του Φινέα~Ένας τυφλός μάντης κάθισε να φάει. Μαζί του έφεραν φρουρούς.~wwa~k~The table of Phineus~A blind seer has sat down to eat. This time they brought guards.
+Τίποτα δεν μένει~Άρπαξέ τους τα πάντα, και τους ίδιους.~wawtw~afire2~Nothing is left~Snatch everything they have, and them too.
+Ρεύμα~Φυσάει. Επιτέλους ο καιρός σού κάνει το χατίρι.~aauaw~n w:win~Draught~The wind is up. At last the weather is on your side.
+Φτερά παντού~Έφεραν δίχτυα για πουλιά. Προσβλητικό.~uuwawh~k~Feathers everywhere~They brought nets for birds. How insulting.
+Οι γιοι του Βοριά~Κάποιος άλλος πετάει στον ουρανό σου.~Xaaw~b~Sons of the North Wind~Someone else is flying in your sky.
+#chup
+Κάτι έφαγε τις κατσίκες~Οι βοσκοί φυλάνε το κοπάδι με φακούς. Σβήνουν εύκολα.~www~k~Something ate the goats~The herders guard the flock with torches. They go out easily.
+Θολή φωτογραφία~Ένας θέλει να σε ζωγραφίσει για την εφημερίδα. Να μην προλάβει.~swwa~n~Blurry photo~Someone wants to draw you for the newspaper. Don't give him time.
+Ως την τελευταία σταγόνα~Διψάς. Πάρε από πολλούς, λίγο λίγο.~wwawh~x3~To the last drop~You're thirsty. Take from many, a little at a time.
+Κυνηγοί με σκυλιά~Κλείσε τους μέσα στην ομίχλη. Εσύ βλέπεις, αυτοί όχι.~uuwaaw~k w:fog~Hunters with dogs~Trap them in the fog. You can see, they can't.
+Μπάλα για δύο~Ένας παίχτης που κέρδισε τον Κάτω Κόσμο θέλει και αυτόν τον αγώνα.~Xaww~b~A game for two~A player who beat the underworld wants to win this match too.
+#cerb
+Καλός σκύλος~Όποιος μπαίνει, μπαίνει. Κανείς δεν είπε ότι φεύγει.~wwwa~n~Good dog~Anyone may come in. No one said anything about leaving.
+Πίτα με μέλι~Έφεραν γλυκό για να σε ξεγελάσουν. Ένα γλυκό, τρία κεφάλια.~twwt~k~Honey cake~They brought a cake to trick you. One cake, three heads.
+Τρία κεφάλια, τρεις δουλειές~Ένα κεφάλι για τον καθένα.~wawhaw~x3~Three heads, three jobs~One head for each of them.
+Η λύρα~Ένας βάρδος λέει ότι θα σε κοιμίσει. Το έχουν ξανακάνει, δεν θα ξαναγίνει.~bwwaah~q60~The lyre~A bard says he'll put you to sleep. It worked once. Never again.
+Ο δωδέκατος~Κάποιος θέλει να σε βγάλει βόλτα. Χωρίς λουρί.~Xwwa~b~The twelfth~Someone wants to take you for a walk. Without a leash.
+#nemea
+Χρυσή προβιά~Κάποιος θέλει να σε κάνει χαλί.~wwa~k~Golden pelt~Someone wants to turn you into a rug.
+Βέλη που σπάνε~Έφεραν μόνο τοξότες. Άσ’ τους να ρίχνουν.~aaaaw~k~Broken arrows~They only brought archers. Let them shoot.
+Δύο πόρτες~Η σπηλιά σου έχει δύο εισόδους. Φύλαξέ τες και τις δύο.~wtwaw~n~Two doors~Your cave has two entrances. Guard them both.
+Βασιλιάς~Βρυχήσου. Να σε ακούσουν ως την Κόρινθο.~wwuahw~afire2~King~Roar. Let them hear you in Corinth.
+Με τα χέρια~Πέταξε το ρόπαλο και σήκωσε τα μανίκια.~Xwww~b~Bare hands~He has thrown away his club and rolled up his sleeves.
+#yeti
+Πατημασιές~Ακολουθούν τα ίχνη σου. Σε λίγο θα τα φτάσουν.~wwa~k~Footprints~They're following your tracks. Soon they'll reach the end of them.
+Χιονοθύελλα~Χιονίζει, και δεν έφεραν γάντια.~wawaw~k w:sno~Blizzard~It's snowing, and they forgot their gloves.
+Λάθος μετάφραση~Ο δημοσιογράφος σε έγραψε «χιονάνθρωπο». Ζήτα διόρθωση.~swwas~n~Lost in translation~The reporter called you a “snowman”. Ask for a correction.
+Χιονοπόλεμος~Πάρε καλό σημάδι.~wwaauh~afire3~Snowball fight~Take good aim.
+Στέγη του κόσμου~Ένας βασιλιάς ανέβηκε με σημαίες. Τραγουδάει κιόλας.~Xwaw~b~Roof of the world~A king has climbed up with flags. He's singing, too.
+#golem
+Από πηλό~Ξύπνησες. Στο μέτωπό σου γράφει μια λέξη, και στην πόρτα χτυπάνε.~www~k~Made of clay~You wake up. There is a word on your forehead and a knock at the door.
+Στην πύλη~Κανείς δεν περνάει. Αυτή είναι η εντολή.~wwaaw~n~At the gate~No one passes. That is the order.
+Βαριά βήματα~Ο δρόμος είναι στενός. Εσύ δεν είσαι.~wwtwa~astomp3~Heavy steps~The street is narrow. You are not.
+Λάθος γράμμα~Κάποιος προσπαθεί να σβήσει τη λέξη. Άντεξε.~wmahwwu~t60~Wrong letter~Someone is trying to erase the word. Hold on.
+Ο ιππότης της γέφυρας~Ήρθε με μαγικό σπαθί. Το λιοντάρι περιμένει έξω.~Xwwa~b~The knight of the bridge~He came with a magic sword. The lion is waiting outside.
+#kram
+Πέμπτη Δεκεμβρίου~Η λίστα είναι μεγάλη. Ξεκίνα από την αρχή.~wwt~k~The fifth of December~It's a long list. Start at the top.
+Ήσουν καλός;~Κανείς τους δεν ήταν.~wwaww~afire2~Were you good?~None of them were.
+Κουδούνια~Σε ακούνε πριν σε δουν. Έτσι πρέπει.~wahaw~k w:dar~Bells~They hear you before they see you. As it should be.
+Στο καλάθι~Χωράει έξι. Τους μέτρησες.~wwatuw~n~Into the basket~It holds six. You've counted them.
+Το μήλο~Ένας με βαλλίστρα λέει ότι δεν αστοχεί ποτέ.~Xaaw~b~The apple~A man with a crossbow says he never misses.
+#talos
+Τρεις γύροι τη μέρα~Ένα ξένο καράβι έδεσε στην ακτή σου.~wwa~k~Three laps a day~A foreign ship has moored on your shore.
+Πυρωμένος~Μπήκες στη φωτιά ως το κόκκινο. Τώρα θέλεις αγκαλιά.~wwaww~afire2~Red hot~You stood in the fire until you glowed. Now you want a hug.
+Βράχια στα καράβια~Θέλουν να φύγουν με τη βάρκα. Μην τους αφήσεις.~awawt~n~Rocks at ships~They want to leave by boat. Don't let them.
+Όλη την ακτή~Αποβίβασαν ολόκληρο στόλο.~wwwaahu~q80~The whole shore~They've landed an entire fleet.
+Το καρφί~Μια μάγισσα κοιτάζει τον αστράγαλό σου και χαμογελάει.~Xwwa~b~The nail~A sorceress is looking at your ankle and smiling.
+#joro
+Ο καταρράκτης~Ένας ταξιδιώτης άκουσε μουσική. Έφερε και τους φίλους του.~wwa~k~The waterfall~A traveller heard music. He brought his friends.
+Μεταξωτό φόρεμα~Δέσε τους καλά. Να μη χαλάσει το σχέδιο.~wwaaw~afire2~Silk dress~Tie them tight. Don't spoil the pattern.
+Τετρακόσια χρόνια~Τόσο περίμενες. Λίγοι ακόμα δεν πειράζουν.~wtwahw~n~Four hundred years~You've waited this long. A few more won't hurt.
+Βροχή στο ιερό~Οι ιστοί σου στάζουν. Δεν βλέπουν πού πατάνε.~wuaawh~k w:rai_~Rain at the shrine~Your webs are dripping. They can't see where they step.
+Ο σαμουράι~Αυτός δεν ήρθε για τη μουσική.~Xaaw~b~The samurai~This one didn't come for the music.
+#oni
+Η γιορτή~Έπινες ήσυχα και σου χτύπησαν την πόρτα.~wwa~k~The party~You were drinking quietly and they knocked on your door.
+Φασόλια~Σου πετάνε φασόλια και φωνάζουν «έξω». Πέτα κάτι κι εσύ.~awaww~afire3~Beans~They throw beans at you and shout “out”. Throw something back.
+Κόκκινο πρόσωπο~Θύμωσες. Σπάσε ό,τι βρεις.~wwtaw~p4~Red face~You're angry. Break whatever you find.
+Οι πύλες της κόλασης~Βάρδια στην πύλη. Κανείς δεν το σκάει.~wwaahw~n~The gates of hell~You're on duty at the gate. No one gets away.
+Το ροδάκινο~Ένα ροδάκινο κατέβηκε το ποτάμι. Μέσα είχε μπελά.~Xwa~b~The peach~A peach came down the river. There was trouble inside.
+#fenr
+Κορδέλα~Σου λένε ότι είναι παιχνίδι. Έχουν μια κορδέλα.~wwa~k~Ribbon~They tell you it's a game. They have a ribbon.
+Το χέρι~Έβαλε το χέρι του στο στόμα σου για εγγύηση. Κακή ιδέα.~wwaww~aclaw3~The hand~He put his hand in your mouth as a guarantee. Bad idea.
+Κυνήγι~Τρέχουν. Σου αρέσει όταν τρέχουν.~tatwa~n~Hunt~They're running. You like it when they run.
+Τρεις χειμώνες~Τρεις χειμώνες χωρίς καλοκαίρι. Αυτός είναι ο πρώτος.~wwauhw~k w:sno~Three winters~Three winters without a summer. This is the first.
+Το χοντρό παπούτσι~Κάποιος μάζευε δέρμα χρόνια ολόκληρα για ένα παπούτσι. Για σένα.~Xwww~b~The thick shoe~Someone spent years collecting leather for one shoe. For you.
+#hydra
+Βάλτος~Κατέβηκαν στο νερό με σπαθιά.~www~k~Swamp~They waded into the water with swords.
+Δύο στη θέση του~Έκοψαν ένα κεφάλι και το πανηγυρίζουν. Μέτρα πάλι.~wwaww~x2~Two in its place~They cut off one head and they're cheering. Count again.
+Μην αναπνέεις~Η ανάσα σου φτάνει. Χρησιμοποίησέ τη.~waaww~afire3~Don't breathe~Your breath is enough. Use it.
+Ο κάβουρας~Ένας κάβουρας ήρθε να βοηθήσει. Τον πάτησαν. Εκδικήσου.~wwahtw~q70~The crab~A crab came to help. They stepped on it. Take revenge.
+Δαυλοί~Έφερε τον ανιψιό του και φωτιά.~Xkwa~b~Torches~He brought his nephew, and fire.
+#nian
+Παραμονή~Ένας χρόνος νηστεία. Και να το χωριό.~www~k~New Year's Eve~A year of fasting. And there's the village.
+Κόκκινα φανάρια~Κρέμασαν κόκκινα και φωνάζουν. Κάνε ότι δεν σε νοιάζει.~wwbaw~k~Red lanterns~They've hung red lanterns and they're shouting. Pretend you don't care.
+Κροτίδες~Έφεραν μπαρούτι. Στείλ’ τους το πίσω.~kwwka~k~Firecrackers~They brought gunpowder. Send it back.
+Τραπέζι για δέκα~Κάθισαν όλοι. Κανείς να μη σηκωθεί.~wwahatw~n~Table for ten~They've all sat down. No one gets up.
+Ο κυνηγός στην πόρτα~Η ζωγραφιά στην πόρτα άνοιξε τα μάτια.~Xwaw~b~The hunter on the door~The painting on the door has opened its eyes.
+#mant
+Χαμόγελο~Από μακριά μοιάζεις με άνθρωπο. Ήρθαν πιο κοντά.~wwa~k~Smile~From afar you look human. They came closer.
+Τρεις σειρές δόντια~Ένας γιατρός ήρθε να τα μετρήσει για το βιβλίο του.~shww~n~Three rows of teeth~A doctor has come to count them for his book.
+Βροχή από καρφιά~Γέμισε η ουρά σου. Άδειασέ την.~aawww~afire3~A rain of spikes~Your tail is loaded. Empty it.
+Αμμοθύελλα~Η έρημος σηκώθηκε. Κανείς δεν βλέπει τη σκιά σου.~wutaww~k w:san~Sandstorm~The desert has risen. No one can see your shadow.
+Οκτώ άθλοι~Έχει κάνει επτά. Χρειάζεται έναν ακόμα.~Xwwa~b~Eight labours~He has done seven. He needs one more.
+#skyl
+Στενά~Το πρώτο καράβι φάνηκε. Έξι κουπιά, έξι στόματα.~wwwa~k~Strait~The first ship is in sight. Six oars, six mouths.
+Έξι~Ένας για κάθε στόμα. Μην τσακωθείτε.~wawtwa~x3~Six~One for each mouth. No fighting.
+Καταιγίδα~Η θάλασσα τους σπρώχνει κατευθείαν πάνω σου.~wwaaw~k w:sto~Storm~The sea is pushing them right to you.
+Η κατάρα της Κίρκης~Θυμάσαι πώς ήσουν. Σε θυμώνει.~mmwwah~q70~Circe's curse~You remember what you were. It makes you angry.
+Κανένας πέρασε~Αυτός είπε στους άλλους να μη μιλάνε για σένα.~Xwwa~b~Nobody passed~This one told the others to keep quiet about you.
+#ammit
+Η ζυγαριά~Η πρώτη ψυχή της βραδιάς. Η καρδιά της βαραίνει.~www~k~The scales~The first soul of the night. Her heart is heavy.
+Σαράντα δύο κριτές~Όλοι ένοχοι. Φάε τις καρδιές.~wwaaw~afire2~Forty-two judges~All of them guilty. Eat the hearts.
+Κλέφτες στον τάφο~Σκάβουν όλη νύχτα. Βρήκαν εσένα.~ttwt~n~Tomb robbers~They've been digging all night. They found you.
+Άμμος~Ο άνεμος μπαίνει στον τάφο, και μαζί του κι άλλοι.~wuwahaw~t60 w:san~Sand~The wind is getting into the tomb, and so are others.
+Το βιβλίο~Ένας πρίγκιπας διαβάζει δυνατά αυτό που δεν πρέπει.~Xaaw~b~The book~A prince is reading aloud what should not be read.
+#baba
+Χάθηκαν στο δάσος~Βρήκαν ένα σπίτι. Τι τύχη.~wwa~k~Lost in the forest~They found a house. How lucky.
+Φούρνος~Είναι ζεστός. Κρίμα να καίει άδειος.~wwaww~afire2~Oven~It's hot. A shame to leave it empty.
+Γύρνα την πλάτη στο δάσος~Σου δίνουν διαταγές. Σε ένα σπίτι.~wbtaw~acharge3~Turn your back to the forest~They're giving you orders. Giving a house orders.
+Ομίχλη στα δέντρα~Μην αφήσεις κανέναν να βρει το μονοπάτι.~wuahtw~n w:fog~Fog in the trees~Let no one find the path.
+Ο τρίτος γιος~Οι άλλοι δύο δεν γύρισαν. Αυτός έφερε λύκο.~Xuwa~b~The third son~The other two never came back. This one brought a wolf.
+#groot
+Διαμάντια~Κάποιος έσκαψε πιο βαθιά απ’ όσο έπρεπε.~wwt~k~Diamonds~Someone dug deeper than they should have.
+Δεν μοιράζομαι~Όποιος βγει, βγαίνει με γεμάτες τσέπες. Άρα δεν βγαίνει.~ttwaw~n~I don't share~Anyone who gets out leaves with full pockets. So no one gets out.
+Κοπάδι~Πάτα όπως οι ελέφαντες.~wwawaw~astomp3~Herd~Tread like the elephants do.
+Το λάθος των θεών~Ήσουν πολύ δυνατό και πολύ έξυπνο. Δείξ’ το.~wwmahwu~q90~The gods' mistake~You were too strong and too clever. Show them.
+Πολλοί τάφοι~Αυτός έχει πεθάνει πολλές φορές. Δοκίμασε κι εσύ.~Xwaw~b~Many graves~This one has died many times. Your turn to try.
+#krak
+Νησί~Έδεσαν το καράβι πάνω σου και άναψαν φωτιά.~wwa~k~Island~They moored on top of you and lit a fire.
+Μελάνι~Κάνε τη θάλασσα μαύρη.~wwaaw~astomp2~Ink~Turn the sea black.
+Κεραυνοί στα κατάρτια~Η θύελλα διαλέγει στόχους μαζί σου.~wawahw~k w:sto~Lightning on the masts~The storm is picking targets with you.
+Όλο το πλήρωμα~Καμία βάρκα δεν γυρίζει στο λιμάνι.~wtaawuw~n~The whole crew~No boat returns to harbour.
+Τραγούδι για έναν ήρωα~Γυρεύει χέρι για να το κρεμάσει στον τοίχο. Εσύ έχεις οκτώ.~Xwww~b~Song for a hero~He wants an arm to hang on the wall. You have eight.

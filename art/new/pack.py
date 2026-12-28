@@ -26,10 +26,15 @@ def img(f,q,rgba=0,sz=None):
     if f=='floor2.png':im=lava(im)
     if sz:im=im.resize(sz,Image.LANCZOS)
     o=io.BytesIO();im.save(o,'WEBP',quality=q);return'data:image/webp;base64,'+b64(o.getvalue())
+HX='dig zet mdi vid bru mom rai zho ros stn iva hei unp beo tel gsr bas'.split()
 def main(W,mons):
+    if'heroes'in mons:
+        H=json.load(open(G+'heroes.json'))
+        for k in HX:s=f'ART.M.{k}='+json.dumps(model(H[k]),separators=(',',':'))+';';open(W+f'h_{k}.js','w').write(s);print(k,len(s)//1024,end=' ')
+        open(W+'castle.js','w').write('ART.M.castle='+json.dumps(model(H['castle']),separators=(',',':'))+';');print();return
     if'base'in mons:
         H=json.load(open(G+'heroes.json'));T={k:'data:image/webp;base64,'+b64(open(G+f'tex_{k}.webp','rb').read())for k in('skin','scale','fur','stone','wood','metal','hair')}
-        s='window.ART='+json.dumps(dict(floor=[img(f'floor{i}.png',84)for i in range(3)],cam=[img(f'cam{i}.png',84,1)for i in range(3)],tex=T,M={k:model(v)for k,v in H.items()}),separators=(',',':'))+';window.ARTM={};'
+        s='window.ART='+json.dumps(dict(floor=[img(f'floor{i}.png',84)for i in range(3)],cam=[img(f'cam{i}.png',84,1)for i in range(3)],tex=T,M={k:model(v)for k,v in H.items()if k not in HX and k!='castle'}),separators=(',',':'))+';window.ARTM={};'
         open(W+'base.js','w').write(s);print('base',len(s)//1024,'KB')
     for k in mons:
         if k=='base':continue

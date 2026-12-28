@@ -80,10 +80,6 @@
 "We beat the monster!"
 ],
 [
-"Ο Εκλεκτός έπεσε και το χωριό αποφάσισε να σου στέλνει γλυκά κάθε Κυριακή.",
-"The Chosen One fell, and the village decided to send you cakes every Sunday."
-],
-[
 "'Άντεξες '+",
 "(bn>7?'':'You lasted ')+"
 ],
@@ -216,10 +212,6 @@
 "No one is left to remember how you fight. Next: "
 ],
 [
-"<b>Έρχεται ${CLS[c].n.replace('Ο ','ο ')}.</b>",
-"<b>${CLS[c].n} is coming.</b>"
-],
-[
 "(G.sworn.c=='heal'?'Η ':'Ο ')+",
 "''+"
 ],
@@ -274,5 +266,69 @@
 [
 "Οργή",
 "Rage"
+],
+[
+"<b>Το τέρας σου μεγάλωσε!</b> Κοίτα το στο μενού. ",
+"<b>Your monster has grown!</b> See it in the menu. "
+],
+[
+"Έρχεται ${CLS[c].n.replace(/^Ο /,'ο ').replace(/^Η /,'η ')}.",
+"${CLS[c].n} is coming."
+],
+[
+"Ο τελευταίος ήρωας έπεσε και το χωριό αποφάσισε να σου στέλνει γλυκά κάθε Κυριακή.",
+"The last hero fell, and the village decided to send you cakes every Sunday."
+],
+[
+"Τέλος της ιστορίας",
+"The end of the story"
+],
+[
+"Τέλος κεφαλαίου",
+"End of the chapter"
+],
+[
+"'Δεν έγινε έτσι'",
+"'That is not how it went'"
+],
+[
+"Αλλιώς τα γράφουν τα βιβλία. Εσύ ήσουν εκεί.",
+"The books tell it differently. You were there."
+],
+[
+"Το επόμενο κεφάλαιο άνοιξε.",
+"The next chapter is open."
+],
+[
+"Ο στόχος ήταν: ",
+"The goal was: "
+],
+[
+". Πάμε πάλι από την αρχή του κεφαλαίου.",
+". Start the chapter again."
+],
+[
+"'Επόμενο κεφάλαιο'",
+"'Next chapter'"
+],
+[
+"Πίσω στις ιστορίες",
+"Back to the stories"
+],
+[
+"'Ξανά'",
+"'Replay'"
+],
+[
+"'Παίξε'",
+"'Play'"
+],
+[
+"Δεν υπάρχει πια κάστρο",
+"There is no castle anymore"
+],
+[
+"Το κάστρο άντεξε!",
+"The castle held out!"
 ]
 ]

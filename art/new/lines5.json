@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "dig01",
+  "c": "dig",
+  "k": "in",
+  "el": "Διγενής Ακρίτας. Φυλάω σύνορα. Εσύ δεν περνάς.",
+  "en": "Digenis Akritas. I guard the border. You're not crossing."
+ },
+ {
+  "id": "dig02",
+  "c": "dig",
+  "k": "in",
+  "el": "Πάλεψα με τον Χάρο στα μαρμαρένια αλώνια. Εσύ είσαι για ζέσταμα.",
+  "en": "I wrestled Death on the marble threshing floor. You're the warm-up."
+ },
+ {
+  "id": "dig03",
+  "c": "dig",
+  "k": "atk",
+  "el": "Με μία ροπαλιά!",
+  "en": "One swing is all it takes!"
+ },
+ {
+  "id": "dig04",
+  "c": "dig",
+  "k": "atk",
+  "el": "Αυτή ακούστηκε ως τον Ευφράτη!",
+  "en": "They heard that one at the Euphrates!"
+ },
+ {
+  "id": "dig05",
+  "c": "dig",
+  "k": "sp",
+  "el": "Κάτω από το ρόπαλο!",
+  "en": "Get under the club!"
+ },
+ {
+  "id": "dig06",
+  "c": "dig",
+  "k": "sp",
+  "el": "Τρέμει η γη! Εγώ είμαι!",
+  "en": "The earth shakes! That's me!"
+ },
+ {
+  "id": "dig07",
+  "c": "dig",
+  "k": "hit",
+  "el": "Ο Χάρος χτυπούσε πιο ευγενικά!",
+  "en": "Death hit me more politely!"
+ },
+ {
+  "id": "dig08",
+  "c": "dig",
+  "k": "low",
+  "el": "Τρεις μέρες πάλευα τότε. Σήμερα κουράστηκα νωρίς.",
+  "en": "I fought for three days back then. Today I'm tired early."
+ },
+ {
+  "id": "dig09",
+  "c": "dig",
+  "k": "die",
+  "el": "Πες στον Χάρο… ρεβάνς…",
+  "en": "Tell Death… I want a rematch…"
+ },
+ {
+  "id": "dig10",
+  "c": "dig",
+  "k": "win",
+  "el": "Σύνορα κλειστά!",
+  "en": "Border closed!"
+ },
+ {
+  "id": "zet01",
+  "c": "zet",
+  "k": "in",
+  "el": "Ζήτης, γιος του Βοριά. Κρατήστε τα καπέλα σας.",
+  "en": "Zetes, son of the North Wind. Hold on to your hats."
+ },
+ {
+  "id": "zet02",
+  "c": "zet",
+  "k": "in",
+  "el": "Κυνηγάω ό,τι πετάει. Και ό,τι νομίζει ότι πετάει.",
+  "en": "I chase anything that flies. And anything that thinks it does."
+ },
+ {
+  "id": "zet03",
+  "c": "zet",
+  "k": "atk",
+  "el": "Ψυχρό μέτωπο!",
+  "en": "Cold front!"
+ },
+ {
+  "id": "zet04",
+  "c": "zet",
+  "k": "atk",
+  "el": "Δέκα μποφόρ, κατευθείαν!",
+  "en": "Force ten, straight at you!"
+ },
+ {
+  "id": "zet05",
+  "c": "zet",
+  "k": "sp",
+  "el": "Από ψηλά!",
+  "en": "From above!"
+ },
+ {
+  "id": "zet06",
+  "c": "zet",
+  "k": "sp",
+  "el": "Μπαμπά, φύσα!",
+  "en": "Dad, blow!"
+ },
+ {
+  "id": "zet07",
+  "c": "zet",
+  "k": "hit",
+  "el": "Το φτερό μου! Το είχα χτενίσει!",
+  "en": "My wing! I'd just combed it!"
+ },
+ {
+  "id": "zet08",
+  "c": "zet",
+  "k": "low",
+  "el": "Χάνω ύψος!",
+  "en": "I'm losing altitude!"
+ },
+ {
+  "id": "zet09",
+  "c": "zet",
+  "k": "die",
+  "el": "Έπεσε… ο αέρας…",
+  "en": "The wind… has dropped…"
+ },
+ {
+  "id": "zet10",
+  "c": "zet",
+  "k": "win",
+  "el": "Αίθριος καιρός από αύριο!",
+  "en": "Clear skies from tomorrow!"
+ },
+ {
+  "id": "mdi01",
+  "c": "mdi",
+  "k": "in",
+  "el": "Είμαι η Μήδεια. Μην πιεις τίποτα από μένα.",
+  "en": "I am Medea. Don't drink anything I give you."
+ },
+ {
+  "id": "mdi02",
+  "c": "mdi",
+  "k": "in",
+  "el": "Έναν χάλκινο γίγαντα τον άδειασα από τον αστράγαλο. Εσένα από πού;",
+  "en": "I drained a bronze giant through his ankle. Where shall I start with you?"
+ },
+ {
+  "id": "mdi03",
+  "c": "mdi",
+  "k": "atk",
+  "el": "Λίγο ακόμα, για τη γεύση.",
+  "en": "A little more, for flavour."
+ },
+ {
+  "id": "mdi04",
+  "c": "mdi",
+  "k": "atk",
+  "el": "Αυτό καίει. Το ξέρω, εγώ το έφτιαξα.",
+  "en": "That burns. I know, I made it."
+ },
+ {
+  "id": "mdi05",
+  "c": "mdi",
+  "k": "sp",
+  "el": "Βρέχει. Μην ανοίξεις το στόμα σου.",
+  "en": "It's raining. Keep your mouth shut."
+ },
+ {
+  "id": "mdi06",
+  "c": "mdi",
+  "k": "sp",
+  "el": "Πιείτε το όλο! Μη ρωτάτε τι είναι!",
+  "en": "Drink it all up! Don't ask what's in it!"
+ },
+ {
+  "id": "mdi07",
+  "c": "mdi",
+  "k": "hit",
+  "el": "Θα το θυμάμαι αυτό. Όλα τα θυμάμαι.",
+  "en": "I'll remember that. I remember everything."
+ },
+ {
+  "id": "mdi08",
+  "c": "mdi",
+  "k": "low",
+  "el": "Πού είναι ο Ιάσονας όταν τον χρειάζομαι; Πουθενά. Κλασικά.",
+  "en": "Where's Jason when I need him? Nowhere. Typical."
+ },
+ {
+  "id": "mdi09",
+  "c": "mdi",
+  "k": "die",
+  "el": "Το φίλτρο… ήταν στην άλλη τσέπη…",
+  "en": "The potion… was in my other pocket…"
+ },
+ {
+  "id": "mdi10",
+  "c": "mdi",
+  "k": "win",
+  "el": "Θα κρατήσω λίγο αίμα. Για συνταγή.",
+  "en": "I'll keep some of the blood. For a recipe."
+ },
+ {
+  "id": "vid01",
+  "c": "vid",
+  "k": "in",
+  "el": "Βίνταρ.",
+  "en": "Vidar."
+ },
+ {
+  "id": "vid02",
+  "c": "vid",
+  "k": "in",
+  "el": "Δεν μιλάω πολύ. Κοίτα το παπούτσι.",
+  "en": "I don't talk much. Look at the shoe."
+ },
+ {
+  "id": "vid03",
+  "c": "vid",
+  "k": "atk",
+  "el": "Παπούτσι.",
+  "en": "Shoe."
+ },
+ {
+  "id": "vid04",
+  "c": "vid",
+  "k": "atk",
+  "el": "Χμ.",
+  "en": "Hm."
+ },
+ {
+  "id": "vid05",
+  "c": "vid",
+  "k": "sp",
+  "el": "Κάτω.",
+  "en": "Down."
+ },
+ {
+  "id": "vid06",
+  "c": "vid",
+  "k": "sp",
+  "el": "Πατάω.",
+  "en": "Stomping."
+ },
+ {
+  "id": "vid07",
+  "c": "vid",
+  "k": "hit",
+  "el": "Αυτό πόνεσε. Λίγο.",
+  "en": "That hurt. Slightly."
+ },
+ {
+  "id": "vid08",
+  "c": "vid",
+  "k": "low",
+  "el": "Χρειάζομαι σόλα.",
+  "en": "I need a new sole."
+ },
+ {
+  "id": "vid09",
+  "c": "vid",
+  "k": "die",
+  "el": "Πολλά… είπα…",
+  "en": "I talked… too much…"
+ },
+ {
+  "id": "vid10",
+  "c": "vid",
+  "k": "win",
+  "el": "Τέλος.",
+  "en": "Done."
+ },
+ {
+  "id": "bru01",
+  "c": "bru",
+  "k": "in",
+  "el": "Μπρούντσβικ, ιππότης της Πράγας. Το λιοντάρι παρκάρει.",
+  "en": "Bruncvik, knight of Prague. The lion is parking."
+ },
+ {
+  "id": "bru02",
+  "c": "bru",
+  "k": "in",
+  "el": "Έχω μαγικό σπαθί. Του λες «κεφάλια κάτω» και πέφτουν.",
+  "en": "I have a magic sword. You say \"heads off\" and off they come."
+ },
+ {
+  "id": "bru03",
+  "c": "bru",
+  "k": "atk",
+  "el": "Κεφάλια κάτω!",
+  "en": "Heads off!"
+ },
+ {
+  "id": "bru04",
+  "c": "bru",
+  "k": "atk",
+  "el": "Σπαθί, τη δουλειά σου!",
+  "en": "Sword, do your job!"
+ },
+ {
+  "id": "bru05",
+  "c": "bru",
+  "k": "sp",
+  "el": "Σε μένα, παιδιά!",
+  "en": "To me, lads!"
+ },
+ {
+  "id": "bru06",
+  "c": "bru",
+  "k": "sp",
+  "el": "Χτυπάω τη γέφυρα!",
+  "en": "I'm striking the bridge!"
+ },
+ {
+  "id": "bru07",
+  "c": "bru",
+  "k": "hit",
+  "el": "Μη χτυπάς το οικόσημο!",
+  "en": "Not the coat of arms!"
+ },
+ {
+  "id": "bru08",
+  "c": "bru",
+  "k": "low",
+  "el": "Λιοντάρι; Πού πήγε το λιοντάρι;",
+  "en": "Lion? Where did the lion go?"
+ },
+ {
+  "id": "bru09",
+  "c": "bru",
+  "k": "die",
+  "el": "Κρύψτε το σπαθί… στη γέφυρα…",
+  "en": "Hide the sword… in the bridge…"
+ },
+ {
+  "id": "bru10",
+  "c": "bru",
+  "k": "win",
+  "el": "Πάμε για μπίρα. Κερνάει η Πράγα!",
+  "en": "Let's get a beer. Prague's buying!"
+ },
+ {
+  "id": "mom01",
+  "c": "mom",
+  "k": "in",
+  "el": "Μομοτάρο! Γεννήθηκα μέσα σε ροδάκινο. Μη γελάς.",
+  "en": "Momotaro! I was born in a peach. Don't laugh."
+ },
+ {
+  "id": "mom02",
+  "c": "mom",
+  "k": "in",
+  "el": "Έχω σκύλο, μαϊμού και φασιανό. Εσύ τι έχεις;",
+  "en": "I've got a dog, a monkey and a pheasant. What have you got?"
+ },
+ {
+  "id": "mom03",
+  "c": "mom",
+  "k": "atk",
+  "el": "Για τη γιαγιά και τον παππού!",
+  "en": "For grandma and grandpa!"
+ },
+ {
+  "id": "mom04",
+  "c": "mom",
+  "k": "atk",
+  "el": "Κόβω φέτες, σαν ροδάκινο!",
+  "en": "Sliced, like a peach!"
+ },
+ {
+  "id": "mom05",
+  "c": "mom",
+  "k": "sp",
+  "el": "Ελάτε, έχω μπαλάκια από κεχρί!",
+  "en": "Come on, I've got millet dumplings!"
+ },
+ {
+  "id": "mom06",
+  "c": "mom",
+  "k": "sp",
+  "el": "Πηδάω!",
+  "en": "Jumping!"
+ },
+ {
+  "id": "mom07",
+  "c": "mom",
+  "k": "hit",
+  "el": "Μου έλιωσες τα γλυκά!",
+  "en": "You squashed my dumplings!"
+ },
+ {
+  "id": "mom08",
+  "c": "mom",
+  "k": "low",
+  "el": "Ζουλήχτηκα.",
+  "en": "I'm bruised."
+ },
+ {
+  "id": "mom09",
+  "c": "mom",
+  "k": "die",
+  "el": "Πίσω… στο ποτάμι…",
+  "en": "Back… to the river…"
+ },
+ {
+  "id": "mom10",
+  "c": "mom",
+  "k": "win",
+  "el": "Στο νησί έχει κι άλλους! Πάμε!",
+  "en": "There are more on the island! Let's go!"
+ },
+ {
+  "id": "rai01",
+  "c": "rai",
+  "k": "in",
+  "el": "Μιναμότο νο Ράικο. Έχω κόψει αράχνη ψηλή σαν σπίτι.",
+  "en": "Minamoto no Raiko. I once cut down a spider as tall as a house."
+ },
+ {
+  "id": "rai02",
+  "c": "rai",
+  "k": "in",
+  "el": "Όμορφη κυρία. Πόσα πόδια είπαμε;",
+  "en": "Lovely lady. How many legs was it again?"
+ },
+ {
+  "id": "rai03",
+  "c": "rai",
+  "k": "atk",
+  "el": "Κόβω κλωστές!",
+  "en": "Cutting threads!"
+ },
+ {
+  "id": "rai04",
+  "c": "rai",
+  "k": "atk",
+  "el": "Καθαρή κοψιά!",
+  "en": "A clean cut!"
+ },
+ {
+  "id": "rai05",
+  "c": "rai",
+  "k": "sp",
+  "el": "Κοίτα τον ουρανό!",
+  "en": "Look at the sky!"
+ },
+ {
+  "id": "rai06",
+  "c": "rai",
+  "k": "sp",
+  "el": "Είμαι ήδη πίσω σου.",
+  "en": "I'm already behind you."
+ },
+ {
+  "id": "rai07",
+  "c": "rai",
+  "k": "hit",
+  "el": "Το κράνος είναι οικογενειακό!",
+  "en": "That helmet is a family heirloom!"
+ },
+ {
+  "id": "rai08",
+  "c": "rai",
+  "k": "low",
+  "el": "Κολλάω παντού. Παντού!",
+  "en": "I'm sticky everywhere. Everywhere!"
+ },
+ {
+  "id": "rai09",
+  "c": "rai",
+  "k": "die",
+  "el": "Γράψτε ένα ποίημα… σύντομο…",
+  "en": "Write a poem… a short one…"
+ },
+ {
+  "id": "rai10",
+  "c": "rai",
+  "k": "win",
+  "el": "Φέρτε μια σκούπα.",
+  "en": "Someone bring a broom."
+ },
+ {
+  "id": "zho01",
+  "c": "zho",
+  "k": "in",
+  "el": "Ζονγκ Κούι, κυνηγός δαιμόνων. Μη σε τρομάζει το μούσι.",
+  "en": "Zhong Kui, demon hunter. Don't let the beard scare you."
+ },
+ {
+  "id": "zho02",
+  "c": "zho",
+  "k": "in",
+  "el": "Έχω ζωγραφιστεί σε χίλιες πόρτες. Σήμερα ήρθα ο ίδιος.",
+  "en": "I'm painted on a thousand doors. Today I came in person."
+ },
+ {
+  "id": "zho03",
+  "c": "zho",
+  "k": "atk",
+  "el": "Έξω, δαίμονα!",
+  "en": "Out, demon!"
+ },
+ {
+  "id": "zho04",
+  "c": "zho",
+  "k": "atk",
+  "el": "Ένα λιγότερο για την Πρωτοχρονιά!",
+  "en": "One less for New Year!"
+ },
+ {
+  "id": "zho05",
+  "c": "zho",
+  "k": "sp",
+  "el": "Δεμένο και σφραγισμένο!",
+  "en": "Bound and sealed!"
+ },
+ {
+  "id": "zho06",
+  "c": "zho",
+  "k": "sp",
+  "el": "Σηκώνεται σκόνη!",
+  "en": "Here comes the dust!"
+ },
+ {
+  "id": "zho07",
+  "c": "zho",
+  "k": "hit",
+  "el": "Το καπέλο μου! Πρόσεχε το καπέλο!",
+  "en": "My hat! Mind the hat!"
+ },
+ {
+  "id": "zho08",
+  "c": "zho",
+  "k": "low",
+  "el": "Αυτό δεν ήταν στη ζωγραφιά.",
+  "en": "This wasn't in the painting."
+ },
+ {
+  "id": "zho09",
+  "c": "zho",
+  "k": "die",
+  "el": "Κολλήστε με… στην πόρτα…",
+  "en": "Stick me… on the door…"
+ },
+ {
+  "id": "zho10",
+  "c": "zho",
+  "k": "win",
+  "el": "Ανάψτε κροτίδες! Τελείωσε!",
+  "en": "Light the firecrackers! It's over!"
+ },
+ {
+  "id": "ros01",
+  "c": "ros",
+  "k": "in",
+  "el": "Ροστάμ! Έκανα επτά άθλους. Εσύ είσαι ο όγδοος.",
+  "en": "Rostam! I've done seven labours. You're the eighth."
+ },
+ {
+  "id": "ros02",
+  "c": "ros",
+  "k": "in",
+  "el": "Το άλογό μου σκότωσε λιοντάρι ενώ εγώ κοιμόμουν. Σκέψου τι κάνω ξύπνιος.",
+  "en": "My horse killed a lion while I slept. Imagine me awake."
+ },
+ {
+  "id": "ros03",
+  "c": "ros",
+  "k": "atk",
+  "el": "Για την Περσία!",
+  "en": "For Persia!"
+ },
+ {
+  "id": "ros04",
+  "c": "ros",
+  "k": "atk",
+  "el": "Σαν ταύρος!",
+  "en": "Like a bull!"
+ },
+ {
+  "id": "ros05",
+  "c": "ros",
+  "k": "sp",
+  "el": "Σε έπιασα με το λάσο!",
+  "en": "Caught you with the lasso!"
+ },
+ {
+  "id": "ros06",
+  "c": "ros",
+  "k": "sp",
+  "el": "Έρχομαι από πάνω!",
+  "en": "Coming down on you!"
+ },
+ {
+  "id": "ros07",
+  "c": "ros",
+  "k": "hit",
+  "el": "Αυτό το δέρμα είναι τίγρης! Σεβασμός!",
+  "en": "This is tiger skin! Show some respect!"
+ },
+ {
+  "id": "ros08",
+  "c": "ros",
+  "k": "low",
+  "el": "Ραχς; Άλογό μου; Φεύγουμε;",
+  "en": "Rakhsh? My horse? Are we leaving?"
+ },
+ {
+  "id": "ros09",
+  "c": "ros",
+  "k": "die",
+  "el": "Χίλιες σελίδες… για να πεθάνω εδώ…",
+  "en": "A thousand pages… to die here…"
+ },
+ {
+  "id": "ros10",
+  "c": "ros",
+  "k": "win",
+  "el": "Γράψ’ το με χρυσά γράμματα!",
+  "en": "Write it in letters of gold!"
+ },
+ {
+  "id": "stn01",
+  "c": "stn",
+  "k": "in",
+  "el": "Σέτνε, πρίγκιπας και βιβλιοθηκάριος. Ησυχία, παρακαλώ.",
+  "en": "Setne, prince and librarian. Quiet, please."
+ },
+ {
+  "id": "stn02",
+  "c": "stn",
+  "k": "in",
+  "el": "Έκλεψα το βιβλίο του Θωθ. Ήταν εκπρόθεσμο.",
+  "en": "I stole the Book of Thoth. It was overdue."
+ },
+ {
+  "id": "stn03",
+  "c": "stn",
+  "k": "atk",
+  "el": "Σελίδα σαράντα δύο!",
+  "en": "Page forty-two!"
+ },
+ {
+  "id": "stn04",
+  "c": "stn",
+  "k": "atk",
+  "el": "Διαβάζω δυνατά, πρόσεχε!",
+  "en": "I'm reading aloud, careful!"
+ },
+ {
+  "id": "stn05",
+  "c": "stn",
+  "k": "sp",
+  "el": "Το ξόρκι λέει: πίσω σε σένα.",
+  "en": "The spell says: right back at you."
+ },
+ {
+  "id": "stn06",
+  "c": "stn",
+  "k": "sp",
+  "el": "Βρέχει ήλιο!",
+  "en": "It's raining sunlight!"
+ },
+ {
+  "id": "stn07",
+  "c": "stn",
+  "k": "hit",
+  "el": "Μη μου τσακίζεις τις σελίδες!",
+  "en": "Don't crease the pages!"
+ },
+ {
+  "id": "stn08",
+  "c": "stn",
+  "k": "low",
+  "el": "Κάτι διάβασα λάθος.",
+  "en": "I misread something."
+ },
+ {
+  "id": "stn09",
+  "c": "stn",
+  "k": "die",
+  "el": "Επιστρέψτε το… στη βιβλιοθήκη…",
+  "en": "Return it… to the library…"
+ },
+ {
+  "id": "stn10",
+  "c": "stn",
+  "k": "win",
+  "el": "Κλείνω το βιβλίο. Τέλος.",
+  "en": "I'm closing the book. The end."
+ },
+ {
+  "id": "iva01",
+  "c": "iva",
+  "k": "in",
+  "el": "Πρίγκιπας Ιβάν. Μου είπαν να μη στρίψω δεξιά. Έστριψα δεξιά.",
+  "en": "Prince Ivan. They told me not to turn right. I turned right."
+ },
+ {
+  "id": "iva02",
+  "c": "iva",
+  "k": "in",
+  "el": "Σπιτάκι, γύρνα την πλάτη στο δάσος! Ή έστω κάθισε!",
+  "en": "Little house, turn your back to the forest! Or at least sit!"
+ },
+ {
+  "id": "iva03",
+  "c": "iva",
+  "k": "atk",
+  "el": "Για το πουλί της φωτιάς!",
+  "en": "For the Firebird!"
+ },
+ {
+  "id": "iva04",
+  "c": "iva",
+  "k": "atk",
+  "el": "Ο τρίτος γιος νικάει πάντα!",
+  "en": "The third son always wins!"
+ },
+ {
+  "id": "iva05",
+  "c": "iva",
+  "k": "sp",
+  "el": "Λύκε, πάμε!",
+  "en": "Wolf, let's go!"
+ },
+ {
+  "id": "iva06",
+  "c": "iva",
+  "k": "sp",
+  "el": "Κυνηγοί, εδώ!",
+  "en": "Huntsmen, over here!"
+ },
+ {
+  "id": "iva07",
+  "c": "iva",
+  "k": "hit",
+  "el": "Οι μπότες είναι καινούριες!",
+  "en": "These boots are new!"
+ },
+ {
+  "id": "iva08",
+  "c": "iva",
+  "k": "low",
+  "el": "Ο λύκος μού το είπε. Δεν τον άκουσα.",
+  "en": "The wolf warned me. I didn't listen."
+ },
+ {
+  "id": "iva09",
+  "c": "iva",
+  "k": "die",
+  "el": "Φέρτε το ζωντανό νερό… και μια πετσέτα…",
+  "en": "Bring the living water… and a towel…"
+ },
+ {
+  "id": "iva10",
+  "c": "iva",
+  "k": "win",
+  "el": "Και ζήσαμε εμείς καλά!",
+  "en": "And we lived happily ever after!"
+ },
+ {
+  "id": "hei01",
+  "c": "hei",
+  "k": "in",
+  "el": "Χέιτσι Εϊμπίμπ. Έχω πεθάνει πολλές φορές. Συνηθίζεται.",
+  "en": "Heitsi-eibib. I've died many times. You get used to it."
+ },
+ {
+  "id": "hei02",
+  "c": "hei",
+  "k": "in",
+  "el": "Σε κάθε δρόμο έχω κι από έναν τάφο. Διάλεξε.",
+  "en": "I have a grave on every road. Take your pick."
+ },
+ {
+  "id": "hei03",
+  "c": "hei",
+  "k": "atk",
+  "el": "Στον λάκκο!",
+  "en": "Into the pit!"
+ },
+ {
+  "id": "hei04",
+  "c": "hei",
+  "k": "atk",
+  "el": "Στο κέρατο ανάμεσα!",
+  "en": "Right between the horns!"
+ },
+ {
+  "id": "hei05",
+  "c": "hei",
+  "k": "sp",
+  "el": "Πέθανα; Για λίγο.",
+  "en": "Did I die? Only for a bit."
+ },
+ {
+  "id": "hei06",
+  "c": "hei",
+  "k": "sp",
+  "el": "Κοίτα πάνω!",
+  "en": "Look up!"
+ },
+ {
+  "id": "hei07",
+  "c": "hei",
+  "k": "hit",
+  "el": "Α, αυτός ο θάνατος είναι καινούριος.",
+  "en": "Ah, this death is a new one."
+ },
+ {
+  "id": "hei08",
+  "c": "hei",
+  "k": "low",
+  "el": "Αυτή είναι η τελευταία μου. Ή η προτελευταία.",
+  "en": "This is my last life. Or the one before it."
+ },
+ {
+  "id": "hei09",
+  "c": "hei",
+  "k": "die",
+  "el": "Θα τα ξαναπούμε…",
+  "en": "See you around…"
+ },
+ {
+  "id": "hei10",
+  "c": "hei",
+  "k": "win",
+  "el": "Βάλτε μια πέτρα εδώ. Έτσι κάνουμε.",
+  "en": "Put a stone here. That's how we do it."
+ },
+ {
+  "id": "unp01",
+  "c": "unp",
+  "k": "in",
+  "el": "Ουναπού. Έπαιξα μπάλα με τους άρχοντες του Κάτω Κόσμου. Κέρδισα.",
+  "en": "Hunahpu. I played ball with the lords of the underworld. I won."
+ },
+ {
+  "id": "unp02",
+  "c": "unp",
+  "k": "in",
+  "el": "Ο δίδυμός μου έρχεται. Μάλλον άργησε.",
+  "en": "My twin is coming. He's probably late."
+ },
+ {
+  "id": "unp03",
+  "c": "unp",
+  "k": "atk",
+  "el": "Φσσστ!",
+  "en": "Pffft!"
+ },
+ {
+  "id": "unp04",
+  "c": "unp",
+  "k": "atk",
+  "el": "Στον λαιμό!",
+  "en": "In the neck!"
+ },
+ {
+  "id": "unp05",
+  "c": "unp",
+  "k": "sp",
+  "el": "Εδώ! Όχι, εκεί!",
+  "en": "Here! No, there!"
+ },
+ {
+  "id": "unp06",
+  "c": "unp",
+  "k": "sp",
+  "el": "Βελάκια από τον ουρανό!",
+  "en": "Darts from the sky!"
+ },
+ {
+  "id": "unp07",
+  "c": "unp",
+  "k": "hit",
+  "el": "Φάουλ! Διαιτητή!",
+  "en": "Foul! Referee!"
+ },
+ {
+  "id": "unp08",
+  "c": "unp",
+  "k": "low",
+  "el": "Έχω χάσει το κεφάλι μου και παλιά. Το ξαναβρήκα.",
+  "en": "I've lost my head before. I found it again."
+ },
+ {
+  "id": "unp09",
+  "c": "unp",
+  "k": "die",
+  "el": "Παράταση… θέλω παράταση…",
+  "en": "Extra time… I want extra time…"
+ },
+ {
+  "id": "unp10",
+  "c": "unp",
+  "k": "win",
+  "el": "Γκολ!",
+  "en": "Goal!"
+ },
+ {
+  "id": "beo01",
+  "c": "beo",
+  "k": "in",
+  "el": "Μπέογουλφ. Μου είπαν ότι τρως κόσμο. Κι εγώ τρώω πολύ.",
+  "en": "Beowulf. They say you eat people. I eat a lot too."
+ },
+ {
+  "id": "beo02",
+  "c": "beo",
+  "k": "in",
+  "el": "Τον τελευταίο τον άφησα χωρίς χέρι. Εσύ έχεις πολλά.",
+  "en": "I left the last one without an arm. You've got plenty."
+ },
+ {
+  "id": "beo03",
+  "c": "beo",
+  "k": "atk",
+  "el": "Κόβω ένα! Έχεις κι άλλα!",
+  "en": "I'll cut one off! You've got more!"
+ },
+ {
+  "id": "beo04",
+  "c": "beo",
+  "k": "atk",
+  "el": "Με γυμνά χέρια, αν χρειαστεί!",
+  "en": "With my bare hands, if I must!"
+ },
+ {
+  "id": "beo05",
+  "c": "beo",
+  "k": "sp",
+  "el": "Σπάω το κατάστρωμα!",
+  "en": "I'm breaking the deck!"
+ },
+ {
+  "id": "beo06",
+  "c": "beo",
+  "k": "sp",
+  "el": "Σάλτο!",
+  "en": "Leaping!"
+ },
+ {
+  "id": "beo07",
+  "c": "beo",
+  "k": "hit",
+  "el": "Θα το πω στο γλέντι, και θα βγάλω εσένα πιο μεγάλο!",
+  "en": "I'll tell this at the feast, and I'll make you bigger!"
+ },
+ {
+  "id": "beo08",
+  "c": "beo",
+  "k": "low",
+  "el": "Κολύμπησα επτά μέρες με πανοπλία. Αυτό είναι χειρότερο.",
+  "en": "I swam seven days in armour. This is worse."
+ },
+ {
+  "id": "beo09",
+  "c": "beo",
+  "k": "die",
+  "el": "Φέρτε… υδρόμελι…",
+  "en": "Bring… mead…"
+ },
+ {
+  "id": "beo10",
+  "c": "beo",
+  "k": "win",
+  "el": "Απόψε τραγουδάμε! Εγώ διαλέγω τραγούδι!",
+  "en": "Tonight we sing! And I'm choosing the song!"
+ },
+ {
+  "id": "tel01",
+  "c": "tel",
+  "k": "in",
+  "el": "Γουλιέλμος Τέλλος. Βάλε αυτό το μήλο στο κεφάλι σου.",
+  "en": "William Tell. Put this apple on your head."
+ },
+ {
+  "id": "tel02",
+  "c": "tel",
+  "k": "in",
+  "el": "Δεν αστοχώ ποτέ. Ρώτα τον γιο μου. Έχει ακόμα κεφάλι.",
+  "en": "I never miss. Ask my son. He still has his head."
+ },
+ {
+  "id": "tel03",
+  "c": "tel",
+  "k": "atk",
+  "el": "Μην κουνιέσαι!",
+  "en": "Hold still!"
+ },
+ {
+  "id": "tel04",
+  "c": "tel",
+  "k": "atk",
+  "el": "Στο κέντρο!",
+  "en": "Bullseye!"
+ },
+ {
+  "id": "tel05",
+  "c": "tel",
+  "k": "sp",
+  "el": "Κοίτα ψηλά, έρχεται!",
+  "en": "Look up, here it comes!"
+ },
+ {
+  "id": "tel06",
+  "c": "tel",
+  "k": "sp",
+  "el": "Βοήθεια από το βουνό!",
+  "en": "Help from the mountain!"
+ },
+ {
+  "id": "tel07",
+  "c": "tel",
+  "k": "hit",
+  "el": "Μου πάτησες το μήλο!",
+  "en": "You stepped on my apple!"
+ },
+ {
+  "id": "tel08",
+  "c": "tel",
+  "k": "low",
+  "el": "Έχω ένα βέλος ακόμα. Πάντα κρατάω ένα.",
+  "en": "I've got one bolt left. I always keep one."
+ },
+ {
+  "id": "tel09",
+  "c": "tel",
+  "k": "die",
+  "el": "Αστόχησα… πρώτη φορά…",
+  "en": "I missed… for the first time…"
+ },
+ {
+  "id": "tel10",
+  "c": "tel",
+  "k": "win",
+  "el": "Ποιος θέλει μήλο;",
+  "en": "Who wants an apple?"
+ },
+ {
+  "id": "gsr01",
+  "c": "gsr",
+  "k": "in",
+  "el": "Γκέσαρ, βασιλιάς του Λινγκ. Το τραγούδι μου κρατάει εκατό μέρες. Κάθισε.",
+  "en": "Gesar, king of Ling. My song lasts a hundred days. Have a seat."
+ },
+ {
+  "id": "gsr02",
+  "c": "gsr",
+  "k": "in",
+  "el": "Κατέβασα δαίμονες από κάθε βουνό. Έμεινε το δικό σου.",
+  "en": "I've cleared the demons from every mountain. Yours is left."
+ },
+ {
+  "id": "gsr03",
+  "c": "gsr",
+  "k": "atk",
+  "el": "Για το Λινγκ!",
+  "en": "For Ling!"
+ },
+ {
+  "id": "gsr04",
+  "c": "gsr",
+  "k": "atk",
+  "el": "Στροφή εξήντα τρία: σε νικάω!",
+  "en": "Verse sixty-three: I beat you!"
+ },
+ {
+  "id": "gsr05",
+  "c": "gsr",
+  "k": "sp",
+  "el": "Στρατέ μου, εδώ!",
+  "en": "My army, to me!"
+ },
+ {
+  "id": "gsr06",
+  "c": "gsr",
+  "k": "sp",
+  "el": "Κοντάρια από τον ουρανό!",
+  "en": "Spears from the sky!"
+ },
+ {
+  "id": "gsr07",
+  "c": "gsr",
+  "k": "hit",
+  "el": "Αυτό δεν θα μπει στο τραγούδι!",
+  "en": "That's not going in the song!"
+ },
+ {
+  "id": "gsr08",
+  "c": "gsr",
+  "k": "low",
+  "el": "Εδώ συνήθως αλλάζει η στροφή.",
+  "en": "This is usually where the verse changes."
+ },
+ {
+  "id": "gsr09",
+  "c": "gsr",
+  "k": "die",
+  "el": "Συνεχίζεται… στο επόμενο τραγούδι…",
+  "en": "To be continued… in the next song…"
+ },
+ {
+  "id": "gsr10",
+  "c": "gsr",
+  "k": "win",
+  "el": "Τώρα αρχίζει το ρεφρέν!",
+  "en": "Now comes the chorus!"
+ }
+]

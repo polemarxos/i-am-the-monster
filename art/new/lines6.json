@@ -1,0 +1,72 @@
+[
+ {
+  "id": "bas01",
+  "c": "bas",
+  "k": "in",
+  "el": "Είμαι ο Βασιλιάς! Ποιος άφησε ανοιχτά;",
+  "en": "I am the King! Who left the gate open?"
+ },
+ {
+  "id": "bas02",
+  "c": "bas",
+  "k": "in",
+  "el": "Στο κάστρο μου χτυπάμε την πόρτα πριν μπούμε!",
+  "en": "In my castle, we knock before we come in!"
+ },
+ {
+  "id": "bas03",
+  "c": "bas",
+  "k": "atk",
+  "el": "Για το στέμμα!",
+  "en": "For the crown!"
+ },
+ {
+  "id": "bas04",
+  "c": "bas",
+  "k": "atk",
+  "el": "Σου κατάσχω το κεφάλι!",
+  "en": "I'm confiscating your head!"
+ },
+ {
+  "id": "bas05",
+  "c": "bas",
+  "k": "sp",
+  "el": "Φρουροί! Όσοι έμειναν!",
+  "en": "Guards! Whoever's left!"
+ },
+ {
+  "id": "bas06",
+  "c": "bas",
+  "k": "sp",
+  "el": "Χτυπάω το σκήπτρο και τρέμετε!",
+  "en": "I strike my sceptre and you tremble!"
+ },
+ {
+  "id": "bas07",
+  "c": "bas",
+  "k": "hit",
+  "el": "Αυτό το παλτό είναι από χίλια κουνέλια!",
+  "en": "This coat is made of a thousand rabbits!"
+ },
+ {
+  "id": "bas08",
+  "c": "bas",
+  "k": "low",
+  "el": "Θα σε κάνω δούκα! Δούκα!",
+  "en": "I'll make you a duke! A duke!"
+ },
+ {
+  "id": "bas09",
+  "c": "bas",
+  "k": "die",
+  "el": "Αφήνω το στέμμα… στο κοτόπουλο…",
+  "en": "I leave the crown… to the chicken…"
+ },
+ {
+  "id": "bas10",
+  "c": "bas",
+  "k": "win",
+  "el": "Και τώρα, νέοι φόροι!",
+  "en": "And now, new taxes!"
+ }
+]
