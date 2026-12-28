@@ -118,3 +118,5 @@ r("${NEXT[G.wave]||''}","${NEXT[G.wave]||''}${G.wave==7?[...new Set(G.next.list.
 r("$('memo').textContent=own&&ms.length?","missions();$('memo').textContent=own&&ms.length?")
 r("if(h.dead||h.out||h.wait>0){if(v)","if(menu||h.dead||h.out||h.wait>0){if(v)")
 r("#mythb,#missb{","#mythb,#missb{white-space:nowrap;padding:0 11px!important;")
+# προτιμάει ατάκες που έχουν φωνή
+r("if(!p.length)p=L;const l=pick(p);","if(!p.length)p=L;const D=window.VO[c];if(sv.vo&&D&&R()<.85){const q=p.filter(l=>D[l[0]]);if(q.length)p=q;else{const w=L.filter(l=>D[l[0]]);if(w.length)p=w}}const l=pick(p);")

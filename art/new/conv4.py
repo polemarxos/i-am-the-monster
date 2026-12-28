@@ -102,6 +102,6 @@ r("cam.setViewOffset(VW,hh,0,POR?-34:0,VW,VH);cam.updateProjectionMatrix();","fi
 r("function eye(dt,menu){","function eye(dt,menu){if(!!eye.v!=!!menu){eye.v=menu;cam.setViewOffset(VW,fit.h,0,POR?(menu?VH*.15:-34):0,VW,VH);cam.updateProjectionMatrix()}")
 exec(open('conv5.py').read())
 import glob
-VOK=[f[8:-3] for f in sorted(glob.glob('art/v_*.js'))]
+VOK=[f[6:-3] for f in sorted(glob.glob('art/v_*.js'))]
 r("window.VO={};","window.VO={};const VOK="+json.dumps(VOK)+";");r("function needV(c){if(VQ[c])return;","function needV(c){if(VQ[c]||!VOK.includes(c))return;")
 if not VOK:r('<button id="voi">','<button id="voi" hidden style="display:none">')

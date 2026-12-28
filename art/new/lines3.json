@@ -1,0 +1,814 @@
+[
+ {
+  "id": "the01",
+  "c": "the",
+  "k": "in",
+  "el": "Είμαι ο Θησέας. Ξέρω από λαβυρίνθους.",
+  "en": "I am Theseus. I know my way around a maze."
+ },
+ {
+  "id": "the02",
+  "c": "the",
+  "k": "in",
+  "el": "Κρατήστε την άκρη του νήματος. Και μη ρωτάτε.",
+  "en": "Hold the end of the thread. And don't ask."
+ },
+ {
+  "id": "the03",
+  "c": "the",
+  "k": "in",
+  "el": "Έχω σκοτώσει ένα σαν εσένα. Πιο όμορφο.",
+  "en": "I've killed one like you. Better looking."
+ },
+ {
+  "id": "the04",
+  "c": "the",
+  "k": "atk",
+  "el": "Για την Αθήνα!",
+  "en": "For Athens!"
+ },
+ {
+  "id": "the05",
+  "c": "the",
+  "k": "atk",
+  "el": "Αυτό το κόλπο το έμαθα στην Κρήτη!",
+  "en": "I learned this one in Crete!"
+ },
+ {
+  "id": "the06",
+  "c": "the",
+  "k": "atk",
+  "el": "Στην καρδιά!",
+  "en": "Straight to the heart!"
+ },
+ {
+  "id": "the07",
+  "c": "the",
+  "k": "atk",
+  "el": "Πίσω, κερασφόρε! Ή ό,τι είσαι!",
+  "en": "Back, horned one! Or whatever you are!"
+ },
+ {
+  "id": "the08",
+  "c": "the",
+  "k": "sp",
+  "el": "Στο νήμα! Σε έδεσα!",
+  "en": "The thread! I've got you tied!"
+ },
+ {
+  "id": "the09",
+  "c": "the",
+  "k": "sp",
+  "el": "Αυτός ο μίτος δεν κόβεται!",
+  "en": "This thread does not break!"
+ },
+ {
+  "id": "the10",
+  "c": "the",
+  "k": "sp",
+  "el": "Η Αριάδνη στέλνει χαιρετίσματα!",
+  "en": "Ariadne sends her regards!"
+ },
+ {
+  "id": "the11",
+  "c": "the",
+  "k": "hit",
+  "el": "Στη Νάξο πόνεσα λιγότερο!",
+  "en": "Naxos hurt less than that!"
+ },
+ {
+  "id": "the12",
+  "c": "the",
+  "k": "hit",
+  "el": "Το σανδάλι μου!",
+  "en": "My sandal!"
+ },
+ {
+  "id": "the13",
+  "c": "the",
+  "k": "hit",
+  "el": "Αυτό θα μπει στην τραγωδία!",
+  "en": "That's going in the tragedy!"
+ },
+ {
+  "id": "the14",
+  "c": "the",
+  "k": "low",
+  "el": "Το πανί… ξέχασα πάλι να αλλάξω το πανί!",
+  "en": "The sail… I forgot to change the sail again!"
+ },
+ {
+  "id": "the15",
+  "c": "the",
+  "k": "low",
+  "el": "Πού πήγε η άκρη του νήματος;",
+  "en": "Where did the end of the thread go?"
+ },
+ {
+  "id": "the16",
+  "c": "the",
+  "k": "ally",
+  "el": "Ήταν ένας από τους επτά. Μένουν έξι.",
+  "en": "He was one of the seven. Six left."
+ },
+ {
+  "id": "the17",
+  "c": "the",
+  "k": "ally",
+  "el": "Θα του στήσω άγαλμα. Μικρό.",
+  "en": "I'll put up a statue for him. A small one."
+ },
+ {
+  "id": "the18",
+  "c": "the",
+  "k": "gen",
+  "el": "Αριστερά, αριστερά, δεξιά. Όχι, ευθεία.",
+  "en": "Left, left, right. No, straight on."
+ },
+ {
+  "id": "the19",
+  "c": "the",
+  "k": "gen",
+  "el": "Μη χαθείτε. Εγώ δεν γυρίζω πίσω για κανέναν.",
+  "en": "Don't get lost. I don't go back for anyone."
+ },
+ {
+  "id": "the20",
+  "c": "the",
+  "k": "gen",
+  "el": "Ποιος άφησε την πόρτα ανοιχτή; Έχει ρεύμα.",
+  "en": "Who left the door open? There's a draught."
+ },
+ {
+  "id": "the21",
+  "c": "the",
+  "k": "die",
+  "el": "Πείτε στον πατέρα μου… να μην κοιτάει τη θάλασσα…",
+  "en": "Tell my father… not to watch the sea…"
+ },
+ {
+  "id": "the22",
+  "c": "the",
+  "k": "win",
+  "el": "Άλλο ένα τέρας, άλλη μια γιορτή!",
+  "en": "Another monster, another festival!"
+ },
+ {
+  "id": "the23",
+  "c": "the",
+  "k": "win",
+  "el": "Τυλίξτε το νήμα. Φεύγουμε.",
+  "en": "Wind up the thread. We're leaving."
+ },
+ {
+  "id": "per01",
+  "c": "per",
+  "k": "in",
+  "el": "Είμαι ο Περσέας. Θέλω μόνο το κεφάλι σου.",
+  "en": "I am Perseus. I only want your head."
+ },
+ {
+  "id": "per02",
+  "c": "per",
+  "k": "in",
+  "el": "Έφερα σακούλα.",
+  "en": "I brought a bag."
+ },
+ {
+  "id": "per03",
+  "c": "per",
+  "k": "in",
+  "el": "Μη με κοιτάς. Κοίτα την ασπίδα.",
+  "en": "Don't look at me. Look at the shield."
+ },
+ {
+  "id": "per04",
+  "c": "per",
+  "k": "atk",
+  "el": "Από ψηλά!",
+  "en": "From above!"
+ },
+ {
+  "id": "per05",
+  "c": "per",
+  "k": "atk",
+  "el": "Σκύψε λίγο, να φτάσω τον λαιμό!",
+  "en": "Lean down a bit, I need the neck!"
+ },
+ {
+  "id": "per06",
+  "c": "per",
+  "k": "atk",
+  "el": "Δώρο από τον Ερμή!",
+  "en": "A gift from Hermes!"
+ },
+ {
+  "id": "per07",
+  "c": "per",
+  "k": "atk",
+  "el": "Ένα κόψιμο αρκεί!",
+  "en": "One cut will do!"
+ },
+ {
+  "id": "per08",
+  "c": "per",
+  "k": "sp",
+  "el": "Κοίτα τα χάλια σου στον καθρέφτη!",
+  "en": "Take a look at yourself in the mirror!"
+ },
+ {
+  "id": "per09",
+  "c": "per",
+  "k": "sp",
+  "el": "Η ασπίδα τα γυρίζει όλα πίσω!",
+  "en": "The shield sends everything back!"
+ },
+ {
+  "id": "per10",
+  "c": "per",
+  "k": "sp",
+  "el": "Χτύπα! Χτύπα, να δεις!",
+  "en": "Hit it! Go on, hit it and see!"
+ },
+ {
+  "id": "per11",
+  "c": "per",
+  "k": "hit",
+  "el": "Τα φτερά στα σανδάλια! Πρόσεχε!",
+  "en": "The wings on the sandals! Careful!"
+ },
+ {
+  "id": "per12",
+  "c": "per",
+  "k": "hit",
+  "el": "Μου θόλωσες τον καθρέφτη!",
+  "en": "You smudged my mirror!"
+ },
+ {
+  "id": "per13",
+  "c": "per",
+  "k": "hit",
+  "el": "Ούτε η Γοργόνα δεν με άγγιξε!",
+  "en": "Not even the Gorgon touched me!"
+ },
+ {
+  "id": "per14",
+  "c": "per",
+  "k": "low",
+  "el": "Πού είναι το κράνος που με κρύβει;",
+  "en": "Where's the helmet that hides me?"
+ },
+ {
+  "id": "per15",
+  "c": "per",
+  "k": "low",
+  "el": "Βγάζω τα σανδάλια. Πετάνε μόνα τους πίσω.",
+  "en": "These sandals are flying home without me."
+ },
+ {
+  "id": "per16",
+  "c": "per",
+  "k": "ally",
+  "el": "Αυτός κοίταξε. Τους λέω να μην κοιτάνε.",
+  "en": "He looked. I keep telling them not to look."
+ },
+ {
+  "id": "per17",
+  "c": "per",
+  "k": "ally",
+  "el": "Σαν άγαλμα στεκόταν. Καλός άνθρωπος.",
+  "en": "He stood like a statue. Good man."
+ },
+ {
+  "id": "per18",
+  "c": "per",
+  "k": "gen",
+  "el": "Κλείστε τα μάτια και χτυπάτε!",
+  "en": "Close your eyes and swing!"
+ },
+ {
+  "id": "per19",
+  "c": "per",
+  "k": "gen",
+  "el": "Η μάνα μου με έβαλε σε κουτί, εσύ θα με τρομάξεις;",
+  "en": "My mother was put in a box with me. You think you scare me?"
+ },
+ {
+  "id": "per20",
+  "c": "per",
+  "k": "gen",
+  "el": "Χωράει στη σακούλα; Θα χωρέσει.",
+  "en": "Will it fit in the bag? It'll fit."
+ },
+ {
+  "id": "per21",
+  "c": "per",
+  "k": "die",
+  "el": "Κρατήστε… την ασπίδα… καθαρή…",
+  "en": "Keep… the shield… clean…"
+ },
+ {
+  "id": "per22",
+  "c": "per",
+  "k": "win",
+  "el": "Μπήκε στη σακούλα!",
+  "en": "It's in the bag!"
+ },
+ {
+  "id": "per23",
+  "c": "per",
+  "k": "win",
+  "el": "Μην το κοιτάξει κανείς ως το σπίτι!",
+  "en": "Nobody look at it till we're home!"
+ },
+ {
+  "id": "her01",
+  "c": "her",
+  "k": "in",
+  "el": "Δώδεκα άθλοι. Εσύ είσαι ο δέκατος τρίτος.",
+  "en": "Twelve labours. You're number thirteen."
+ },
+ {
+  "id": "her02",
+  "c": "her",
+  "k": "in",
+  "el": "Ποιος θέλει να του σπάσω τα πλευρά;",
+  "en": "Who wants his ribs broken?"
+ },
+ {
+  "id": "her03",
+  "c": "her",
+  "k": "in",
+  "el": "Έπνιξα λιοντάρι πριν το πρωινό.",
+  "en": "I strangled a lion before breakfast."
+ },
+ {
+  "id": "her04",
+  "c": "her",
+  "k": "atk",
+  "el": "Ρόπαλο!",
+  "en": "Club!"
+ },
+ {
+  "id": "her05",
+  "c": "her",
+  "k": "atk",
+  "el": "Κάτσε να σε πλακώσω!",
+  "en": "Hold still while I flatten you!"
+ },
+ {
+  "id": "her06",
+  "c": "her",
+  "k": "atk",
+  "el": "Αυτό το λέω γυμναστική!",
+  "en": "I call this exercise!"
+ },
+ {
+  "id": "her07",
+  "c": "her",
+  "k": "atk",
+  "el": "Στο κεφάλι! Πάντα στο κεφάλι!",
+  "en": "On the head! Always the head!"
+ },
+ {
+  "id": "her08",
+  "c": "her",
+  "k": "sp",
+  "el": "Φεύγει η γη από κάτω σου!",
+  "en": "There goes the ground beneath you!"
+ },
+ {
+  "id": "her09",
+  "c": "her",
+  "k": "sp",
+  "el": "Κρατηθείτε όλοι!",
+  "en": "Everybody hold on to something!"
+ },
+ {
+  "id": "her10",
+  "c": "her",
+  "k": "sp",
+  "el": "Σεισμός με το όνομά μου!",
+  "en": "An earthquake with my name on it!"
+ },
+ {
+  "id": "her11",
+  "c": "her",
+  "k": "hit",
+  "el": "Χα! Η Ύδρα δάγκωνε καλύτερα!",
+  "en": "Ha! The Hydra had a better bite!"
+ },
+ {
+  "id": "her12",
+  "c": "her",
+  "k": "hit",
+  "el": "Γαργαλιέμαι στη μασχάλη!",
+  "en": "I'm ticklish under the arm!"
+ },
+ {
+  "id": "her13",
+  "c": "her",
+  "k": "hit",
+  "el": "Μου λέρωσες την προβιά!",
+  "en": "You got blood on my lion skin!"
+ },
+ {
+  "id": "her14",
+  "c": "her",
+  "k": "low",
+  "el": "Κουράστηκα. Τι λέω; Δεν κουράζομαι.",
+  "en": "I'm tired. What am I saying? I don't get tired."
+ },
+ {
+  "id": "her15",
+  "c": "her",
+  "k": "low",
+  "el": "Θα έπρεπε να φάω δεύτερο βόδι.",
+  "en": "I should have eaten the second ox."
+ },
+ {
+  "id": "her16",
+  "c": "her",
+  "k": "ally",
+  "el": "Μικρός ήταν. Δεν έτρωγε.",
+  "en": "He was small. He never ate."
+ },
+ {
+  "id": "her17",
+  "c": "her",
+  "k": "ally",
+  "el": "Σήκω! Α. Δεν σηκώνεται.",
+  "en": "Get up! Oh. He's not getting up."
+ },
+ {
+  "id": "her18",
+  "c": "her",
+  "k": "gen",
+  "el": "Καθάρισα στάβλους πιο βρώμικους από εδώ.",
+  "en": "I've cleaned stables dirtier than this."
+ },
+ {
+  "id": "her19",
+  "c": "her",
+  "k": "gen",
+  "el": "Κάντε πίσω, θα χρειαστώ χώρο!",
+  "en": "Stand back, I'll need room!"
+ },
+ {
+  "id": "her20",
+  "c": "her",
+  "k": "gen",
+  "el": "Τι θα φάμε μετά;",
+  "en": "What are we eating afterwards?"
+ },
+ {
+  "id": "her21",
+  "c": "her",
+  "k": "die",
+  "el": "Επιτέλους… ξεκούραση…",
+  "en": "At last… some rest…"
+ },
+ {
+  "id": "her22",
+  "c": "her",
+  "k": "win",
+  "el": "Δεκατρείς! Να το γράψει κάποιος!",
+  "en": "Thirteen! Somebody write that down!"
+ },
+ {
+  "id": "her23",
+  "c": "her",
+  "k": "win",
+  "el": "Τώρα θέλω μπάνιο και ένα αρνί.",
+  "en": "Now I want a bath and a whole lamb."
+ },
+ {
+  "id": "ody01",
+  "c": "ody",
+  "k": "in",
+  "el": "Με λένε Κανέναν.",
+  "en": "My name is Nobody."
+ },
+ {
+  "id": "ody02",
+  "c": "ody",
+  "k": "in",
+  "el": "Περαστικός είμαι. Πάω σπίτι. Εδώ και δέκα χρόνια.",
+  "en": "Just passing through. Heading home. For ten years now."
+ },
+ {
+  "id": "ody03",
+  "c": "ody",
+  "k": "in",
+  "el": "Σου έφερα ένα δώρο. Ένα ξύλινο άλογο.",
+  "en": "I brought you a gift. A wooden horse."
+ },
+ {
+  "id": "ody04",
+  "c": "ody",
+  "k": "atk",
+  "el": "Στον αφαλό των τσεκουριών!",
+  "en": "Straight through the axe heads!"
+ },
+ {
+  "id": "ody05",
+  "c": "ody",
+  "k": "atk",
+  "el": "Αυτό το τόξο το τεντώνω μόνο εγώ!",
+  "en": "Only I can string this bow!"
+ },
+ {
+  "id": "ody06",
+  "c": "ody",
+  "k": "atk",
+  "el": "Μία στο μάτι, για παλιά χάρη!",
+  "en": "One in the eye, for old times' sake!"
+ },
+ {
+  "id": "ody07",
+  "c": "ody",
+  "k": "atk",
+  "el": "Κοίτα εκεί! Τώρα!",
+  "en": "Look over there! Now!"
+ },
+ {
+  "id": "ody08",
+  "c": "ody",
+  "k": "sp",
+  "el": "Εδώ είμαι! Όχι, εδώ!",
+  "en": "I'm here! No, over here!"
+ },
+ {
+  "id": "ody09",
+  "c": "ody",
+  "k": "sp",
+  "el": "Ποιος σε χτύπησε; Κανένας!",
+  "en": "Who hit you? Nobody did!"
+ },
+ {
+  "id": "ody10",
+  "c": "ody",
+  "k": "sp",
+  "el": "Άλλαξα θέση. Δεν το κατάλαβες.",
+  "en": "I switched places. You didn't notice."
+ },
+ {
+  "id": "ody11",
+  "c": "ody",
+  "k": "hit",
+  "el": "Η Σκύλλα μού πήρε έξι. Εσύ τίποτα.",
+  "en": "Scylla took six of mine. You're nothing."
+ },
+ {
+  "id": "ody12",
+  "c": "ody",
+  "k": "hit",
+  "el": "Αυτό δεν ήταν στο σχέδιο. Ήταν. Δεν ήταν.",
+  "en": "That wasn't part of the plan. It was. It wasn't."
+ },
+ {
+  "id": "ody13",
+  "c": "ody",
+  "k": "hit",
+  "el": "Πρόσεχε, με περιμένει γυναίκα!",
+  "en": "Careful, I have a wife waiting!"
+ },
+ {
+  "id": "ody14",
+  "c": "ody",
+  "k": "low",
+  "el": "Χρειάζομαι ένα καινούριο ψέμα.",
+  "en": "I need a new lie."
+ },
+ {
+  "id": "ody15",
+  "c": "ody",
+  "k": "low",
+  "el": "Αθηνά; Τώρα θα ήταν καλή στιγμή.",
+  "en": "Athena? Now would be a good time."
+ },
+ {
+  "id": "ody16",
+  "c": "ody",
+  "k": "ally",
+  "el": "Όλο τους χάνω τους συντρόφους μου.",
+  "en": "I keep losing my crew."
+ },
+ {
+  "id": "ody17",
+  "c": "ody",
+  "k": "ally",
+  "el": "Του είπα να μη φάει τα βόδια.",
+  "en": "I told him not to eat the cattle."
+ },
+ {
+  "id": "ody18",
+  "c": "ody",
+  "k": "gen",
+  "el": "Βάλτε κερί στα αυτιά σας, θα φωνάξει!",
+  "en": "Wax in your ears, it's going to roar!"
+ },
+ {
+  "id": "ody19",
+  "c": "ody",
+  "k": "gen",
+  "el": "Μην το πολεμάτε, μπερδέψτε το!",
+  "en": "Don't fight it, confuse it!"
+ },
+ {
+  "id": "ody20",
+  "c": "ody",
+  "k": "gen",
+  "el": "Έχω σχέδιο. Δεν θα σας αρέσει.",
+  "en": "I have a plan. You won't like it."
+ },
+ {
+  "id": "ody21",
+  "c": "ody",
+  "k": "die",
+  "el": "Κι ήμουν… τόσο κοντά… στην Ιθάκη…",
+  "en": "And I was… so close… to Ithaca…"
+ },
+ {
+  "id": "ody22",
+  "c": "ody",
+  "k": "win",
+  "el": "Ποιος το σκότωσε; Κανένας!",
+  "en": "Who killed it? Nobody!"
+ },
+ {
+  "id": "ody23",
+  "c": "ody",
+  "k": "win",
+  "el": "Σηκώστε πανιά, πάμε σπίτι!",
+  "en": "Raise the sails, we're going home!"
+ },
+ {
+  "id": "war83",
+  "c": "war",
+  "k": "ret",
+  "el": "Με θυμάσαι; Εγώ σε θυμάμαι κάθε βράδυ.",
+  "en": "Remember me? I remember you every night."
+ },
+ {
+  "id": "war84",
+  "c": "war",
+  "k": "ret",
+  "el": "Μου χρωστάς ένα αυτί!",
+  "en": "You owe me an ear!"
+ },
+ {
+  "id": "war85",
+  "c": "war",
+  "k": "ret",
+  "el": "Γύρισα! Και αυτή τη φορά προπονήθηκα!",
+  "en": "I'm back! And this time I trained!"
+ },
+ {
+  "id": "arc81",
+  "c": "arc",
+  "k": "ret",
+  "el": "Πάλι εμείς. Αυτή τη φορά έφερα και το καλό μάτι.",
+  "en": "Us again. This time I brought my good eye."
+ },
+ {
+  "id": "arc82",
+  "c": "arc",
+  "k": "ret",
+  "el": "Η ουλή μού πάει. Ευχαριστώ.",
+  "en": "The scar suits me. Thank you."
+ },
+ {
+  "id": "arc83",
+  "c": "arc",
+  "k": "ret",
+  "el": "Από τότε δεν αστοχώ. Σχεδόν.",
+  "en": "I haven't missed since. Almost."
+ },
+ {
+  "id": "mag81",
+  "c": "mag",
+  "k": "ret",
+  "el": "Έγραψα διατριβή για σένα!",
+  "en": "I wrote my thesis on you!"
+ },
+ {
+  "id": "mag82",
+  "c": "mag",
+  "k": "ret",
+  "el": "Μου έκαψες τα γένια. Τα ξαναέβγαλα από πείσμα!",
+  "en": "You burned my beard. I grew it back out of spite!"
+ },
+ {
+  "id": "mag83",
+  "c": "mag",
+  "k": "ret",
+  "el": "Τέταρτο πτυχίο: εσύ!",
+  "en": "My fourth degree: you!"
+ },
+ {
+  "id": "heal75",
+  "c": "heal",
+  "k": "ret",
+  "el": "Έραψα τον εαυτό μου. Με αγκίστρι.",
+  "en": "I stitched myself up. With a fish hook."
+ },
+ {
+  "id": "heal76",
+  "c": "heal",
+  "k": "ret",
+  "el": "Σου είπα ότι δεν τελειώσαμε.",
+  "en": "I told you we weren't done."
+ },
+ {
+  "id": "heal77",
+  "c": "heal",
+  "k": "ret",
+  "el": "Εσύ. Πάλι εσύ. Δεν έχεις σπίτι;",
+  "en": "You. You again. Don't you have a home?"
+ },
+ {
+  "id": "thf44",
+  "c": "thf",
+  "k": "ret",
+  "el": "Ξέχασα κάτι την άλλη φορά. Τα υπόλοιπα.",
+  "en": "I forgot something last time. The rest of it."
+ },
+ {
+  "id": "thf45",
+  "c": "thf",
+  "k": "ret",
+  "el": "Μου λείπει ένα δάχτυλο. Έχω άλλα εννιά.",
+  "en": "I'm a finger short. I've got nine more."
+ },
+ {
+  "id": "thf46",
+  "c": "thf",
+  "k": "ret",
+  "el": "Δεν με ξέρεις. Εντάξει, με ξέρεις.",
+  "en": "You don't know me. All right, you do."
+ },
+ {
+  "id": "bar40",
+  "c": "bar",
+  "k": "ret",
+  "el": "Το τραγούδι μας έγινε επιτυχία!",
+  "en": "Our song became a hit!"
+ },
+ {
+  "id": "bar41",
+  "c": "bar",
+  "k": "ret",
+  "el": "Δεύτερη πράξη! Με εκδίκηση!",
+  "en": "Act two! With revenge!"
+ },
+ {
+  "id": "bar42",
+  "c": "bar",
+  "k": "ret",
+  "el": "Θυμάσαι το ρεφρέν; Το ούρλιαζα.",
+  "en": "Remember the chorus? I was screaming it."
+ },
+ {
+  "id": "hun39",
+  "c": "hun",
+  "k": "ret",
+  "el": "Τρεις μέρες ακολουθώ τα ίχνη σου. Μένεις εδώ, ε;",
+  "en": "I tracked you for three days. You live here, eh?"
+ },
+ {
+  "id": "hun40",
+  "c": "hun",
+  "k": "ret",
+  "el": "Το κεφάλι σου έχει ήδη θέση στον τοίχο.",
+  "en": "Your head already has a spot on my wall."
+ },
+ {
+  "id": "hun41",
+  "c": "hun",
+  "k": "ret",
+  "el": "Με δάγκωσες. Τώρα είναι προσωπικό.",
+  "en": "You bit me. Now it's personal."
+ },
+ {
+  "id": "kam31",
+  "c": "kam",
+  "k": "ret",
+  "el": "Θυμάσαι το φιτίλι; Έβαλα μεγαλύτερο!",
+  "en": "Remember the fuse? I got a bigger one!"
+ },
+ {
+  "id": "kam32",
+  "c": "kam",
+  "k": "ret",
+  "el": "Είμαι ζωντανός! Κανείς δεν το περίμενε!",
+  "en": "I'm alive! Nobody saw that coming!"
+ },
+ {
+  "id": "kam33",
+  "c": "kam",
+  "k": "ret",
+  "el": "Έχασα τα φρύδια μου για σένα!",
+  "en": "I lost my eyebrows for you!"
+ }
+]

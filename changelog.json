@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.6.0-beta",
+    "date": "2026-12-28",
+    "changes": [
+      "The heroes speak: more than 420 spoken lines in Greek, with a different voice for each of 15 heroes.",
+      "A switch in the pause menu turns the voices off."
+    ],
+    "changes_el": [
+      "Οι ήρωες μιλάνε: πάνω από 420 ατάκες με φωνή, διαφορετική για καθέναν από 15 ήρωες.",
+      "Οι φωνές κλείνουν από την Παύση."
+    ]
+  },
+  {
     "version": "0.5.0-beta",
     "date": "2026-12-27",
     "changes": [
