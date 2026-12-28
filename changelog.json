@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.7.0-beta",
+    "date": "2026-12-28",
+    "changes": [
+      "Every monster now levels up to 20 and has its own skill tree: 30 passives each, 720 in all, that fit its story. You get 20 points, so you have to choose.",
+      "Every monster has its own voice.",
+      "The last hero of each party falls in slow motion.",
+      "Higher dread ranks are harder, because your monster grows."
+    ],
+    "changes_el": [
+      "Κάθε τέρας ανεβαίνει ως το επίπεδο 20 και έχει δικό του δέντρο ικανοτήτων: 30 στο καθένα, 720 συνολικά, ταιριαστές με την ιστορία του. Έχεις 20 πόντους, άρα πρέπει να διαλέξεις.",
+      "Κάθε τέρας έχει τη δική του φωνή.",
+      "Ο τελευταίος ήρωας κάθε παρέας πέφτει σε αργή κίνηση.",
+      "Οι ψηλοί βαθμοί τρόμου είναι πιο δύσκολοι, γιατί το τέρας σου μεγαλώνει."
+    ]
+  },
+  {
     "version": "0.6.0-beta",
     "date": "2026-12-28",
     "changes": [
