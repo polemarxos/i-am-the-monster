@@ -26,7 +26,7 @@ def img(f,q,rgba=0,sz=None):
     if f=='floor2.png':im=lava(im)
     if sz:im=im.resize(sz,Image.LANCZOS)
     o=io.BytesIO();im.save(o,'WEBP',quality=q);return'data:image/webp;base64,'+b64(o.getvalue())
-HX='dig zet mdi vid bru mom rai zho ros stn iva hei unp beo tel gsr bas'.split()
+HX='dig zet mdi vid bru mom rai zho ros stn iva hei unp beo tel gsr bas xar'.split()
 def main(W,mons):
     if'heroes'in mons:
         H=json.load(open(G+'heroes.json'))

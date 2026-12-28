@@ -706,5 +706,157 @@
 [
 "'Επίπεδο '+lvOf",
 "'Level '+lvOf"
+],
+[
+"Εκεί που στεκόταν άνοιξε μια τρύπα. Άνοιξε <b>η Κάθοδος</b>.",
+"A hole opened where he stood. <b>The Descent</b> is open."
+],
+[
+"Τα νέα του Κάτω Κόσμου",
+"The Underworld Times"
+],
+[
+"Ο Χάρος πέθανε",
+"Charon is dead"
+],
+[
+"'Όροφος '+(f+1)+': άδειος'",
+"'Floor '+(f+1)+': empty'"
+],
+[
+"'Τέλος της καθόδου'",
+"'End of the descent'"
+],
+[
+"' έπεσε'",
+"' fell'"
+],
+[
+"Στα μαρμαρένια αλώνια, εκεί που δεν κέρδισε κανείς, τον έφαγες με το ράσο. Από σήμερα κανείς δεν ξέρει ποιος μαζεύει τους πεθαμένους. Αύριο θα έρθει άλλος, με το ίδιο όνομα.",
+"On the marble floor, where nobody ever won, you ate him, robe and all. As of today nobody knows who collects the dead. Tomorrow another one will come, with the same name."
+],
+[
+"Τον έφαγες πάλι. Θα έρθει άλλος. Πάντα έρχεται άλλος.",
+"You ate him again. Another will come. Another always comes."
+],
+[
+" Όσα τέρατα έπεσαν στον δρόμο (${G.kn}) ανεβαίνουν τώρα μαζί σου.",
+" The monsters you lost on the way (${G.kn}) climb back up with you now."
+],
+[
+" Δεν έχασες ούτε ένα τέρας.",
+" You did not lose a single monster."
+],
+[
+"Οι αρχηγοί έμειναν κάτω. Η σκάλα συνεχίζει.",
+"The leaders stayed down. The stairs go on."
+],
+[
+"Κανείς δεν ανέβηκε να πει τι έγινε. Η σκάλα συνεχίζει.",
+"Nobody came up to say what happened. The stairs go on."
+],
+[
+"Δεν έμεινε κανένα τέρας όρθιο. Έφτασες στον όροφο ${f+1}. Ανεβαίνουν όλα πάλι επάνω, και κρατάνε το XP τους.",
+"No monster is left standing. You reached floor ${f+1}. They all climb back up and keep their XP."
+],
+[
+"Δεν ξαναπαίζει ως το τέλος της καθόδου.",
+"It is out until this descent ends."
+],
+[
+" Οι πληγές των αρχηγών μένουν για το επόμενο τέρας.",
+" The leaders keep their wounds for your next monster."
+],
+[
+"'Πιο κάτω'",
+"'Further down'"
+],
+[
+"'Στείλε άλλο'",
+"'Send another'"
+],
+[
+"'Πάλι από την αρχή'",
+"'Start over'"
+],
+[
+"'Πίσω στο μενού'",
+"'Back to the menu'"
+],
+[
+"'Νέα κάθοδος'",
+"'A new descent'"
+],
+[
+"Η κάθοδος σε περιμένει εκεί που την άφησες",
+"The descent waits where you left it"
+],
+[
+"Όροφος ${f+1}",
+"Floor ${f+1}"
+],
+[
+"Εδώ δεν υπάρχει πόρτα. Μόνο ένα αλώνι από μάρμαρο, κι εκείνος.",
+"There is no door here. Only a marble floor, and him."
+],
+[
+"Εχθροί: ",
+"Enemies: "
+],
+[
+"Για επίπεδο ${kdLv(f)} και πάνω.",
+"For level ${kdLv(f)} and up."
+],
+[
+"' και '+bones",
+"' and '+bones"
+],
+[
+"Ποιον στέλνεις; <small>${O.filter(kdOk).length} όρθιοι από ${O.length}",
+"Who do you send? <small>${O.filter(kdOk).length} of ${O.length} standing"
+],
+[
+"Τέλος καθόδου",
+"End the descent"
+],
+[
+"% ζωή)",
+"% health)"
+],
+[
+"Κάτω από το βουνό του Τυφώνα υπάρχουν τριάντα όροφοι. Στον τελευταίο περιμένει ο Χάρος.",
+"Thirty floors lie under Typhon’s mountain. Charon waits on the last one."
+],
+[
+"Κατεβαίνεις με <b>όλα σου τα τέρατα</b>. Σε κάθε όροφο στέλνεις ένα. Κρατάει τις πληγές του, και ξεκουράζεται όσο παίζουν τα άλλα. <b>Όποιο πέσει δεν ξαναπαίζει</b> ως το τέλος της καθόδου.",
+"You go down with <b>all your monsters</b> and send one to each floor. It keeps its wounds, and rests while the others play. <b>A monster that falls is out</b> until the descent ends."
+],
+[
+"Κάθε πέντε ορόφους περιμένουν αρχηγοί. Αν χάσεις, οι πληγές τους μένουν για το επόμενο τέρας.",
+"Leaders wait every five floors. If you lose, they keep their wounds for your next monster."
+],
+[
+"Παίρνουν πολύ XP, διπλό όσα είναι σε μικρό επίπεδο. Ό,τι κερδίσουν το κρατάνε, ακόμα κι αν πέσουν.",
+"They earn a lot of XP, double for the low levels. They keep it even if they fall."
+],
+[
+"Πιο βαθιά ως τώρα: <b>όροφος ${sv.kb}</b>",
+"Deepest so far: <b>floor ${sv.kb}</b>"
+],
+[
+"Έφαγες τον Χάρο: ",
+"Charon eaten: "
+],
+[
+"Από πού ξεκινάς",
+"Where do you start"
+],
+[
+"c=>CLS[c].n.replace(/^[ΟΗ] /,'')",
+"c=>CLS[c].n.replace(/^The /,'')"
+],
+[
+"Επίπεδο ${G.lv1}!",
+"Level ${G.lv1}!"
 ]
 ]

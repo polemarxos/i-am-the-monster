@@ -1,0 +1,93 @@
+[
+ {
+  "id": "xar01",
+  "c": "xar",
+  "k": "in",
+  "el": "Ήρθες με τα πόδια σου. Σπάνιο.",
+  "en": "You came on your own two feet. That is rare."
+ },
+ {
+  "id": "xar02",
+  "c": "xar",
+  "k": "in",
+  "el": "Όλοι κατεβαίνουν εδώ. Κανείς δεν χτυπάει την πόρτα.",
+  "en": "Everybody comes down here. Nobody ever knocks."
+ },
+ {
+  "id": "xar03",
+  "c": "xar",
+  "k": "atk",
+  "el": "Έφτασε η ώρα σου.",
+  "en": "Your time has come."
+ },
+ {
+  "id": "xar04",
+  "c": "xar",
+  "k": "atk",
+  "el": "Μη με κάνεις να περιμένω.",
+  "en": "Do not make me wait."
+ },
+ {
+  "id": "xar05",
+  "c": "xar",
+  "k": "atk",
+  "el": "Έναν οβολό, παρακαλώ.",
+  "en": "One coin, please."
+ },
+ {
+  "id": "xar06",
+  "c": "xar",
+  "k": "sp",
+  "el": "Σηκωθείτε, πεθαμένοι!",
+  "en": "Rise, you dead!"
+ },
+ {
+  "id": "xar07",
+  "c": "xar",
+  "k": "sp",
+  "el": "Θερίζω!",
+  "en": "Harvest time!"
+ },
+ {
+  "id": "xar08",
+  "c": "xar",
+  "k": "sp",
+  "el": "Στα μαρμαρένια αλώνια πάλεψα με καλύτερους!",
+  "en": "I have wrestled better than you on the marble floor!"
+ },
+ {
+  "id": "xar09",
+  "c": "xar",
+  "k": "hit",
+  "el": "Μου έσκισες το ράσο. Είναι από την αρχή του κόσμου.",
+  "en": "You tore my robe. It is as old as the world."
+ },
+ {
+  "id": "xar10",
+  "c": "xar",
+  "k": "hit",
+  "el": "Κόκαλο ήταν. Δεν πονάει.",
+  "en": "That was bone. It does not hurt."
+ },
+ {
+  "id": "xar11",
+  "c": "xar",
+  "k": "low",
+  "el": "Δεν γίνεται να πεθάνω. Το έχω ψάξει.",
+  "en": "I cannot die. I have looked into it."
+ },
+ {
+  "id": "xar12",
+  "c": "xar",
+  "k": "die",
+  "el": "Και τώρα… ποιος θα έρθει για μένα;",
+  "en": "And now… who will come for me?"
+ },
+ {
+  "id": "xar13",
+  "c": "xar",
+  "k": "win",
+  "el": "Μην το παίρνεις προσωπικά. Κανείς δεν γλιτώνει.",
+  "en": "Do not take it personally. Nobody gets away."
+ }
+]

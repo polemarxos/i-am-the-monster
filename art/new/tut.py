@@ -8,7 +8,7 @@ def f(g):
         q=g.evaluate("({i:G.tu&&G.tu.i,t:document.getElementById('tut').textContent})");print(q)
         if q['i'] is None:break
         g.evaluate("for(let i=0;i<14;i++)__tick(.03)");sh()
-        g.evaluate("""()=>{const j=G.tu.i;const K=['claw','fire','stomp','charge'];for(let n=0;n<400&&G.tu&&G.tu.i==j;n++){const t=near(),i=__inp;i.b=null;if(j==0){i.x=1;i.z=0}else if(t){const a=t.x-G.m.x,b=t.z-G.m.z,d=Math.hypot(a,b)||.01;i.x=a/d*(d>1.5?1:.05);i.z=b/d*(d>1.5?1:.05);if(j<5)i.b=K[j-1];else if(j<7)i.b=n%9<5?'claw':null;else if(n==5)berserk()}__tick(.03)}__inp.b=null;__inp.x=__inp.z=0}""")
+        g.evaluate("""()=>{if(!G.tu)return;const j=G.tu.i;const K=['claw','fire','stomp','charge'];for(let n=0;n<400&&G.tu&&G.tu.i==j;n++){const t=near(),i=__inp;i.b=null;if(j==0){i.x=1;i.z=0}else if(t){const a=t.x-G.m.x,b=t.z-G.m.z,d=Math.hypot(a,b)||.01;i.x=a/d*(d>1.5?1:.05);i.z=b/d*(d>1.5?1:.05);if(j<5)i.b=K[j-1];else if(j<7)i.b=n%9<5?'claw':null;else if(n==5)berserk()}__tick(.03)}__inp.b=null;__inp.x=__inp.z=0}""")
         g.wait_for_timeout(200)
     g.wait_for_timeout(2200);print('μετά',g.evaluate("[!!G.tu,G.wave,G.H.length,sv.tut]"));sh()
     w,h=ims[0].size;o=Image.new('RGB',(len(ims)*w,h))

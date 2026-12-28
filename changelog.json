@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.18.0-beta",
+  "date": "2026-12-29",
+  "changes": [
+   "New end game, the Descent: 30 floors under the mountain, open after Typhon",
+   "Go down with all your monsters. They keep their wounds, and one that falls is out until the end. Lots of XP, double for low levels",
+   "Charon waits on the last floor",
+   "Fixed a fight with Zetes that broke if you used rage while he was pulling you"
+  ],
+  "changes_el": [
+   "Νέο end game, η Κάθοδος: 30 όροφοι κάτω από το βουνό, ανοίγει μετά τον Τυφώνα",
+   "Κατεβαίνεις με όλα σου τα τέρατα, κρατάνε τις πληγές τους, και όποιο πέσει βγαίνει ως το τέλος. Πολύ XP, διπλό στα μικρά επίπεδα",
+   "Στον τελευταίο όροφο περιμένει ο Χάρος",
+   "Διορθώθηκε μια μάχη με τον Ζήτη που χαλούσε αν πατούσες οργή την ώρα που σε τραβούσε"
+  ]
+ },
+ {
   "version": "0.17.1-beta",
   "date": "2026-12-28",
   "changes": [
