@@ -43,3 +43,5 @@ r("$('obs').textContent=G.on&&G.vil?","$('obs').textContent=G.on&&G.st_&&!fl?({x
 r("(e.nr?ROOMS[G.room].n:","(G.st_?STORY[G.mon][G.st_.i][0]:e.nr?ROOMS[G.room].n:")
 r("{2:'Ο Σερ Καλπάκης!',","G.st_?STORY[G.mon][G.st_.i][0]:{2:'Ο Σερ Καλπάκης!',")
 r("'myth','miss','tree'])","'myth','miss','tree','story'])")
+# κύλιση: τα κουμπιά έκοβαν το σύρσιμο, και τα κάτω κουμπιά στο δέντρο μένουν πάντα στην οθόνη
+r("</style>",".scr button{touch-action:pan-y}#mons,#mons button{touch-action:pan-x pan-y!important}#tree{padding-bottom:0}#tree .in{padding-bottom:0}#tree .two{position:sticky;bottom:0;z-index:2;background:#0d0911;margin-top:12px;padding:10px 0 14px}\n</style>")

@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.9.2-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Fixed: the skill tree did not scroll when your finger was on a skill. Its buttons now always stay on screen.",
+   "English voices for every hero: all 965 lines."
+  ],
+  "changes_el": [
+   "Διορθώθηκε: το δέντρο ικανοτήτων δεν κυλούσε με το δάχτυλο πάνω σε ικανότητα. Τα κουμπιά του μένουν πια πάντα στην οθόνη.",
+   "Αγγλικές φωνές για όλους τους ήρωες: και οι 965 ατάκες."
+  ]
+ },
+ {
   "version": "0.9.1-beta",
   "date": "2026-12-28",
   "changes": [
