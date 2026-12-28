@@ -136,3 +136,5 @@ r("if(G.vil&&WM[n][0]=='v')sm().v++;","if(G.vil&&WM[n][0]=='v'){sm().v++;st('vil
 # η Μήδεια κουράζεται: κάθε γιατρειά είναι πιο αδύναμη, αλλιώς μια μεγάλη παρέα δεν πέφτει ποτέ
 r("if(k=='cure'){for(const o of L)if(!o.dead&&o.wait<=0){o.hp=Math.min(o.max,o.hp+o.max*(o===h?.08:.35));","if(k=='cure'){const f=Math.pow(.6,h.cu=(h.cu||0)+1)/.6;for(const o of L)if(!o.dead&&o.wait<=0){o.hp=Math.min(o.max,o.hp+o.max*(o===h?.08:.35)*f);")
 r("if(k=='call'){const n=","if(k=='call'&&(h.cl=(h.cl||0)+1)<6){const n=")
+# το «Πίσω» μένει πάντα στο κάτω μέρος της οθόνης
+r("</style>","#nx,#dgx,#syx,#msx,#myx{position:sticky;bottom:10px;z-index:3;color:#fff;box-shadow:0 0 0 10px #efe3c4,0 24px 0 10px #efe3c4,0 -14px 14px 4px #efe3c4}\n</style>")

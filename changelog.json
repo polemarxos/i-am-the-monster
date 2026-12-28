@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.12.2-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Fixed: the phone's back button works on every screen, including Dungeons and the world map.",
+   "The Back button stays at the bottom of long screens, so you no longer have to scroll to it."
+  ],
+  "changes_el": [
+   "Διορθώθηκε: το πίσω του κινητού δουλεύει σε κάθε οθόνη, και στα Μπουντρούμια και στον χάρτη.",
+   "Το κουμπί «Πίσω» μένει πάντα στο κάτω μέρος, χωρίς να κυλάς ως το τέλος."
+  ]
+ },
+ {
   "version": "0.12.1-beta",
   "date": "2026-12-28",
   "changes": [
