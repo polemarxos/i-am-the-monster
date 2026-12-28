@@ -106,6 +106,7 @@ exec(open('conv7.py').read())
 exec(open('conv8.py').read())
 exec(open('conv9.py').read())
 exec(open('conv10.py').read())
+exec(open('conv11.py').read())
 import glob
 VOK=[f[6:-3] for f in sorted(glob.glob('art/v_*.js'))]
 r("window.VO={};","window.VO={};const VOK="+json.dumps(VOK)+";");r("function needV(c){if(VQ[c])return;","function needV(c){if(VQ[c]||!VOK.includes(c))return;")

@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.10.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Super attacks: every monster has its own, taken from its myth. Fill the rage and press the red button.",
+   "Livelier movement: monsters and heroes lean, stagger, look around and swing with weight.",
+   "A short tutorial for the first game. You can replay it from the menu.",
+   "Terror ranks 6 to 10 are harder."
+  ],
+  "changes_el": [
+   "Υπερεπιθέσεις: κάθε τέρας έχει τη δική του, βγαλμένη από τον μύθο του. Γέμισε την οργή και πάτα το κόκκινο κουμπί.",
+   "Πιο ζωντανές κινήσεις: τέρατα και ήρωες γέρνουν, τραντάζονται, κοιτάνε γύρω τους και χτυπάνε με βάρος.",
+   "Ένα σύντομο μάθημα στο πρώτο παιχνίδι. Το ξαναβλέπεις από το μενού.",
+   "Οι βαθμοί τρόμου 6 ως 10 είναι πιο δύσκολοι."
+  ]
+ },
+ {
   "version": "0.9.2-beta",
   "date": "2026-12-28",
   "changes": [
