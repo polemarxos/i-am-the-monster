@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.17.1-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Only one voice at a time, with a one second pause in between",
+   "Leaders, gods and Typhon talk less often and repeat themselves less"
+  ],
+  "changes_el": [
+   "Μιλάει ένας τη φορά, με ένα δευτερόλεπτο κενό ανάμεσα",
+   "Οι αρχηγοί, οι θεοί και ο Τυφώνας μιλάνε πιο αραιά και δεν λένε συνέχεια τα ίδια"
+  ]
+ },
+ {
   "version": "0.17.0-beta",
   "date": "2026-12-28",
   "changes": [
