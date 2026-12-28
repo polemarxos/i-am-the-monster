@@ -1,5 +1,23 @@
 [
  {
+  "version": "0.12.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Dungeons replace Play: nine of them, each with its own place, rule, heroes and leader. Conquering an area on the map opens its dungeon, and each is harder than the last.",
+   "Monsters are now imprisoned. Some are freed in the dungeons and others on the world map. They join you already leveled up. Every monster you own stays yours.",
+   "Three great cities on the map: break the walls, burn the market, then take the palace, all in one go.",
+   "Every battle on the map is harder than the one before, and road battles come in groups.",
+   "Feeding: spend bones in the lair to raise a monster's level."
+  ],
+  "changes_el": [
+   "Τα Μπουντρούμια παίρνουν τη θέση του «Παίξε»: εννέα, το καθένα με δικό του χώρο, κανόνα, ήρωες και αρχηγό. Κάθε περιοχή που κατακτάς στον χάρτη ανοίγει το δικό της, και το καθένα είναι πιο δύσκολο από το προηγούμενο.",
+   "Τα τέρατα είναι πια φυλακισμένα. Άλλα τα ελευθερώνεις στα μπουντρούμια και άλλα στον χάρτη, και έρχονται ήδη μεγαλωμένα. Όσα έχεις μένουν δικά σου.",
+   "Τρεις μεγάλες πόλεις στον χάρτη: περνάς τα τείχη, καις την αγορά και παίρνεις το παλάτι, όλα μαζί.",
+   "Κάθε μάχη του χάρτη είναι πιο δύσκολη από την προηγούμενη, και στον δρόμο έρχονται σε ομάδες.",
+   "Τάισμα: ξοδεύεις κόκαλα στη φωλιά για να ανέβει επίπεδο ένα τέρας."
+  ]
+ },
+ {
   "version": "0.11.1-beta",
   "date": "2026-12-28",
   "changes": [

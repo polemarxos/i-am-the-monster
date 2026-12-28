@@ -3,7 +3,7 @@ from PIL import Image
 def f(g):
     ims=[]
     def sh():g.evaluate("window.__nr=0;for(let i=0;i<4;i++)__tick(.03);window.__nr=1");g.screenshot(path='tmp.png');ims.append(Image.open('tmp.png').convert('RGB'))
-    g.evaluate("window.__nr=1;document.getElementById('start').click()");g.wait_for_timeout(2500)
+    g.evaluate("window.__nr=1;delete sv.tut;sv.runs=0;document.getElementById('start').click()");g.wait_for_timeout(2500)
     for _ in range(10):
         q=g.evaluate("({i:G.tu&&G.tu.i,t:document.getElementById('tut').textContent})");print(q)
         if q['i'] is None:break

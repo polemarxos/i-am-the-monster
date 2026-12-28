@@ -474,5 +474,101 @@
 [
 "Στον χάρτη",
 "To the map"
+],
+[
+"<h2>Μπουντρούμια</h2>",
+"<h2>Dungeons</h2>"
+],
+[
+"Εδώ έρχονται εκείνοι σε σένα: 8 παρέες, η μία πιο δυνατή από την άλλη. Κάθε μπουντρούμι κρατάει φυλακισμένα τέρατα.",
+"Here they come to you: 8 parties, each stronger than the last. Every dungeon holds imprisoned monsters."
+],
+[
+"Ελευθέρωσες: <b>",
+"You freed: <b>"
+],
+[
+"</b>, επίπεδο ${lvOf",
+"</b>, level ${lvOf"
+],
+[
+"Το κράτησες: ",
+"You held it: "
+],
+[
+" παραπάνω για την πρώτη φορά. ",
+" extra for the first time. "
+],
+[
+"<b>Μπουντρούμια</b><span>Διάλεξε άλλο μέρος ή άλλο τέρας</span>",
+"<b>Dungeons</b><span>Pick another place or monster</span>"
+],
+[
+"Ανοίγει όταν κατακτήσεις στον χάρτη: ",
+"Opens when you conquer on the map: "
+],
+[
+"Φυλακισμένοι: ",
+"Imprisoned: "
+],
+[
+"Ελεύθεροι: ",
+"Free: "
+],
+[
+"<small>Αρχηγός: ",
+"<small>Leader: "
+],
+[
+"join(' και ')}. Για επίπεδο ${dgLv(i)} και πάνω.",
+"join(' and ')}. For level ${dgLv(i)} and up."
+],
+[
+"'Ξανά':'Παίξε'",
+"'Again':'Play'"
+],
+[
+"Το ελευθερώνεις εδώ: ",
+"You free it here: "
+],
+[
+"Ελευθερώνεις: <em>",
+"You free: <em>"
+],
+[
+"<h3>Τάισμα</h3>",
+"<h3>Feeding</h3>"
+],
+[
+", επίπεδο ${fl}</b><br>Ανεβαίνει ένα επίπεδο",
+", level ${fl}</b><br>Goes up one level"
+],
+[
+"aria-label=\"Τάισμα\"",
+"aria-label=\"Feeding\""
+],
+[
+"aria-label=\\\"Τάισμα\\\"",
+"aria-label=\\\"Feeding\\\""
+],
+[
+"' Άνοιξε μπουντρούμι: '",
+"' Dungeon opened: '"
+],
+[
+"Πέρνα τα τείχη, κάψε την αγορά, φάε τον βασιλιά",
+"Break the walls, burn the market, eat the king"
+],
+[
+" Στην οργή: <b",
+" In a rage: <b"
+],
+[
+"'Φυλακισμένο'",
+"'Imprisoned'"
+],
+[
+"'<small>Επίπεδο '",
+"'<small>Level '"
 ]
 ]

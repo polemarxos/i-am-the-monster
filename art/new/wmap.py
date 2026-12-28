@@ -126,7 +126,8 @@ def tree(x,y,z,s,kind):
             a=R.random()*6.28;zz=z+(.12+.05*k)*s;add([(x,y,zz),(x+.012,y,zz+.015),(x+math.cos(a)*.12*s,y+math.sin(a)*.12*s,zz+.1*s)],[[0,1,2]],(.05,.042,.034))
     else:
         g=jc((.055,.085,.022),.5);cone(x,y,z,.014*s,.01*s,.08*s,5,(.07,.045,.03));cone(x,y,z+.06*s,.05*s,.085*s,.07*s,7,g,0,R.random());cone(x,y,z+.13*s,.085*s,.02*s,.09*s,7,g,0,R.random())
-def ok(x,y,m=.6):return nd(x,y)>m and abs(x-road(y))>.27 and sea(x,y)<.05
+CT=[N[8],N[17]]
+def ok(x,y,m=.6):return nd(x,y)>m and min(math.hypot(x-a,(y-b)*1.15) for a,b in CT)>1.75 and abs(x-road(y))>.27 and sea(x,y)<.05
 for _ in range(5200):
     x=R.uniform(-5.6,5.6);y=R.uniform(-1.2,L);r=reg(y)+.25*fb(x,y,.9,3);u=R.random();den=.5+.9*fb(x,y,.7,3)
     if not ok(x,y):continue
@@ -191,6 +192,17 @@ for i,(x,y) in enumerate(N):
         banner(x+.05,y+.12,(.5,.03,.02) if k=='f' else (.6,.4,.05));
         if not BU:fire(x-.12,y-.12,H(x,y),.12)
     elif k=='c':castle(x,y+.1,1.35 if r<8 else 2.0)
+# οι δύο άλλες πόλεις: σπίτια γύρω από το κάστρο και τείχος με πύργους
+for a,b in CT:
+    P=[]
+    for _ in range(900):
+        t=R.random()*6.28;d=.78+.78*R.random();x,y=a+math.cos(t)*d,b+math.sin(t)*d/1.15
+        if abs(x)>5.4 or abs(x-road(y))<.2 or sea(x,y)>.05 or nd(x,y)<.62 or any(math.hypot(x-u,y-v)<.27 for u,v in P):continue
+        P.append((x,y));house(x,y,1.0+.45*R.random(),(.42,.38,.33),(.25,.09,.06) if R.random()<.6 else (.16,.09,.12))
+        if len(P)>44:break
+    for k in range(14):
+        t=k*6.2832/14;x,y=a+math.cos(t)*1.72,b+math.sin(t)*1.72/1.15
+        if abs(x)<5.6 and sea(x,y)<.05 and abs(x-road(y))>.18:tower(x,y,H(x,y)-.1,.085,.36)
 # βασιλική πόλη
 for _ in range(90):
     x=R.uniform(-3.8,3.8);y=R.uniform(39.6,43.2)

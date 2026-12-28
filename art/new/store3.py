@@ -3,7 +3,7 @@ from PIL import Image
 OUT='/home/claude/i-am-the-monster/hub/screens/%d.jpg'
 def f(g):
     def sh(n):g.screenshot(path='tmp.png');Image.open('tmp.png').convert('RGB').save(OUT%n,quality=86)
-    g.evaluate("window.__nr=1;for(const k of['drak','fenr'])sv.own[k]=1;sv.runs=9;sv.wm=12;sv.wr={};sv.wq=Date.now()+9e6;sv.wt=Date.now();sv.xp={drak:LVX[8],fenr:LVX[14]};sv.sy={fenr:5,drak:5};sv.mon='drak';__menu();document.getElementById('wmob').click()");g.wait_for_timeout(1800);g.evaluate("document.getElementById('toast').style.display='none'");sh(4)
+    g.evaluate("window.__nr=1;for(const k of['drak','fenr'])sv.own[k]=1;sv.runs=9;sv.wm=17;sv.wr={};sv.wq=Date.now()+9e6;sv.wt=Date.now();sv.xp={drak:LVX[8],fenr:LVX[14]};sv.sy={fenr:5,drak:5};sv.mon='drak';__menu();document.getElementById('wmob').click()");g.wait_for_timeout(1800);g.evaluate("document.getElementById('toast').style.display='none'");sh(4)
     g.evaluate("__menu();document.querySelector('[data-m=drak]').click();document.getElementById('stob').click();document.querySelector('.gd button').click()")
     for _ in range(80):
         g.wait_for_timeout(120);g.evaluate("__tick(.001)")

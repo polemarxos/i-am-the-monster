@@ -8,7 +8,7 @@ with sync_playwright() as p:
         g.route('**/three.min.js',lambda r:r.fulfill(body=J,content_type='text/javascript'));g.route('**/fonts.g*',lambda r:r.abort())
         g.add_init_script("window.__stop=1;localStorage.teras2=JSON.stringify({own:new Proxy({},{}),tut:1,bones:0,mon:'"+m+"'}).replace('\"own\":{}','\"own\":{\"drak\":1,\""+m+"\":1}')");g.goto('file://'+sys.argv[1]);s=c.new_cdp_session(g)
         T=lambda t,pts:s.send('Input.dispatchTouchEvent',{'type':t,'touchPoints':[{'x':x,'y':y,'id':i} for i,x,y in pts]})
-        g.tap(f'[data-m={m}]');g.tap('#start');g.evaluate('__tick(.03)');out=[]
+        g.tap(f'[data-m={m}]');g.tap('#start');g.tap('[data-d="0"]');g.evaluate('__tick(.03)');out=[]
         for held in (0,1):
             for a in ('claw','fire','stomp','charge'):
                 g.evaluate("G.m.act=null;for(const a of AK)G.m.cd[a]=0;G.m.stun=0;G.m.hp=G.m.max;__inp.q=null;__inp.qt=0")
