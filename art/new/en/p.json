@@ -570,5 +570,57 @@
 [
 "'<small>Επίπεδο '",
 "'<small>Level '"
+],
+[
+"</b> Μεταμόρφωση`",
+"</b> Transform`"
+],
+[
+"Ξαναγεννιέται στο επίπεδο 1, πιο δυνατό για πάντα: <b>+${n*8}% ζωή και ζημιά</b> συνολικά, και η όψη που βλέπεις. Οι 20 πόντοι σβήνουν, αλλά <b>μία ικανότητα μένει</b>",
+"It is reborn at level 1, stronger for good: <b>+${n*8}% health and damage</b> in total, and the look you see. The 20 points are wiped, but <b>one skill stays</b>"
+],
+[
+", μαζί με όσες κράτησες πριν",
+", along with those you kept before"
+],
+[
+"<b>Ποια κρατάς;</b>",
+"<b>Which one do you keep?</b>"
+],
+[
+"Δεν έχεις δώσει πόντους, άρα δεν θα κρατήσεις καμία. Πήγαινε πρώτα στις ικανότητες.",
+"You have not spent any points, so you will keep none. Go to the skills first."
+],
+[
+">Μεταμόρφωση</button>",
+">Transform</button>"
+],
+[
+"Κοστίζει <b>",
+"Costs <b>"
+],
+[
+"</b> και <b>${skN(n)}</b>. Έχεις ${sv.bones} και ${skN(",
+"</b> and <b>${skN(n)}</b>. You have ${sv.bones} and ${skN("
+],
+[
+"Νέος κύκλος: πιο δυνατοί εχθροί, +50% κόκαλα, +1 κρανίο",
+"New cycle: stronger enemies, +50% bones, +1 skull"
+],
+[
+"+${skN(G.sk)}</b>. Έχεις ${sv.sk}.",
+"+${skN(G.sk)}</b>. You have ${sv.sk}."
+],
+[
+"'Τέλειο'",
+"'Perfect'"
+],
+[
+"<h3>Τάισμα</h3><div",
+"<h3>Feeding</h3><div"
+],
+[
+"id=\"srx\">Πίσω",
+"id=\"srx\">Back"
 ]
 ]

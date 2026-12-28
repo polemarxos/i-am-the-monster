@@ -1,5 +1,23 @@
 [
  {
+  "version": "0.13.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Transformation: at level 20 a monster can be reborn, up to five stars. It burns from the inside, grows horns and wings, gains 8% health and damage for good with each star, and keeps one skill forever.",
+   "Skulls: a rare reward from dungeons, uprisings, cities and gods. You get some for what you have already done.",
+   "The lair is now nine rooms with ten levels each, and you see them grow. Everything you bought stays.",
+   "New map cycles: once the summit falls you can start again, with stronger enemies and better rewards.",
+   "Feeding costs more."
+  ],
+  "changes_el": [
+   "Μεταμόρφωση: στο επίπεδο 20 ένα τέρας ξαναγεννιέται, ως πέντε αστέρια. Καίγεται από μέσα, βγάζει κέρατα και φτερά, κερδίζει 8% ζωή και ζημιά για πάντα σε κάθε αστέρι, και κρατάει μία ικανότητα.",
+   "Κρανία: σπάνιο κέρδος από μπουντρούμια, εξεγέρσεις, πόλεις και θεούς. Παίρνεις και για όσα έχεις ήδη κάνει.",
+   "Η φωλιά έγινε εννέα αίθουσες με δέκα επίπεδα, και τις βλέπεις να μεγαλώνουν. Ό,τι αγόρασες μένει.",
+   "Νέοι κύκλοι στον χάρτη: όταν πέσει η κορυφή ξαναρχίζεις, με πιο δυνατούς εχθρούς και καλύτερα κέρδη.",
+   "Το τάισμα ακρίβυνε."
+  ]
+ },
+ {
   "version": "0.12.2-beta",
   "date": "2026-12-28",
   "changes": [
