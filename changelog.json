@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.14.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Much harder: every battle on the map and every dungeon was rebuilt and tuned to a player who dodges and fights well.",
+   "Bigger parties, leaders with guards, and heroes who hit harder and faster the further you go.",
+   "Fame: win easily and they send stronger heroes, with more bones for you. Lose and it drops.",
+   "Story chapters now grow with your monster's level."
+  ],
+  "changes_el": [
+   "Πολύ πιο δύσκολο: όλες οι μάχες του χάρτη και τα μπουντρούμια φτιάχτηκαν ξανά, για παίκτη που αποφεύγει και παίζει καλά.",
+   "Μεγαλύτερες παρέες, αρχηγοί με φρουρά, και ήρωες που χτυπάνε πιο δυνατά και πιο γρήγορα όσο προχωράς.",
+   "Φήμη: όταν νικάς εύκολα στέλνουν πιο δυνατούς, και παίρνεις πιο πολλά κόκαλα. Όταν χάνεις, πέφτει.",
+   "Τα κεφάλαια της ιστορίας δυναμώνουν μαζί με το τέρας σου."
+  ]
+ },
+ {
   "version": "0.13.0-beta",
   "date": "2026-12-28",
   "changes": [
