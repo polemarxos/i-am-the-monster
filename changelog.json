@@ -1,5 +1,19 @@
 [
  {
+  "version": "0.14.1-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "When your monster turns invisible you now see it as a ghost, instead of it blinking.",
+   "Fixed the short freezes during fights: effects are prepared in the menu, and blood on the floor costs much less.",
+   "The tiny pause on every hit is softer."
+  ],
+  "changes_el": [
+   "Όταν το τέρας σου γίνεται αόρατο, το βλέπεις διαφανές αντί να αναβοσβήνει.",
+   "Διορθώθηκαν τα μικρά κολλήματα στη μάχη: τα εφέ ετοιμάζονται από το μενού, και το αίμα στο πάτωμα ζητάει πολύ λιγότερη δουλειά.",
+   "Η μικρή παύση σε κάθε χτύπημα είναι πιο μαλακή."
+  ]
+ },
+ {
   "version": "0.14.0-beta",
   "date": "2026-12-28",
   "changes": [
