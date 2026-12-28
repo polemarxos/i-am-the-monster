@@ -1,0 +1,72 @@
+[
+ {
+  "id": "typh01",
+  "c": "typh",
+  "k": "in",
+  "el": "Ήρθες, παιδί μου. Μεγάλωσες.",
+  "en": "You came, my child. You have grown."
+ },
+ {
+  "id": "typh02",
+  "c": "typh",
+  "k": "in",
+  "el": "Μύριζα το αίμα τους μέσα από το βουνό. Εννιά θεοί. Μπράβο.",
+  "en": "I could smell their blood through the mountain. Nine gods. Well done."
+ },
+ {
+  "id": "typh03",
+  "c": "typh",
+  "k": "sp",
+  "el": "Εγώ τους έμαθα τη φωτιά!",
+  "en": "I taught them fire!"
+ },
+ {
+  "id": "typh04",
+  "c": "typh",
+  "k": "sp",
+  "el": "Θυμάμαι κάθε κεραυνό που μου έριξαν!",
+  "en": "I remember every bolt they threw at me!"
+ },
+ {
+  "id": "typh05",
+  "c": "typh",
+  "k": "sp",
+  "el": "Κράτα την αναπνοή σου!",
+  "en": "Hold your breath!"
+ },
+ {
+  "id": "typh06",
+  "c": "typh",
+  "k": "hit",
+  "el": "Από εμένα τα πήρες αυτά τα δόντια!",
+  "en": "You got those teeth from me!"
+ },
+ {
+  "id": "typh07",
+  "c": "typh",
+  "k": "hit",
+  "el": "Χίλια χρόνια είχα να πονέσω. Μου έλειψε.",
+  "en": "A thousand years since anything hurt. I missed it."
+ },
+ {
+  "id": "typh08",
+  "c": "typh",
+  "k": "hit",
+  "el": "Τη μάνα σου την έτρωγες πιο ευγενικά!",
+  "en": "You were politer when you bit your mother!"
+ },
+ {
+  "id": "typh09",
+  "c": "typh",
+  "k": "die",
+  "el": "Τώρα είσαι εσύ ο πατέρας τους.",
+  "en": "Now you are the father of them all."
+ },
+ {
+  "id": "typh10",
+  "c": "typh",
+  "k": "win",
+  "el": "Κοιμήσου. Θα ξαναπροσπαθήσεις αύριο.",
+  "en": "Sleep. You can try again tomorrow."
+ }
+]

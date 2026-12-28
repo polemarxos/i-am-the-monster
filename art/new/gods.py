@@ -120,6 +120,40 @@ def kuku():
         ct(q,'scale',c,[(s*.42,1.8,0,.22),(s*.8,1.75,.05,.18),(s*1.0,1.35,.2,.14),(s*1.0,.98,.4,.11)],16,16);H,T=real.handE(s*1.0,.86,.48,s,.2,.3,3);sdf(q,'scale',c,H,.024,.025);real.claws(q,T,'#d8d0b0')
         for i in range(26):t=i/25;p=Vector((s*(.45+.55*min(1,t*1.4)),1.85-.75*max(0,t-.35),-.05+.3*t));spike(q,'fur',C[i%5],p,(s*.7,-.55+.5*(1-t),-.6),.95-.35*t,.1,(0,-.15,0),6)
     return dict(b=O3,h=(0,2.2,.1),j=(0,2.25,.25),l=(-.42,1.85,0),r=(.42,1.85,0),fl=O3,fr=O3)
+def typh():
+    c='#4a3630';pv=man(c,'skin',.86,.66,.58,.06,arm=.29,leg=.2,cl='#2a1410',fl=.3);random.seed(11)
+    # από τη μέση και κάτω φίδια
+    lathe('b','scale','#2c3a2a',[(.2,1.0),(.6,.86),(.95,.68),(1.22,.58)],n=40,flat=.9,fold=.12)
+    for i in range(9):
+        a=i*.7;ct('b','scale',('#33452f','#40331f','#2a3830')[i%3],[(.5*cos(a),1.15,.42*sin(a),.13),(.85*cos(a+.3),.75,.75*sin(a+.3)+.05,.16),(1.1*cos(a+.7),.3,.95*sin(a+.7)+.1,.15),(1.25*cos(a+1.0),-.1,1.1*sin(a+1.0),.1)],16,9)
+    def snk(p,base,mid,end,r,col,e='#ffb020'):
+        b,m,z=Vector(base),Vector(mid),Vector(end);w=Vector((random.uniform(-.12,.12),random.uniform(-.1,.12),.05));ct(p,'scale',col,[(*b,r*1.15),(*(b.lerp(m,.55)+w),r),(*m,r*.9),(*(m.lerp(z,.6)-w*.6),r*.75),(*z,r*.7)],18,9);d=(z-m).normalized();f=(d+Vector((0,-.25,.75))).normalized();h=z+f*r*1.1
+        ell(p,'scale',col,h,(r*1.05,r*.78,r*1.35),seg=12);ell(p,'scale',col,h+f*r*1.3+Vector((0,-.12*r,0)),(r*.72,r*.45,r*.95),seg=10);ell(p,'wet','#5a0a0c',h+f*r*1.55+Vector((0,-.55*r,0)),(r*.6,r*.18,r*.8),seg=8)
+        sd=f.cross(Vector((0,1,0)));sd=sd.normalized()if sd.length>.05 else Vector((1,0,0))
+        for q in S1:ell(p,'glow',e,h+sd*q*r*.72+Vector((0,r*.45,0))+f*r*.55,(r*.2,r*.2,r*.2),seg=6);spike(p,'tooth','#d8d0b0',h+f*r*1.95+sd*q*r*.38+Vector((0,-.2*r,0)),(f.x*.2,-1,f.z*.2),r*.9,r*.13,n=5)
+    G=('#3d5236','#55401f','#2f463c','#5a2e22')
+    for k in S1:
+        for i in range(4):snk('b',(k*(.42+.12*i),2.12-.05*i,-.22),(k*(.78+.3*i),2.72-.2*i+.12*(i%2),-.38),(k*(1.0+.34*i),2.98-.42*i,.12+.1*i),.115-.008*i,G[i])
+        # φτερά
+        B=[(k*.35,2.05,-.38,.09),(k*1.15,2.95,-.75,.075),(k*2.15,3.35,-.85,.05),(k*2.95,3.0,-.75,.015)];ct('b','horn','#1c1412',B,20,8)
+        for i in range(34):
+            t=i/33;x=.45+2.45*t;y=2.1+1.28*sin(min(1,t*1.25)*1.5)-.35*max(0,t-.75);spike('b','fur',('#17100e','#241613','#3a1a12')[i%3],(k*x,y,-.5-.32*sin(t*3)),(k*(.15+.5*t),-1,-.12),1.75-.75*t,.15,(0,-.12,0),5)
+        # σπασμένες αλυσίδες στους καρπούς
+        q='l'if k<0 else'r'
+        for j in range(3):lathe(q,'metal','#5a5148',[(-.03,.17),(.03,.17)],(k*1.02,1.0+.06*j,.36),14,cap=False)
+        for j in range(5):ell(q,'metal','#5a5148',(k*1.13,.86-.13*j,.36+.03*j),(.045,.075,.02)if j%2 else(.02,.075,.045),seg=8)
+    with At((0,2.44,.18),O3,1.34):
+        ogre(c,eye='#ff8a1a',brow='#120a08',old=True)
+        for i in range(70):a=random.uniform(-1.15,1.15);y=random.uniform(-.24,-.1);spike('h','glow'if i%3 else'fur',('#ff7a1a','#ffb040','#1a0e0a')[i%3 if i%3 else 2],(.17*sin(a),y,.17*cos(a)+.02),(sin(a)*.5,-1,.35),random.uniform(.2,.44),.035,(0,.06,0),5)
+        for i in range(17):
+            a=-1.9+3.8*i/16;y=.24+.05*cos(a);snk('h',(.17*sin(a),y-.06,-.02-.08*abs(sin(a))),(.32*sin(a)+.05*sin(i*2.),y+.22+.1*(i%3),-.1),(.52*sin(a),y+.34+.16*cos(a)+.08*(i%2),.1+.08*(i%3)),.042,G[i%4],'#ff5a20')
+        for k in S1:horn('h','#241a16',[(k*.17,.18,.04,.06),(k*.36,.4,.0,.05),(k*.42,.72,.12,.03),(k*.3,.95,.3,.004)])if 0 else ct('h','horn','#2a1e18',[(k*.17,.18,.04,.062),(k*.38,.38,-.02,.052),(k*.46,.72,.08,.034),(k*.34,.98,.26,.004)],16,9)
+    # ρωγμές με φωτιά στο στήθος
+    for i in range(11):
+        x=random.uniform(-.45,.45);y=random.uniform(1.4,2.0);z=.52-.45*x*x-.1*abs(y-1.7);A=[(x,y,z,.012)]
+        for j in range(4):x+=random.uniform(-.09,.09);y-=random.uniform(.05,.12);A.append((x,y,.53-.45*x*x-.12*abs(y-1.7),.014 if j<3 else .003))
+        tube('b','glow','#ff6a18',A,5)
+    return pv
 # κομμάτια που φαίνονται όταν κόβεται κάτι
 def gore(n,pv):
     M='#8a0c10';D='#4a0508';B='#d8cca8';ladyq=n in('athe','hera');W={}

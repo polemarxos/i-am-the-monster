@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.16.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "Final battle: eat all 9 gods and Typhon wakes, the father of all monsters. Five phases, his own voice",
+   "Any monster that eats Typhon gets a blue flame",
+   "Ending scenes for the 3 big cities",
+   "Two new achievements"
+  ],
+  "changes_el": [
+   "Τελική μάχη: φάε και τους 9 θεούς και ξυπνάει ο Τυφώνας, ο πατέρας όλων των τεράτων. Πέντε φάσεις, δική του φωνή",
+   "Όποιο τέρας φάει τον Τυφώνα παίρνει μπλε φλόγα",
+   "Σκηνές τέλους για τις 3 μεγάλες πόλεις",
+   "Δύο νέα επιτεύγματα"
+  ]
+ },
+ {
   "version": "0.15.0-beta",
   "date": "2026-12-28",
   "changes": [

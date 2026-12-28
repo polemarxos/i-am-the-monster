@@ -32,4 +32,4 @@ def eng(s,miss=None):
     s=s.replace("'art/v_'","'art/en/v_'")
     return s.replace('«','“').replace('»','”')
 if __name__=='__main__':
-    M=[];s=eng(open('/home/claude/teras2/index.html').read(),M);open('/home/claude/teras2/en.html','w').write(s);print('λείπουν',len(M));[print(x[:700],'\n--') for x in M]
+    M=[];s=eng(open('/home/claude/teras2/index.html').read(),M);open('/home/claude/teras2/en.html','w').write(s);print('λείπουν',len(M));[print(re.findall("[^<>`]{0,25}[Ͱ-Ͽἀ-῿][^<>`]{0,60}",x) if len(x)>700 else x,'\n--') for x in M]
