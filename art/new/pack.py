@@ -37,6 +37,7 @@ def main(W,mons):
         s='window.ART='+json.dumps(dict(floor=[img(f'floor{i}.png',84)for i in range(3)],cam=[img(f'cam{i}.png',84,1)for i in range(3)],tex=T,M={k:model(v)for k,v in H.items()if k not in HX and k!='castle'}),separators=(',',':'))+';window.ARTM={};'
         open(W+'base.js','w').write(s);print('base',len(s)//1024,'KB')
     for k in mons:
+        if k[:2]=='g_':s=f'ARTG.{k[2:]}='+json.dumps(model(json.load(open(G+f'glite/{k[2:]}.json'))),separators=(',',':'))+';';open(W+f'{k}.js','w').write(s);print(k,len(s)//1024,'KB');continue
         if k=='base':continue
         if k[0]=='p'and k[1:].isdigit():
             s=f'PLC[{k[1:]}]='+json.dumps(dict(f=img(f'floor{k[1:]}.png',82),c=img(f'cam{k[1:]}.png',82,1)),separators=(',',':'))+';';open(W+f'{k}.js','w').write(s);print(k,len(s)//1024,'KB');continue  # startswith('p')

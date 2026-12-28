@@ -1,0 +1,380 @@
+[
+ {
+  "id": "zeus01",
+  "c": "zeus",
+  "k": "in",
+  "el": "Εγώ είμαι ο Δίας. Από κάτω σε έβλεπα πιο μικρό.",
+  "en": "I am Zeus. You looked smaller from up here."
+ },
+ {
+  "id": "zeus02",
+  "c": "zeus",
+  "k": "in",
+  "el": "Έφαγες τους ήρωές μου. Οι μισοί ήταν παιδιά μου.",
+  "en": "You ate my heroes. Half of them were my children."
+ },
+ {
+  "id": "zeus03",
+  "c": "zeus",
+  "k": "sp",
+  "el": "Κεραυνός! Κι άλλος!",
+  "en": "Lightning! And another!"
+ },
+ {
+  "id": "zeus04",
+  "c": "zeus",
+  "k": "hit",
+  "el": "Αυτό το χέρι κρατούσε τον ουρανό!",
+  "en": "That hand was holding up the sky!"
+ },
+ {
+  "id": "zeus05",
+  "c": "zeus",
+  "k": "die",
+  "el": "Ποιος… θα πει τον καιρό… αύριο…",
+  "en": "Who… will do the weather… tomorrow…"
+ },
+ {
+  "id": "zeus06",
+  "c": "zeus",
+  "k": "win",
+  "el": "Κάψτε ό,τι έμεινε.",
+  "en": "Burn what's left."
+ },
+ {
+  "id": "pose01",
+  "c": "pose",
+  "k": "in",
+  "el": "Ο Ποσειδώνας! Μύρισα αίμα από τον βυθό.",
+  "en": "Poseidon! I smelled blood from the sea floor."
+ },
+ {
+  "id": "pose02",
+  "c": "pose",
+  "k": "in",
+  "el": "Ό,τι γεννήθηκε από τη θάλασσα, γυρίζει στη θάλασσα.",
+  "en": "What was born of the sea goes back to the sea."
+ },
+ {
+  "id": "pose03",
+  "c": "pose",
+  "k": "sp",
+  "el": "Παλίρροια!",
+  "en": "High tide!"
+ },
+ {
+  "id": "pose04",
+  "c": "pose",
+  "k": "hit",
+  "el": "Βάφεις τη θάλασσά μου κόκκινη!",
+  "en": "You're turning my sea red!"
+ },
+ {
+  "id": "pose05",
+  "c": "pose",
+  "k": "die",
+  "el": "Αδειάζω… σαν μπανιέρα…",
+  "en": "I'm draining… like a bathtub…"
+ },
+ {
+  "id": "pose06",
+  "c": "pose",
+  "k": "win",
+  "el": "Στα ψάρια!",
+  "en": "To the fish!"
+ },
+ {
+  "id": "hade01",
+  "c": "hade",
+  "k": "in",
+  "el": "Ο Άδης. Συνήθως έρχονται αυτοί σε μένα.",
+  "en": "Hades. Usually they come to me."
+ },
+ {
+  "id": "hade02",
+  "c": "hade",
+  "k": "in",
+  "el": "Μου έστειλες πολλή δουλειά τελευταία.",
+  "en": "You've been sending me a lot of work lately."
+ },
+ {
+  "id": "hade03",
+  "c": "hade",
+  "k": "sp",
+  "el": "Βγείτε, νεκροί μου!",
+  "en": "Rise, my dead!"
+ },
+ {
+  "id": "hade04",
+  "c": "hade",
+  "k": "hit",
+  "el": "Έχω αιώνες να ματώσω. Ενδιαφέρον.",
+  "en": "I haven't bled in ages. Interesting."
+ },
+ {
+  "id": "hade05",
+  "c": "hade",
+  "k": "die",
+  "el": "Τώρα… πού πάω εγώ;",
+  "en": "Now… where do I go?"
+ },
+ {
+  "id": "hade06",
+  "c": "hade",
+  "k": "win",
+  "el": "Καλώς ήρθες κάτω.",
+  "en": "Welcome downstairs."
+ },
+ {
+  "id": "odin01",
+  "c": "odin",
+  "k": "in",
+  "el": "Ο Όντιν. Έδωσα ένα μάτι για να δω το τέλος. Δεν ήσουν εσύ.",
+  "en": "Odin. I gave an eye to see the end. It wasn't you."
+ },
+ {
+  "id": "odin02",
+  "c": "odin",
+  "k": "in",
+  "el": "Τα κοράκια μου μου είπαν τι έκανες.",
+  "en": "My ravens told me what you did."
+ },
+ {
+  "id": "odin03",
+  "c": "odin",
+  "k": "sp",
+  "el": "Γκούνγκνιρ, βρες το!",
+  "en": "Gungnir, find it!"
+ },
+ {
+  "id": "odin04",
+  "c": "odin",
+  "k": "hit",
+  "el": "Πρόσεχε! Μου έχει μείνει μόνο ένα!",
+  "en": "Careful! I only have one left!"
+ },
+ {
+  "id": "odin05",
+  "c": "odin",
+  "k": "die",
+  "el": "Αυτό… δεν το είχα δει…",
+  "en": "That… I didn't foresee…"
+ },
+ {
+  "id": "odin06",
+  "c": "odin",
+  "k": "win",
+  "el": "Κλείστε τις πύλες της Βαλχάλα.",
+  "en": "Close the gates of Valhalla."
+ },
+ {
+  "id": "ra01",
+  "c": "ra",
+  "k": "in",
+  "el": "Είμαι ο Ρα. Μη με κοιτάς κατάματα.",
+  "en": "I am Ra. Don't look straight at me."
+ },
+ {
+  "id": "ra02",
+  "c": "ra",
+  "k": "in",
+  "el": "Κάθε βράδυ νικάω ένα τέρας. Απόψε έχω εσένα.",
+  "en": "Every night I beat a monster. Tonight it's you."
+ },
+ {
+  "id": "ra03",
+  "c": "ra",
+  "k": "sp",
+  "el": "Ξημερώνει!",
+  "en": "Sunrise!"
+ },
+ {
+  "id": "ra04",
+  "c": "ra",
+  "k": "hit",
+  "el": "Σκοτείνιασε! Γιατί σκοτείνιασε;",
+  "en": "It went dark! Why did it go dark?"
+ },
+ {
+  "id": "ra05",
+  "c": "ra",
+  "k": "die",
+  "el": "Αύριο… δεν ξημερώνει…",
+  "en": "Tomorrow… there's no morning…"
+ },
+ {
+  "id": "ra06",
+  "c": "ra",
+  "k": "win",
+  "el": "Και έγινε μέρα.",
+  "en": "And there was daylight."
+ },
+ {
+  "id": "peru01",
+  "c": "peru",
+  "k": "in",
+  "el": "Ο Περούν! Ήρθα με το τσεκούρι και χωρίς υπομονή.",
+  "en": "Perun! I brought my axe and no patience."
+ },
+ {
+  "id": "peru02",
+  "c": "peru",
+  "k": "in",
+  "el": "Έριξα κεραυνό στο δέντρο σου. Τώρα σειρά σου.",
+  "en": "I struck your tree with lightning. Now it's your turn."
+ },
+ {
+  "id": "peru03",
+  "c": "peru",
+  "k": "sp",
+  "el": "Βροντή!",
+  "en": "Thunder!"
+ },
+ {
+  "id": "peru04",
+  "c": "peru",
+  "k": "hit",
+  "el": "Τα μούσια μου! Τα έπλεκα τρεις μέρες!",
+  "en": "My beard! I braided it for three days!"
+ },
+ {
+  "id": "peru05",
+  "c": "peru",
+  "k": "die",
+  "el": "Πείτε στη βροχή… να σταματήσει…",
+  "en": "Tell the rain… to stop…"
+ },
+ {
+  "id": "peru06",
+  "c": "peru",
+  "k": "win",
+  "el": "Κόψε ξύλα, τελειώσαμε!",
+  "en": "Chop some wood, we're done here!"
+ },
+ {
+  "id": "athe01",
+  "c": "athe",
+  "k": "in",
+  "el": "Αθηνά. Σε σκέφτηκα προσεκτικά πριν έρθω.",
+  "en": "Athena. I thought about you carefully before I came."
+ },
+ {
+  "id": "athe02",
+  "c": "athe",
+  "k": "in",
+  "el": "Κάθε κατάρα που έριξα είχε λόγο. Εσύ είσαι ο λόγος.",
+  "en": "Every curse I cast had a reason. You are the reason."
+ },
+ {
+  "id": "athe03",
+  "c": "athe",
+  "k": "sp",
+  "el": "Στρατηγική, όχι δύναμη!",
+  "en": "Strategy, not strength!"
+ },
+ {
+  "id": "athe04",
+  "c": "athe",
+  "k": "hit",
+  "el": "Αυτό δεν ήταν στο σχέδιο.",
+  "en": "That was not in the plan."
+ },
+ {
+  "id": "athe05",
+  "c": "athe",
+  "k": "die",
+  "el": "Γεννήθηκα από ένα κεφάλι… και το έχασα…",
+  "en": "I was born from a head… and I've lost mine…"
+ },
+ {
+  "id": "athe06",
+  "c": "athe",
+  "k": "win",
+  "el": "Ήταν προφανές από την αρχή.",
+  "en": "It was obvious from the start."
+ },
+ {
+  "id": "hera01",
+  "c": "hera",
+  "k": "in",
+  "el": "Η Ήρα. Εγώ τα μεγάλωσα τα τέρατα. Εγώ θα τα μαζέψω.",
+  "en": "Hera. I raised the monsters. I'll put them away."
+ },
+ {
+  "id": "hera02",
+  "c": "hera",
+  "k": "in",
+  "el": "Έχω θυμώσει με χειρότερους από σένα. Με τον άντρα μου, ας πούμε.",
+  "en": "I've been angrier with worse than you. My husband, for instance."
+ },
+ {
+  "id": "hera03",
+  "c": "hera",
+  "k": "sp",
+  "el": "Εκατό μάτια σε βλέπουν!",
+  "en": "A hundred eyes are watching you!"
+ },
+ {
+  "id": "hera04",
+  "c": "hera",
+  "k": "hit",
+  "el": "Το φόρεμα! Κοίτα τι έκανες στο φόρεμα!",
+  "en": "The dress! Look what you did to the dress!"
+ },
+ {
+  "id": "hera05",
+  "c": "hera",
+  "k": "die",
+  "el": "Αυτό… φταίει ο Δίας…",
+  "en": "This… is Zeus's fault…"
+ },
+ {
+  "id": "hera06",
+  "c": "hera",
+  "k": "win",
+  "el": "Και τώρα, τάξη.",
+  "en": "And now, some order."
+ },
+ {
+  "id": "kuku01",
+  "c": "kuku",
+  "k": "in",
+  "el": "Κουκουλκάν. Φτερά, λέπια, και πολλά δόντια.",
+  "en": "Kukulkan. Feathers, scales, and a lot of teeth."
+ },
+ {
+  "id": "kuku02",
+  "c": "kuku",
+  "k": "in",
+  "el": "Δύο φορές τον χρόνο κατεβαίνω τη σκάλα. Σήμερα κατέβηκα για σένα.",
+  "en": "Twice a year I come down the stairs. Today I came for you."
+ },
+ {
+  "id": "kuku03",
+  "c": "kuku",
+  "k": "sp",
+  "el": "Γυρίζει ο άνεμος!",
+  "en": "The wind is turning!"
+ },
+ {
+  "id": "kuku04",
+  "c": "kuku",
+  "k": "hit",
+  "el": "Μου ξερίζωσες τα φτερά!",
+  "en": "You tore out my feathers!"
+ },
+ {
+  "id": "kuku05",
+  "c": "kuku",
+  "k": "die",
+  "el": "Το ημερολόγιο… τελείωσε…",
+  "en": "The calendar… has ended…"
+ },
+ {
+  "id": "kuku06",
+  "c": "kuku",
+  "k": "win",
+  "el": "Νέος κύκλος. Χωρίς εσένα.",
+  "en": "A new cycle. Without you."
+ }
+]

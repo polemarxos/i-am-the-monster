@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.11.0-beta",
+  "date": "2026-12-28",
+  "changes": [
+   "World map: 28 areas from your forest to the summit, with villages, ambushes, castles and heroes of myth. Whatever you conquer burns, and pays you bones even while you are away.",
+   "Uprisings: every few hours an area may rise up. Take it back for more bones.",
+   "Nine gods: finish a monster's story and the god of its myth comes down. A giant you take apart piece by piece, hands first, head last.",
+   "Fixed: the game could freeze the first time you attacked a castle."
+  ],
+  "changes_el": [
+   "Χάρτης του κόσμου: 28 περιοχές από το δάσος σου ως την κορυφή, με χωριά, ενέδρες, κάστρα και ήρωες της μυθολογίας. Ό,τι κατακτάς καίγεται, και σου πληρώνει κόκαλα ακόμα κι όταν λείπεις.",
+   "Εξεγέρσεις: κάθε λίγες ώρες μπορεί να ξεσηκωθεί μια περιοχή. Πάρ' την πίσω για πιο πολλά κόκαλα.",
+   "Εννέα θεοί: τελείωσε την ιστορία ενός τέρατος και κατεβαίνει ο θεός του μύθου του. Ένας γίγαντας που τον κομματιάζεις, πρώτα τα χέρια, τελευταίο το κεφάλι.",
+   "Διορθώθηκε: το παιχνίδι μπορούσε να παγώσει την πρώτη φορά που έκανες επίθεση σε κάστρο."
+  ]
+ },
+ {
   "version": "0.10.0-beta",
   "date": "2026-12-28",
   "changes": [

@@ -21,7 +21,7 @@ def f(g):
         print(n,'κυλάει',round(r[0]),'μετά από ένα σύρσιμο',round(a),'υπόλοιπο',e,'ΟΚ' if r[0]<3 or (a>5 and e<3) else 'ΟΧΙ');g.screenshot(path='tmp.png');ims.append(Image.open('tmp.png').convert('RGB'))
     ck=lambda i:f"document.getElementById('{i}').click()"
     go('menu','', '#mons button');go('menu','','.two button,#rankb,#lvb');go('tree',ck('lvb'),'#trl button');go('nest',ck('nestb'),'button');go('miss',ck('missb'),'.ms');go('story',ck('stob'),'button');go('myth',ck('mythb'),'p')
-    print('πόντοι ίδιοι:',tr0==g.evaluate("JSON.stringify(sv.tr||{})"))
+    print(g.evaluate('JSON.stringify(sv.tr||{})'),'πόντοι ίδιοι:',tr0==g.evaluate("JSON.stringify(sv.tr||{})"))
     w,h=ims[0].size;o=Image.new('RGB',(7*w,h))
     for i,m in enumerate(ims):o.paste(m,(i*w,0))
     o.save('/tmp/scroll.png')

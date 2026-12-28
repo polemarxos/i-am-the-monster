@@ -338,5 +338,141 @@
 [
 ".join(', ')}.</b> Στην οργή:",
 ".join(', ')}.</b> In rage:"
+],
+[
+"Ο ουρανός είναι άδειος",
+"The sky is empty"
+],
+[
+"' νίκησε'",
+"' won'"
+],
+[
+"' δεν απαντάει στις προσευχές μας από χτες. Βρήκαμε ένα χέρι στην πλατεία. Είναι μεγαλύτερο από την πλατεία.'",
+"' has not answered our prayers since yesterday. We found a hand in the square. It is bigger than the square.'"
+],
+[
+"Βρέχει στάχτη από ψηλά. Χτύπα τα χέρια όσο ακουμπάνε στο πάτωμα, και το κεφάλι όταν σκύβει.",
+"Ash is falling from above. Hit the hands while they rest on the floor, and the head when it bows."
+],
+[
+"Έμαθε για τους ήρωες που έφαγες, και θύμωσε.",
+"Someone up there heard about the heroes you ate."
+],
+[
+"Θυμώνει όταν τελειώσει η ιστορία.",
+"Gets angry once the story ends."
+],
+[
+"<em>Φάε έναν θεό.</em>",
+"<em>Eat a god.</em>"
+],
+[
+" θύμωσε</button>",
+" is angry</button>"
+],
+[
+"Ξέχασαν τι τους έκανες. Θύμισέ τους το.",
+"They forgot what you did to them. Remind them."
+],
+[
+"Το έχεις ήδη κατακτήσει.",
+"Already conquered."
+],
+[
+"`Για επίπεδο ${wmLv(wmS)} και πάνω.`",
+"`For level ${wmLv(wmS)} and up.`"
+],
+[
+"Προηγούμενο τέρας",
+"Previous monster"
+],
+[
+"Επόμενο τέρας",
+"Next monster"
+],
+[
+"<small>Επίπεδο ${lv}</small>",
+"<small>Level ${lv}</small>"
+],
+[
+"'Κλειδωμένο'",
+"'Locked'"
+],
+[
+"'Επίθεση'}</button>",
+"'Attack'}</button>"
+],
+[
+"Ο κόσμος είναι δικός σου",
+"The world is yours"
+],
+[
+"'Έπεσε: '",
+"'Fallen: '"
+],
+[
+"'Πάλι ησυχία'",
+"'Quiet again'"
+],
+[
+"': τέλος'",
+"': finished'"
+],
+[
+"': άντεξαν'",
+"': they held'"
+],
+[
+"Δεν υπάρχει πια κανείς να διαβάσει αυτή την εφημερίδα. Την τυπώσαμε από συνήθεια.",
+"There is no one left to read this newspaper. We printed it out of habit."
+],
+[
+"Όσοι ξεσηκώθηκαν ξάπλωσαν πάλι. Για πάντα.",
+"Those who rose up are lying down again. For good."
+],
+[
+"Από σήμερα οι χάρτες δείχνουν το μέρος με μαύρο. Όσοι ζούσαν εκεί πληρώνουν σε κόκαλα.",
+"From today the maps show this place in black. Those who lived there pay in bones."
+],
+[
+"Ο δρόμος είναι ανοιχτός. Και κόκκινος.",
+"The road is open. And red."
+],
+[
+"Λένε ότι σε είδαν να φεύγεις κουτσαίνοντας. Ο στόχος ήταν: ",
+"They say you were seen limping away. The goal was: "
+],
+[
+"Κάψε και τα 8 κτίρια",
+"Burn all 8 buildings"
+],
+[
+"Γκρέμισε το κάστρο και φάε τον βασιλιά",
+"Bring down the castle and eat the king"
+],
+[
+"'Φάε έναν θεό'",
+"'Eat a god'"
+],
+[
+"Στον χάρτη",
+"To the map"
+],
+[
+"Πίσω στον χάρτη",
+"Back to the map"
+],
+[
+"'Πίσω στη φωλιά'",
+"'Back to the lair'"
+],
+[
+"<b>Το τέρας σου μεγάλωσε!</b></p>'",
+"<b>Your monster grew!</b></p>'"
+],
+[
+"Στον χάρτη",
+"To the map"
 ]
 ]
