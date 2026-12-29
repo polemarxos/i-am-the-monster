@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "changes": [
+   "The beta is over: this is the first full version. Your progress stays exactly as it is",
+   "24 monsters, a world map with 28 areas, 9 dungeons, 9 giant gods, Typhon and the 30 floors of the Descent"
+  ],
+  "changes_el": [
+   "Τέλος η beta: αυτή είναι η πρώτη πλήρης έκδοση. Η πρόοδός σου μένει ακριβώς όπως είναι",
+   "24 τέρατα, χάρτης με 28 περιοχές, 9 μπουντρούμια, 9 γίγαντες θεοί, ο Τυφώνας και οι 30 όροφοι της Καθόδου"
+  ]
+ },
+ {
   "version": "0.20.0-beta",
   "date": "2026-12-29",
   "changes": [

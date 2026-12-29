@@ -11,9 +11,9 @@ You are the final boss, and 8 parties of heroes come to kill you. Whoever escape
 - 4 τέρατα / 4 monsters, 3 boss, 3 αίθουσες / rooms, 18 μεταλλάξεις / mutations
 - Μόνιμη φωλιά / a permanent lair, 10 βαθμοί τρόμου για κάθε τέρας / 10 dread ranks per monster
 
-**Beta. Εγκατάσταση:** κατέβασε το `IAmTheMonster.apk` από τις [εκδόσεις](../../releases). Θέλει Android 8 ή νεότερο. Μετά ενημερώνεται μόνο του. Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις.
+**Εγκατάσταση:** κατέβασε το `IAmTheMonster.apk` από τις [εκδόσεις](../../releases). Θέλει Android 8 ή νεότερο. Μετά ενημερώνεται μόνο του. Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις.
 
-**Beta. Install:** get `IAmTheMonster.apk` from [Releases](../../releases). It needs Android 8 or newer. After that it updates itself. Works offline, no ads.
+**Install:** get `IAmTheMonster.apk` from [Releases](../../releases). It needs Android 8 or newer. After that it updates itself. Works offline, no ads.
 
 ## How it is made
 - `web/` is the whole game: one HTML page with three.js r128 (MIT). `app/` is a small Android app that shows it, with the self update
