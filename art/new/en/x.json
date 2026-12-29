@@ -514,15 +514,11 @@
 "Κατάκτησε 14 περιοχές": "Conquer 14 areas",
 "Ο κόσμος κάηκε": "The world burned",
 "Κατάκτησε όλο τον χάρτη": "Conquer the whole map",
-"Πάλι ησυχία": "Quiet again",
-"Πνίξε 5 εξεγέρσεις": "Crush 5 uprisings",
-"Ξεσηκώθηκαν: ": "Uprising: ",
 "Οι περιοχές σου πλήρωσαν ": "Your lands paid ",
 " από 28": " of 28",
 "Κάψε και τα 8 κτίρια": "Burn all 8 buildings",
 "Γκρέμισε το κάστρο και φάε τον βασιλιά": "Bring down the castle and eat the king",
 "Χάρτης του κόσμου <span>": "World map <span>",
-", εξέγερση!": ", uprising!",
 "Θέλουν το πέρασμα πίσω. Κράτα το.": "They want the pass back. Hold it.",
 "Το μπουντρούμι σου": "Your dungeon",
 "Εδώ ξέρεις κάθε γωνιά. Κανένα κόλπο, μόνο εσύ και αυτοί.": "You know every corner here. No tricks, just you and them.",
@@ -676,7 +672,6 @@
 " από 9 θεούς</span>": " of 9 gods</span>",
 " από 24</span>": " of 24</span>",
 " από 28 κατακτήσεις": " of 28 conquered",
-"Εξέγερση! Σε περιμένουν": "Revolt! They are waiting",
 "Χάρτης του κόσμου": "World map",
 "</b><small>Επίπεδο ": "</b><small>Level ",
 "Βγήκε νέα έκδοση: ": "New version out: ",
@@ -703,8 +698,5 @@
 "Η Κάθοδος": "The Descent",
 "Μια γριά με σιδερένια δόντια. Το σπίτι της το φοράει.": "An old woman with iron teeth. She wears her house.",
 "Μακριά χέρια": "Long arms",
-"Τα χέρια της φτάνουν παντού!": "Her hands reach everywhere!",
-"Εξέγερση: ": "Revolt: ",
-"Εξέγερση! Πνίξε την για να προχωρήσεις": "Revolt! Put it down to go on",
-" τους ξεσήκωσε!": " started the revolt!"
+"Τα χέρια της φτάνουν παντού!": "Her hands reach everywhere!"
 }

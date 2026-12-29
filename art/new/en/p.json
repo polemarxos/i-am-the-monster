@@ -1,33 +1,5 @@
 [
 [
-"', φάε και τον αρχηγό τους'",
-"', and eat their leader'"
-],
-[
-" Ο δρόμος άνοιξε.",
-" The road is open."
-],
-[
-"σου είχε ξεφύγει, με μια ουλή. Γύρισε και τους ξεσήκωσε.",
-"got away from you once, with a scar. They came back and started a revolt."
-],
-[
-"'τους ξεσήκωσε.'",
-"'started a revolt.'"
-],
-[
-" Όσο κρατάει η εξέγερση δεν μπορείς να προχωρήσεις στον χάρτη.",
-" You cannot move on across the map until you put it down."
-],
-[
-"Πίσω σου έχει εξέγερση. Πνίξε την πρώτα: ",
-"There is a revolt behind you. Put it down first: "
-],
-[
-"'Πρώτα η εξέγερση'",
-"'Revolt first'"
-],
-[
 "Γέμισε",
 "Full"
 ],
@@ -400,10 +372,6 @@
 " is angry</button>"
 ],
 [
-"Ξέχασαν τι τους έκανες. Θύμισέ τους το.",
-"They forgot what you did to them. Remind them."
-],
-[
 "Το έχεις ήδη κατακτήσει.",
 "Already conquered."
 ],
@@ -440,10 +408,6 @@
 "'Fallen: '"
 ],
 [
-"'Πάλι ησυχία'",
-"'Quiet again'"
-],
-[
 "': τέλος'",
 "': finished'"
 ],
@@ -454,10 +418,6 @@
 [
 "Δεν υπάρχει πια κανείς να διαβάσει αυτή την εφημερίδα. Την τυπώσαμε από συνήθεια.",
 "There is no one left to read this newspaper. We printed it out of habit."
-],
-[
-"Όσοι ξεσηκώθηκαν ξάπλωσαν πάλι. Για πάντα.",
-"Those who rose up are lying down again. For good."
 ],
 [
 "Από σήμερα οι χάρτες δείχνουν το μέρος με μαύρο. Όσοι ζούσαν εκεί πληρώνουν σε κόκαλα.",
@@ -886,9 +846,5 @@
 [
 "Επίπεδο ${G.lv1}!",
 "Level ${G.lv1}!"
-],
-[
-"(q?'Η ':'η '):(q?'Ο ':'ο ')",
-"'':''"
 ]
 ]
