@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.18.1-beta",
+  "date": "2026-12-29",
+  "changes": [
+   "Every monster you free now starts at level 1"
+  ],
+  "changes_el": [
+   "Κάθε τέρας που ελευθερώνεις ξεκινάει από το επίπεδο 1"
+  ]
+ },
+ {
   "version": "0.18.0-beta",
   "date": "2026-12-28",
   "changes": [

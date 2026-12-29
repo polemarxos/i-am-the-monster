@@ -1,8 +1,8 @@
 **Beta**
 
-**Νέο:** Νέο end game, η Κάθοδος: 30 όροφοι κάτω από το βουνό, ανοίγει μετά τον Τυφώνα. Κατεβαίνεις με όλα σου τα τέρατα, κρατάνε τις πληγές τους, και όποιο πέσει βγαίνει ως το τέλος. Πολύ XP, διπλό στα μικρά επίπεδα. Στον τελευταίο όροφο περιμένει ο Χάρος. Διορθώθηκε μια μάχη με τον Ζήτη που χαλούσε αν πατούσες οργή την ώρα που σε τραβούσε.
+**Νέο:** Κάθε τέρας που ελευθερώνεις ξεκινάει από το επίπεδο 1.
 
-**New:** New end game, the Descent: 30 floors under the mountain, open after Typhon. Go down with all your monsters. They keep their wounds, and one that falls is out until the end. Lots of XP, double for low levels. Charon waits on the last floor. Fixed a fight with Zetes that broke if you used rage while he was pulling you.
+**New:** Every monster you free now starts at level 1.
 
 **Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.
 
