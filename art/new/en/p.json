@@ -1,5 +1,33 @@
 [
 [
+"', φάε και τον αρχηγό τους'",
+"', and eat their leader'"
+],
+[
+" Ο δρόμος άνοιξε.",
+" The road is open."
+],
+[
+"σου είχε ξεφύγει, με μια ουλή. Γύρισε και τους ξεσήκωσε.",
+"got away from you once, with a scar. They came back and started a revolt."
+],
+[
+"'τους ξεσήκωσε.'",
+"'started a revolt.'"
+],
+[
+" Όσο κρατάει η εξέγερση δεν μπορείς να προχωρήσεις στον χάρτη.",
+" You cannot move on across the map until you put it down."
+],
+[
+"Πίσω σου έχει εξέγερση. Πνίξε την πρώτα: ",
+"There is a revolt behind you. Put it down first: "
+],
+[
+"'Πρώτα η εξέγερση'",
+"'Revolt first'"
+],
+[
 "Γέμισε",
 "Full"
 ],
@@ -858,5 +886,9 @@
 [
 "Επίπεδο ${G.lv1}!",
 "Level ${G.lv1}!"
+],
+[
+"(q?'Η ':'η '):(q?'Ο ':'ο ')",
+"'':''"
 ]
 ]

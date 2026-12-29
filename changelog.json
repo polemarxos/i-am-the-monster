@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.20.0-beta",
+  "date": "2026-12-29",
+  "changes": [
+   "Revolts now have a leader with a name: someone who once got away from you, with a scar, or someone who still remembers you",
+   "Revolts are mandatory: you cannot take the next region or start a new cycle until you put the revolt down. Dungeons, stories, the Descent and older regions stay open",
+   "The map opens right on the revolt, and only one breaks out at a time",
+   "The goal of every revolt is to eat its leader"
+  ],
+  "changes_el": [
+   "Οι εξεγέρσεις έχουν πια αρχηγό με όνομα: κάποιον που σου είχε ξεφύγει, με ουλή, ή κάποιον που σε θυμάται ακόμα",
+   "Οι εξεγέρσεις είναι υποχρεωτικές: δεν παίρνεις την επόμενη περιοχή ούτε ξεκινάς νέο κύκλο πριν τις πνίξεις. Μπουντρούμια, ιστορίες, Κάθοδος και παλιές περιοχές μένουν ανοιχτά",
+   "Ο χάρτης ανοίγει κατευθείαν πάνω στην εξέγερση, και ξεσπάει μόνο μία κάθε φορά",
+   "Στόχος κάθε εξέγερσης είναι να φας τον αρχηγό της"
+  ]
+ },
+ {
   "version": "0.19.0-beta",
   "date": "2026-12-29",
   "changes": [
