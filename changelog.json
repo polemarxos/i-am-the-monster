@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.0.3",
+  "date": "2026-12-29",
+  "changes": [
+   "Fixed: after a lost or abandoned fight, monsters lay on their backs in the menu and only their legs showed",
+   "Fixed: arrows from the last fight stayed in the air in the menu",
+   "Fixed: too much empty space at the top and bottom on some phones"
+  ],
+  "changes_el": [
+   "Διορθώθηκε: μετά από ήττα ή εγκατάλειψη τα τέρατα έμεναν ανάσκελα στο μενού και φαίνονταν μόνο τα πόδια",
+   "Διορθώθηκε: βέλη από την τελευταία μάχη έμεναν στον αέρα στο μενού",
+   "Διορθώθηκε: πολύ κενό πάνω και κάτω στην οθόνη σε μερικά κινητά"
+  ]
+ },
+ {
   "version": "1.0.2",
   "date": "2026-12-29",
   "changes": [
