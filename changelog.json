@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.19.0-beta",
+  "date": "2026-12-29",
+  "changes": [
+   "New Baba Yaga: an old woman with iron teeth who wears her house",
+   "Monsters in the menu stand naturally, breathe, look around and stretch"
+  ],
+  "changes_el": [
+   "Νέα Μπάμπα Γιάγκα: μια γριά με σιδερένια δόντια που φοράει το σπίτι της",
+   "Τα τέρατα στο μενού στέκονται φυσικά, ανασαίνουν, κοιτάνε γύρω τους και τεντώνονται"
+  ]
+ },
+ {
   "version": "0.18.1-beta",
   "date": "2026-12-29",
   "changes": [
