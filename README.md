@@ -6,10 +6,10 @@
 
 Είσαι το τελικό boss και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς, και εκείνοι έρχονται προετοιμασμένοι. Έχει πολύ αίμα, που κλείνει από την Παύση.
 
-You are the final boss, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight, and they come prepared. Very bloody; the blood can be switched off in the pause menu. The game is in Greek only for now.
+You are the final boss, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight, and they come prepared. Very bloody; the blood can be switched off in the pause menu. In English and Greek, with voices in both.
 
-- 4 τέρατα / 4 monsters, 3 boss, 3 αίθουσες / rooms, 18 μεταλλάξεις / mutations
-- Μόνιμη φωλιά / a permanent lair, 10 βαθμοί τρόμου για κάθε τέρας / 10 dread ranks per monster
+- 24 τέρατα / 24 monsters, 9 μπουντρούμια / dungeons, χάρτης με 28 περιοχές / a map of 28 areas
+- 9 γίγαντες θεοί / 9 giant gods, ο Τυφώνας / Typhon, η Κάθοδος με 30 ορόφους / the Descent, 30 floors
 
 **Εγκατάσταση:** κατέβασε το `IAmTheMonster.apk` από τις [εκδόσεις](../../releases). Θέλει Android 8 ή νεότερο. Μετά ενημερώνεται μόνο του. Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις.
 
